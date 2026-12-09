@@ -47,8 +47,13 @@ sports:
     enabled: true
     # Squadre sempre in evidenza (anche fuori dalle coppe)
     teams: ["Monza", "Reggina"]
-    # Campionati da includere (match parziale sul nome della lega)
-    leagues: ["Serie A", "Serie B", "Serie C", "Coppa Italia", "Champions League", "Europa League", "Conference League"]
+    # Coppe: partite incluse solo se gioca una squadra italiana
+    europeanLeagues: ["Champions League", "Europa League", "Conference League"]
+    italianTeams:
+      ["Inter", "Milan", "Juventus", "Napoli", "Atalanta", "Roma", "Lazio",
+       "Fiorentina", "Bologna", "Como", "Torino", "Udinese", "Genoa", "Cagliari",
+       "Lecce", "Verona", "Parma", "Sassuolo", "Pisa", "Cremonese", "Empoli",
+       "Venezia", "Sampdoria", "Palermo", "Bari", "Spezia", "Catanzaro"]
   f1:
     enabled: true
     # Canale indicato quando le notizie non lo dicono (diritti Sky in Italia)

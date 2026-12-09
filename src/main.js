@@ -152,6 +152,10 @@ async function main() {
       `${news.stats.sourcesOk}/${news.stats.sourcesTotal} fonti OK`
   );
 
+  if (sports.footballError) {
+    console.log(`   ✗ Partite (api-football): ${sports.footballError}`);
+  }
+
   const seenSet = seenFromPreviousDays(loadSeen(), date, config.settings?.dedupeDays || 7);
   removeSeen(news.sections, seenSet);
   for (const sec of news.sections) {

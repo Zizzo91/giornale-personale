@@ -70,7 +70,7 @@ Forzare un provider: `LLM_PROVIDER=gemini|groq|openrouter|deepseek`.
 
 ### Opzionali
 
-- `FOOTBALL_API_KEY` — orari ufficiali delle partite (free 100 req/giorno su https://dashboard.api-football.com/). Senza chiave, gli orari vengono ricavati dagli articoli.
+- `FOOTBALL_API_KEY` — orari ufficiali delle partite (free 100 req/giorno su https://dashboard.api-football.com/). Senza chiave, gli orari vengono ricavati dagli articoli. Cosa entra nel calendario si regola in `config/config.yml` → `sports.football`: `teams` (sempre), `europeanLeagues` + `italianTeams` (coppe europee solo con una squadra italiana). Una chiave non valida non blocca l'edizione: compare `✗ Partite (api-football): HTTP 403` nei log.
 - `SITE_URL` — se il repo non è `owner/repo` standard, indica l'URL di Pages.
 
 ## Mettere online (GitHub)

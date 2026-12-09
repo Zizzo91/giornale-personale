@@ -25,7 +25,13 @@ async function getF1(dateISO) {
   const url = `https://api.openf1.org/v1/sessions?date_start>=${from
     .toISOString()
     .slice(0, 19)}&date_start<=${to.toISOString().slice(0, 19)}`;
-  const rows = await fetchJson(url, { timeout: 15000, retries: 1 });
+  let rows;
+  try {
+    rows = await fetchJson(url, { timeout: 15000, retries: 1 });
+  } catch {
+    // 404 = nessuna sessione in quella finestra (o API giù): non blocca lo sport.
+    return [];
+  }
   if (!Array.isArray(rows)) return [];
   const seen = new Set();
   return rows
@@ -49,7 +55,7 @@ async function getF1(dateISO) {
 
 async function getFootball(config, dateISO) {
   const key = process.env.FOOTBALL_API_KEY;
-  if (!key) return [];
+  if (!key) return { fixtures: [], error: null, configured: false };
   const cfg = config?.sports?.football || {};
   const teams = (cfg.teams || []).map(norm).filter(Boolean);
   const italian = (cfg.italianTeams || []).map(norm).filter(Boolean);
@@ -63,15 +69,16 @@ async function getFootball(config, dateISO) {
       throw new Error(Object.values(json.errors).join("; "));
     }
     const fixtures = json?.response || [];
-    return fixtures
+    const wanted = fixtures
       .filter((f) => {
         const home = norm(f?.teams?.home?.name || "");
         const away = norm(f?.teams?.away?.name || "");
         const league = norm(f?.league?.name || "");
-        const isWantedTeam = teams.some((t) => home.includes(t) || away.includes(t));
+        // Squadre seguite (Monza, Reggina): sempre.
+        if (teams.some((t) => home.includes(t) || away.includes(t))) return true;
+        // Coppe europee: solo se gioca una squadra italiana.
         const isEuropean = european.some((l) => league.includes(l));
-        const hasItalian = italian.some((t) => home.includes(t) || away.includes(t));
-        return isWantedTeam || (isEuropean && hasItalian);
+        return isEuropean && italian.some((t) => home.includes(t) || away.includes(t));
       })
       .map((f) => ({
         time: f?.fixture?.date || "",
@@ -85,8 +92,10 @@ async function getFootball(config, dateISO) {
         certainty: "",
       }))
       .sort((a, b) => String(a.time).localeCompare(String(b.time)));
+    return { fixtures: wanted, error: null, configured: true };
   } catch (err) {
-    return [];
+    // api-football non blocca l'edizione: le partite restano quelle delle notizie.
+    return { fixtures: [], error: String(err?.message || err).slice(0, 160), configured: true };
   }
 }
 
@@ -94,8 +103,13 @@ export async function getSports(config, dateISO) {
   const footballEnabled = config?.sports?.football?.enabled !== false;
   const f1Enabled = config?.sports?.f1?.enabled !== false;
   const [football, f1] = await Promise.all([
-    footballEnabled ? getFootball(config, dateISO) : Promise.resolve([]),
-    f1Enabled ? getF1(dateISO) : Promise.resolve([]),
+    footballEnabled ? getFootball(config, dateISO) : Promise.resolve({ fixtures: [], error: null }),
+    getF1(dateISO),
   ]);
-  return { football, f1, motogp: [] };
+  return {
+    football: football.fixtures,
+    footballError: football.error,
+    f1,
+    motogp: [],
+  };
 }
