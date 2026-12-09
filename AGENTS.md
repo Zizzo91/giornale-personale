@@ -1,0 +1,60 @@
+# Giornale Personale
+
+## Descrizione
+Giornale quotidiano personalizzato: raccoglie notizie da RSS e Bing News, le filtra e riassume con un LLM, genera una pagina HTML statica con archivio e invia un digest su Telegram ogni mattina alle 07:30.
+
+## Stack
+- Node.js 20+ (ESM), nessun build step
+- `fast-xml-parser` (RSS/Atom), `yaml` (config)
+- Gemini 2.5 Flash (default) o qualsiasi endpoint OpenAI-compatibile (Groq, OpenRouter, DeepSeek)
+- GitHub Actions (cron) + GitHub Pages (hosting) + Telegram Bot API
+- API senza chiave: CoinGecko, Yahoo Finance, OpenF1, Open-Meteo
+
+## Struttura
+```
+config/config.yml      fonti, sezioni, mercati, sport (modificare qui, non il codice)
+config/interests.md    profilo del lettore nel prompt
+src/main.js            orchestrazione e CLI (--no-llm, --no-notify)
+src/collect.js         fetch fonti, dedupe URL, assegnazione alle sezioni
+src/lib/feed.js        parser RSS 2.0 / RDF / Atom + link Bing
+src/lib/llm.js         adapter multi-provider con retry e JSON schema
+src/lib/http.js        fetch con timeout/retry/concorrenza
+src/markets.js         BTC + ETF con sparkline
+src/sports.js          partite (API-Football opz.) + sessioni F1 (OpenF1)
+src/weather.js         meteo Lissone (Open-Meteo)
+src/summarize.js       3 prompt (notizie / sport / mercati) + fallback
+src/render.js          HTML, archivio, PWA, CSS inline
+src/notify.js          digest Telegram
+data/                  JSON delle edizioni + seen.json
+public/                output generato (gitignored)
+```
+
+## Comandi
+- `npm run build` — edizione completa (IA + Telegram se configurati)
+- `npm run build:dry` — senza IA e senza Telegram (test fonti)
+- `npm run build:local` — con IA, senza Telegram
+
+## Regole di progetto
+- Le chiavi stanno solo in `.env` (locale) o GitHub Secrets. Mai nel codice o in `config/`.
+- L'IA non genera mai URL: riceve `id` e restituisce `id + summary + why`. I link vengono dai dati reali.
+- Ogni fonte è isolata: un errore non blocca l'edizione.
+- `data/` è la fonte di verità; `public/` è rigenerabile e non va committato.
+- Dopo modifiche a `config/`: eseguire `npm run build:dry` e controllare i log delle fonti.
+- Testare l'output aprendo `public/index.html` (desktop + larghezza mobile).
+- UA globale = Safari: alcuni siti (aiscat.it) chiudono la connessione con UA Chrome. Non cambiarlo senza rifare `build:dry`.
+- Con `LLM_PROVIDER=groq` il prompt viene compattato (5 articoli per sezione) perché il free tier ha 8k token/minuto; i 429 vengono ritentati con attesa.
+- Gemini `2.5-flash` è il provider consigliato: schema JSON nativo, nessun problema di token.
+
+## Pipeline
+1. `collect.js`: RSS + Bing + dedupe (URL e titolo) + match per sezione (30h RSS, 96h Bing, eccezioni per fonte)
+2. Markets/Sports/Weather in parallelo
+3. `summarize.js`: 3 chiamate LLM (notizie / sport / mercati) con validazione per id; copertura minima di 1 voce per sezione; fallback per gruppo
+4. `main.js`: scrive `data/YYYY-MM-DD.json`, aggiorna `seen.json`, rigenera tutte le pagine
+5. `notify.js`: digest Telegram (< 4096 caratteri)
+
+## Deploy
+Workflow `.github/workflows/daily.yml`: due cron UTC (05:30 e 06:30) + guard sull'ora di Roma = 07:xx, commit di `data/`, deploy artifact su Pages. `workflow_dispatch` per esecuzione manuale.
+
+## Sicurezza
+- Repo pubblico: nessun segreto, pagine con `noindex`.
+- Le chiavi Gemini/Groq trovate in `Storybook/settings/config.json` sono revocate/invalide: non riutilizzarle.

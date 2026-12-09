@@ -1,0 +1,110 @@
+# Giornale Personale
+
+Un giornale quotidiano su misura: ogni mattina alle **07:30** arriva su **Telegram** un digest con le notizie che ti interessano davvero, con il link a una **pagina HTML** pubblicata su GitHub Pages (archivio incluso).
+
+Tutto **gratis**: GitHub Actions per l'esecuzione, Gemini free tier (o Groq/OpenRouter/DeepSeek) per i riassunti, Telegram per la consegna, GitHub Pages per l'hosting.
+
+## Come funziona
+
+```
+cron 07:30 (Roma)
+   └─ scarica ~40 fonti (RSS + Bing News) + API (CoinGecko, Yahoo, OpenF1, Open-Meteo)
+      └─ deduplica e assegna ogni notizia alla sezione giusta
+         └─ l'IA sceglie, riassume e spiega "perché conta per te"
+            └─ genera HTML (oggi + archivio) e lo pubblica su Pages
+               └─ invia il digest su Telegram
+```
+
+Punti chiave:
+
+- **Niente link inventati**: l'IA riceve gli articoli con un `id` e restituisce solo `id + riassunto`. Titolo, fonte e URL vengono dai dati reali.
+- **Degradazione elegante**: se l'IA è giù, l'edizione esce lo stesso con i titoli RSS. Se una fonte è giù, le altre continuano.
+- **Archivio reale**: ogni edizione è un file `data/YYYY-MM-DD.json`; l'HTML viene rigenerato dallo storico.
+
+## Struttura
+
+```
+config/config.yml      fonti, sezioni, mercati, sport
+config/interests.md    il profilo del lettore usato dall'IA
+src/collect.js         download + dedupe + assegnazione alle sezioni
+src/summarize.js       prompt e orchestrazione IA (3 chiamate)
+src/markets.js         BTC (CoinGecko) + ETF (Yahoo Finance)
+src/sports.js          partite (API-Football, opzionale) + sessioni F1 (OpenF1)
+src/weather.js         meteo (Open-Meteo)
+src/render.js          HTML, archivio, PWA
+src/notify.js          messaggio e invio Telegram
+data/                  edizioni JSON + seen.json
+public/                output generato (non committato)
+```
+
+## Avvio locale
+
+```bash
+cd "Giornale Personale"
+npm install
+cp .env.example .env      # poi compila le chiavi
+npm run build:dry         # niente IA, niente Telegram: solo per provare
+npm run build             # completo (se .env è compilato)
+open public/index.html
+```
+
+`npm run build:dry` è il modo più veloce per vedere se le fonti rispondono.
+
+## Chiavi e secret
+
+### Telegram (2 minuti)
+
+1. Su Telegram cerca **@BotFather** → `/newbot` → scegli un nome → ottieni il **token**.
+2. Apri il tuo bot e mandagli un messaggio qualsiasi.
+3. Apri `https://api.telegram.org/bot<TOKEN>/getUpdates` e copia `"chat":{"id":...}`.
+4. Metti `TELEGRAM_TOKEN` e `TELEGRAM_CHAT_ID` in `.env` (locale) o nei **GitHub Secrets** (produzione).
+
+### IA
+
+Consigliato **Gemini** (free tier): https://aistudio.google.com/apikey → `GEMINI_API_KEY`.
+
+Alternative supportate senza cambiare codice: `GROQ_API_KEY` (default `openai/gpt-oss-120b`), `OPENROUTER_API_KEY`, `DEEPSEEK_API_KEY`.
+Forzare un provider: `LLM_PROVIDER=gemini|groq|openrouter|deepseek`.
+
+> ⚠️ Le chiavi Gemini e Groq presenti in `Storybook/settings/config.json` risultano **revocate/invalide** (Gemini: "reported as leaked"). Creane di nuove e non committarle mai.
+
+### Opzionali
+
+- `FOOTBALL_API_KEY` — orari ufficiali delle partite (free 100 req/giorno su https://dashboard.api-football.com/). Senza chiave, gli orari vengono ricavati dagli articoli.
+- `SITE_URL` — se il repo non è `owner/repo` standard, indica l'URL di Pages.
+
+## Mettere online (GitHub)
+
+1. Crea un repo **pubblico** `giornale-personale` e pusha questo contenuto.
+2. **Settings → Pages → Source: GitHub Actions**.
+3. **Settings → Secrets and variables → Actions**: aggiungi `GEMINI_API_KEY`, `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID` (e gli opzionali).
+4. **Actions → Giornale personale → Run workflow** per la prima edizione.
+5. Dalla seconda mattina arriva da solo alle 07:30.
+
+Il primo deploy pubblica su `https://<utente>.github.io/giornale-personale/`.
+
+> Il repo deve essere pubblico perché GitHub Pages gratuito non supporta i repo privati. Non mettere mai chiavi nel codice: solo nei Secrets. Le pagine hanno `noindex`, quindi non finiscono su Google.
+
+## Personalizzare
+
+- **Aggiungere una fonte**: in `config/config.yml`, sotto `sources`. Per i siti senza RSS usa `type: bing` con una query (`site:dominio.it argomento`).
+- **Aggiungere una sezione**: aggiungi la voce in `sections` con `match` (parole chiave) e una fonte con `sections: [nuova-sezione]`.
+- **Cambiare priorità**: l'ordine di `sections` è l'ordine in pagina.
+- **Escludere argomenti**: aggiungi parole in `exclude` della sezione, o modifica `config/interests.md`.
+- **Mercati**: aggiungi ticker Yahoo in `markets.etfs`.
+
+Dopo ogni modifica: `npm run build:dry`.
+
+## Note tecniche
+
+- **Fonti senza RSS** (MonzaToday, Il Vibonese, Comingsoon, INPS, Regione Lombardia) sono coperte da Bing News RSS, che restituisce link diretti all'articolo.
+- **Finestre temporali**: i feed RSS usano 30 ore, le rassegne Bing 96 ore (alcune query locali 7 giorni), il feed del Comune di Lissone 30 giorni perché pubblica a intermittenza. Il file `data/seen.json` evita di ripetere per 7 giorni la stessa notizia.
+- **Canali TV**: gli orari vengono da fonti strutturate quando disponibili; il canale viene estratto dalle notizie "dove vedere". Se non è certo, la pagina scrive "canale da verificare" invece di inventare.
+- **Ora legale**: due cron UTC + guard sull'ora di Roma, così l'edizione arriva alle 07:30 tutto l'anno.
+- **Yahoo Finance** è un endpoint non ufficiale: se cambia, i prezzi ETF mostrano `n/d` ma il resto funziona.
+
+## Manutenzione
+
+- Una fonte morta: la vedi nei log (`✗ nome: HTTP 404`). Sostituiscila in `config.yml`.
+- Un feed cambia formato: `src/lib/feed.js` gestisce RSS 2.0, RDF e Atom.
+- L'IA costa zero fino a ~250 richieste/giorno su Gemini; qui se ne fanno 3.

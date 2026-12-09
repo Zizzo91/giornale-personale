@@ -1,0 +1,450 @@
+# ============================================================
+#  GIORNALE PERSONALE — configurazione
+#  Qui si modificano fonti, sezioni e mercati. Il codice non va toccato.
+#  Dopo una modifica: npm run build:dry  (prova senza IA e senza Telegram)
+# ============================================================
+
+settings:
+  timezone: Europe/Rome
+  userName: Simone
+  # Notizie più vecchie di N ore vengono scartate (i feed senza data restano)
+  windowHours: 30
+  # Le rassegne Bing hanno risultati più vecchi dei feed: finestra più larga.
+  # Il dedupe su 7 giorni evita di ripetere la stessa notizia.
+  bingWindowHours: 96
+  # Quante notizie passare all'IA per ogni sezione (poi l'IA sceglie)
+  poolPerSection: 10
+  # Non ripetere una notizia identica già uscita nei giorni precedenti
+  dedupeDays: 7
+
+weather:
+  enabled: true
+  place: Lissone
+  latitude: 45.6127
+  longitude: 9.2395
+
+markets:
+  crypto:
+    - id: bitcoin
+      label: BTC
+      symbol: "₿"
+  etfs:
+    - isin: IE00B4L5Y983
+      symbol: SWDA.MI
+      label: Mondo (MSCI World)
+      short: SWDA
+    - isin: IE00B5BMR087
+      symbol: CSPX.AS
+      label: S&P 500
+      short: CSPX
+    - isin: IE00B53SZB19
+      symbol: CNDX.AS
+      label: Nasdaq 100
+      short: CNDX
+
+sports:
+  football:
+    enabled: true
+    # Squadre sempre in evidenza (anche fuori dalle coppe)
+    teams: ["Monza", "Reggina"]
+    # Campionati da includere (match parziale sul nome della lega)
+    leagues: ["Serie A", "Serie B", "Serie C", "Coppa Italia", "Champions League", "Europa League", "Conference League"]
+  f1:
+    enabled: true
+    # Canale indicato quando le notizie non lo dicono (diritti Sky in Italia)
+    defaultChannel: "Sky Sport F1"
+  motogp:
+    enabled: true
+    defaultChannel: "Sky Sport MotoGP"
+
+# ------------------------------------------------------------
+#  SEZIONI (l'ordine è l'ordine in pagina)
+#  pool  = quante notizie passare all'IA
+#  show  = quante mostrarne in pagina
+#  match = parole chiave: un articolo entra se ne contiene almeno una
+#  exclude = parole chiave che lo escludono
+#  (senza match: la sezione prende tutto ciò che arriva dalle sue fonti)
+# ------------------------------------------------------------
+sections:
+  - id: lissone
+    label: Lissone
+    icon: "📍"
+    pool: 8
+    show: 3
+    match: ["lissone"]
+    exclude:
+      ["incidente", "muore", "morto", "ferito", "arrestat", "omicidio", "processo",
+       "condannat", "spaccio", "truffa", "furto", "rapina", "meteo"]
+
+  - id: monza
+    label: Monza
+    icon: "🏙️"
+    pool: 8
+    show: 3
+    match: ["monza"]
+    exclude:
+      ["lissone", "incidente", "muore", "morto", "ferito", "arrestat", "omicidio",
+       "processo", "condannat", "spaccio", "furto", "rapina", "detenut", "carcere",
+       "funerale", "lutto", "calcio", "serie a", "serie b", "basket", "pallavolo",
+       "pallanuoto", "hockey", "meteo"]
+
+  - id: utility
+    label: Bonus, bandi e scadenze
+    icon: "📌"
+    pool: 10
+    show: 4
+    match:
+      ["bonus", "bando", "bandi", "contribut", "agevolaz", "inps", "730", "precompilat",
+       "agenzia delle entrate", "regione lombardia", "scadenz", "carta famiglia", "dote",
+       "assegno", "detrazion", "rimbors", "nido", "mensa", "borsa di studio", "tariffa"]
+
+  - id: lavoro
+    label: Lavoro e CCNL
+    icon: "💼"
+    pool: 10
+    show: 3
+    match:
+      ["lavoro", "occupazion", "disoccupaz", "ccnl", "contratt", "stipendi", "salari",
+       "produttivit", "assunzion", "licenziam", "autostrade", "trafori", "aiscat",
+       "naspi", "sindacat", "inps", "cassa integrazione"]
+
+  - id: pizzo
+    label: Pizzo e Vibonese
+    icon: "🌊"
+    pool: 10
+    show: 3
+    match:
+      ["pizzo", "vibo", "vibonese", "calabria", "tropea", "monteleone", "capistrano",
+       "filadelfia", "francica", "san gregorio", "briatico", "vazzano", "spilinga",
+       "ricadi", "zambrone", "paravati", "mileto", "nicotera"]
+    exclude:
+      ["incidente", "muore", "morto", "ferito", "arrestat", "omicidio", "processo",
+       "condannat", "spaccio", "ndrangheta", "mafia", "truffa", "furto", "rapina",
+       "tartarug", "sequestrat", "meteo", "oroscopo"]
+
+  - id: cinema
+    label: Cinema e serie TV
+    icon: "🎬"
+    pool: 10
+    show: 6
+    exclude:
+      ["gossip", "vip", "reality", "grande fratello", "gf vip", "oroscopo", "retroscena",
+       "ballando", "uomo e donna", "pomeriggio cinque", "isola dei famosi", "temptation",
+       "calciomercato", "videogioch", "recensione", "walkthrough"]
+
+  - id: calcio
+    label: Calcio
+    icon: "⚽"
+    pool: 10
+    show: 2
+    match:
+      ["calcio", "serie a", "serie b", "serie c", "champions", "europa league",
+       "conference league", "coppa italia", "monza", "reggina", "partita", "gol",
+       "allenatore", "infortunio"]
+    exclude: ["calciomercato", "basket", "pallavolo", "pallanuoto", "hockey", "tennis", "volley"]
+
+  - id: f1
+    label: F1 e MotoGP
+    icon: "🏎️"
+    pool: 10
+    show: 2
+
+  - id: mercati
+    label: Mercati e Bitcoin
+    icon: "📈"
+    pool: 6
+    show: 2
+
+# ------------------------------------------------------------
+#  FONTI
+#  type: rss  -> url del feed
+#  type: bing -> q (query Bing News, link diretti all'articolo)
+#  sections: dove può finire l'articolo (la prima che combacia vince)
+#  match: false = l'articolo va nella prima sezione senza controlli
+# ------------------------------------------------------------
+sources:
+  # ---------------- Lissone / Monza ----------------
+  - name: "Comune di Lissone"
+    type: rss
+    url: "https://www.comune.lissone.mb.it/tipi_notizia/notizie/feed/"
+    sections: [lissone]
+    match: false
+    # Il Comune pubblica a intermittenza: tengo le notizie degli ultimi 30 giorni.
+    windowHours: 720
+
+  - name: "Il Giorno — Monza e Brianza"
+    type: rss
+    url: "https://www.ilgiorno.it/monza-brianza/rss"
+    sections: [lissone, monza]
+    match: true
+
+  - name: "Prima Monza"
+    type: rss
+    url: "https://www.primamonza.it/feed/"
+    sections: [monza]
+    match: true
+
+  - name: "Rassegna locale"
+    type: bing
+    q: "Lissone"
+    sections: [lissone]
+    match: true
+    windowHours: 168
+
+  - name: "Lissone dal Comune"
+    type: bing
+    q: "Lissone Brianza comune"
+    sections: [lissone]
+    match: true
+    windowHours: 168
+
+  - name: "Rassegna Monza"
+    type: bing
+    q: "Monza notizie"
+    sections: [monza]
+    match: true
+
+  - name: "MonzaToday"
+    type: bing
+    q: "site:monzatoday.it Monza"
+    sections: [monza]
+    match: true
+
+  - name: "MBNews"
+    type: bing
+    q: "site:mbnews.it"
+    sections: [monza, lissone]
+    match: true
+
+  # ---------------- Utility: bonus, bandi, scadenze ----------------
+  - name: "ANSA Lombardia"
+    type: rss
+    url: "https://www.ansa.it/lombardia/notizie/lombardia_rss.xml"
+    sections: [utility]
+    match: true
+
+  - name: "Regione Lombardia"
+    type: bing
+    q: "Regione Lombardia bonus bando contributi agevolazioni"
+    sections: [utility]
+
+  - name: "INPS"
+    type: bing
+    q: "INPS bonus 730 precompilato assegno unico"
+    sections: [utility]
+
+  - name: "Agenzia delle Entrate"
+    type: bing
+    q: "Agenzia delle Entrate 730 scadenze rimborso"
+    sections: [utility]
+
+  - name: "Bonus nido"
+    type: bing
+    q: "bonus nido INPS"
+    sections: [utility]
+
+  - name: "Welfare Lombardia"
+    type: bing
+    q: "Lombardia bonus famiglie nidi Dote scuola"
+    sections: [utility]
+
+  # ---------------- Lavoro / CCNL Autostrade e Trafori ----------------
+  - name: "ANSA Economia"
+    type: rss
+    url: "https://www.ansa.it/sito/notizie/economia/economia_rss.xml"
+    sections: [lavoro]
+    match: true
+
+  - name: "AISCAT"
+    type: rss
+    url: "https://www.aiscat.it/feed/"
+    sections: [lavoro]
+    match: false
+
+  - name: "CCNL Autostrade"
+    type: bing
+    q: "CCNL autostrade e trafori"
+    sections: [lavoro]
+
+  - name: "AISCAT notizie"
+    type: bing
+    q: "AISCAT autostrade concessionarie"
+    sections: [lavoro]
+
+  - name: "Rinnovo Autostrade"
+    type: bing
+    q: "rinnovo contratto autostrade trafori"
+    sections: [lavoro]
+
+  - name: "Mercato del lavoro"
+    type: bing
+    q: "mercato del lavoro occupazione Italia"
+    sections: [lavoro]
+
+  # ---------------- Pizzo / Vibonese / Calabria ----------------
+  - name: "Zoom24"
+    type: rss
+    url: "https://www.zoom24.it/feed/"
+    sections: [pizzo]
+    match: true
+
+  - name: "Quotidiano del Sud"
+    type: rss
+    url: "https://www.quotidianodelsud.it/feed/"
+    sections: [pizzo]
+    match: true
+
+  - name: "Corriere della Calabria"
+    type: rss
+    url: "https://www.corrieredellacalabria.it/feed/"
+    sections: [pizzo]
+    match: true
+
+  - name: "ANSA Calabria"
+    type: rss
+    url: "https://www.ansa.it/calabria/notizie/calabria_rss.xml"
+    sections: [pizzo]
+    match: true
+
+  - name: "Pizzo (VV)"
+    type: bing
+    q: "Pizzo Vibo Valentia"
+    sections: [pizzo]
+
+  - name: "Il Vibonese"
+    type: bing
+    q: "site:ilvibonese.it"
+    sections: [pizzo]
+
+  # ---------------- Cinema e serie TV ----------------
+  - name: "BadTaste"
+    type: rss
+    url: "https://www.badtaste.it/feed/"
+    sections: [cinema]
+
+  - name: "Bestmovie"
+    type: rss
+    url: "https://www.bestmovie.it/feed/"
+    sections: [cinema]
+
+  - name: "TvBlog"
+    type: rss
+    url: "https://www.tvblog.it/rss"
+    sections: [cinema]
+
+  - name: "Nuove uscite"
+    type: bing
+    q: "nuove uscite cinema streaming Netflix Prime Video Disney+"
+    sections: [cinema]
+
+  - name: "Film al cinema"
+    type: bing
+    q: "film al cinema questa settimana"
+    sections: [cinema]
+
+  - name: "Serie TV"
+    type: bing
+    q: "serie TV nuove uscite questa settimana"
+    sections: [cinema]
+
+  # ---------------- Calcio ----------------
+  - name: "Partite oggi"
+    type: bing
+    q: "partite oggi tv"
+    sections: [calcio]
+    windowHours: 48
+
+  - name: "Partite Serie A"
+    type: bing
+    q: "partite Serie A oggi orari"
+    sections: [calcio]
+    windowHours: 48
+
+  - name: "Monza calcio"
+    type: bing
+    q: "Monza calcio"
+    sections: [calcio]
+    windowHours: 48
+
+  - name: "Monza in TV"
+    type: bing
+    q: "Monza dove vedere"
+    sections: [calcio]
+    windowHours: 48
+
+  - name: "Reggina calcio"
+    type: bing
+    q: "Reggina calcio"
+    sections: [calcio]
+    windowHours: 48
+
+  - name: "Reggina in TV"
+    type: bing
+    q: "Reggina dove vedere"
+    sections: [calcio]
+    windowHours: 48
+
+  - name: "Coppe europee"
+    type: bing
+    q: "Champions League oggi orari"
+    sections: [calcio]
+    windowHours: 48
+
+  # ---------------- F1 / MotoGP ----------------
+  - name: "Formula 1"
+    type: rss
+    url: "https://www.formula1.com/en/latest/all.xml"
+    sections: [f1]
+    match: false
+
+  - name: "Motorsport.com"
+    type: rss
+    url: "https://www.motorsport.com/rss/all/news/"
+    sections: [f1]
+    match: true
+
+  - name: "Autosport"
+    type: rss
+    url: "https://www.autosport.com/rss/all/news/"
+    sections: [f1]
+    match: true
+
+  - name: "F1 in TV"
+    type: bing
+    q: "F1 oggi Sky Sport F1 orari"
+    sections: [f1]
+    windowHours: 48
+
+  - name: "F1 qualifiche"
+    type: bing
+    q: "Gran Premio F1 oggi orario qualifiche"
+    sections: [f1]
+    windowHours: 48
+
+  - name: "MotoGP in TV"
+    type: bing
+    q: "MotoGP oggi Sky Sport orari"
+    sections: [f1]
+    windowHours: 48
+
+  - name: "MotoGP orari"
+    type: bing
+    q: "MotoGP Gran Premio oggi orario"
+    sections: [f1]
+    windowHours: 48
+
+  # ---------------- Mercati / Bitcoin ----------------
+  - name: "The Block"
+    type: rss
+    url: "https://www.theblock.co/rss.xml"
+    sections: [mercati]
+
+  - name: "Driver Bitcoin"
+    type: bing
+    q: "bitcoin ETF afflussi liquidazioni Federal Reserve"
+    sections: [mercati]
+
+  - name: "Borse"
+    type: bing
+    q: "borsa oggi Wall Street Nasdaq futures"
+    sections: [mercati]

@@ -1,0 +1,98 @@
+name: Giornale personale
+
+on:
+  schedule:
+    # GitHub usa UTC e non conosce l'ora legale: due cron + guard sull'ora di Roma.
+    # In estate scatta quello delle 05:30 UTC, in inverno quello delle 06:30 UTC.
+    - cron: "30 5 * * *"
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: giornale-personale
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verifica orario e edizione già presente
+        id: when
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          DATE=$(TZ=Europe/Rome date +%F)
+          H=$(TZ=Europe/Rome date +%H)
+          if [ -f "data/$DATE.json" ]; then
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "Edizione $DATE già presente. Salto."
+          elif [ "$H" -ge 7 ] && [ "$H" -le 9 ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            echo "Roma: $H:xx, procedo."
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "Fuori orario (Roma: $H). Salto."
+          fi
+
+      - name: Setup Node.js
+        if: steps.when.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Installa dipendenze
+        if: steps.when.outputs.ok == 'true'
+        run: npm ci
+
+      - name: Genera l'edizione
+        if: steps.when.outputs.ok == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: npm run build
+
+      - name: Salva edizione nell'archivio
+        if: steps.when.outputs.ok == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m "edizione $(TZ=Europe/Rome date +%F)"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            git push
+          else
+            echo "Nessuna modifica ai dati."
+          fi
+
+      - name: Configura Pages
+        if: steps.when.outputs.ok == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Carica artefatto
+        if: steps.when.outputs.ok == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Pubblica su GitHub Pages
+        if: steps.when.outputs.ok == 'true'
+        uses: actions/deploy-pages@v4

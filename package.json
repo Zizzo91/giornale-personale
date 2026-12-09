@@ -1,0 +1,19 @@
+{
+  "name": "giornale-personale",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Giornale personale quotidiano: RSS + IA + Telegram, gratis su GitHub Actions",
+  "scripts": {
+    "build": "node src/main.js",
+    "build:dry": "node src/main.js --no-llm --no-notify",
+    "build:local": "node src/main.js --no-notify"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0",
+    "yaml": "^2.6.0"
+  }
+}
