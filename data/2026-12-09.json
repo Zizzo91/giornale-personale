@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-09",
+  "dateLong": "Mercoledì 9 dicembre",
+  "dateShort": "mer 9 dic",
+  "generatedAt": "2026-12-09T16:56:08.221Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 6.5,
+    "feels": 4.2,
+    "min": 0.8,
+    "max": 10.8,
+    "rain": 0,
+    "icon": "☁️",
+    "label": "nuvoloso"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "label": "BTC",
+        "symbol": "₿",
+        "price": 46683,
+        "change": 9.482675206521826,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,3.3 L11.1,7.2 L15.7,5.5 L20.3,4.3 L24.9,3.7 L29.4,5.9 L34.0,5.2 L38.6,5.1 L43.1,5.7 L47.7,6.4 L52.3,5.5 L56.9,5.7 L61.4,5.4 L66.0,6.2 L70.6,13.6 L75.1,23.1 L79.7,26.0 L84.3,21.7 L88.9,20.7 L93.4,20.9 L98.0,16.5"
+      }
+    ],
+    "etfs": [
+      {
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 128.27,
+        "change": 0.49,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-09"
+      },
+      {
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 720.69,
+        "change": 0.43,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-09"
+      },
+      {
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1416.5,
+        "change": 1.08,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-09"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": ""
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "",
+        "event": "Arsenal – Real Madrid",
+        "league": "",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media"
+      },
+      {
+        "time": "",
+        "event": "Borussia Dortmund – Inter",
+        "league": "",
+        "channel": "",
+        "certainty": "bassa"
+      },
+      {
+        "time": "",
+        "event": "Real Betis – Como",
+        "league": "",
+        "channel": "",
+        "certainty": "bassa"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "tl_dr": [
+    "Dal 1 gennaio scatta l'obbligo del nuovo Isee per Assegno unico, Adi e bonus nido.",
+    "A Monza il Comune subisce un ricorso al Tar contro i pannelli agrivoltaici.",
+    "A Lissone il centro si accende per il Natale con luci e videoproiezioni.",
+    "Bitcoin verso i 50.000 dollari dopo il probabile minimo di ciclo registrato la scorsa settimana.",
+    "South of Midnight, videogioco gotico-fantasy di Xbox, diventa una serie tv prodotta da Higher Ground."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Videoproiezioni e grande cedro illuminato: il centro si accende per il Natale",
+          "url": "https://www.monzatoday.it/eventi/videoproiezioni-luci-cedro-natale-lissone.html",
+          "source": "MonzaToday",
+          "time": "2026-12-07T16:00:00.000Z",
+          "summary": "Videoproiezioni architetturali e accensione delle luci del grande cedro in piazza Libertà per il via al Natale a Lissone.",
+          "why": "Riguarda la vita cittadina e gli eventi a Lissone. Nessuna azione richiesta."
+        },
+        {
+          "title": "Dalle proiezioni luminose alla tradizione del papurot. Lissone torna Città Presepe",
+          "url": "https://www.msn.com/it-it/lifestyle/other/dalle-proiezioni-luminose-alla-tradizione-del-papurot-lissone-torna-citt%C3%A0-presepe/ar-AA2iWVzO",
+          "source": "Il Giorno",
+          "time": "2026-12-05T20:28:04.000Z",
+          "summary": "Allestite 24 natività nelle vie di Lissone, con concerti, trampolieri alati e un albero parlante per Città Presepe.",
+          "why": "Aggiorna sugli eventi natalizi in città. Nessuna azione richiesta."
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "No ai pannelli agrivoltaici sugli ultimi campi liberi: la Consulta ricorre al Tar",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/no-ai-pannelli-agrivoltaici-sugli-552c3345",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-09T05:50:45.000Z",
+          "summary": "La Consulta ricorre al Tar contro l'impianto agrivoltaico previsto nella variante tra il Parco della Boscherona e via Stradella.",
+          "why": "Impatta sul territorio e sulla viabilità locale. Nessuna azione richiesta."
+        },
+        {
+          "title": "Risveglio gelido in Brianza, temperature sottozero e nebbia",
+          "url": "https://www.monzatoday.it/meteo/brianza-nebbia-freddo-oggi.html",
+          "source": "MonzaToday",
+          "time": "2026-12-09T07:34:00.000Z",
+          "summary": "Risveglio gelido in Brianza con temperature sottozero, nebbia e possibili gelate fino a -1 grado giovedì mattina.",
+          "why": "Utile per la mobilità e gli spostamenti mattutini. Copriti bene."
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Isee, dal 1° gennaio si riparte da zero: chi deve rifarlo per Assegno unico, Adi e bonus nido e cosa succede se ci si dimentica",
+          "url": "https://www.corriere.it/economia/lavoro/26_dicembre_09/isee-dal-1-gennaio-si-riparte-da-zero-chi-deve-rifarlo-per-assegno-unico-adi-e-bonus-nido-e-cosa-succede-se-ci-si-dimentica-51ff9e67-a11b-4a66-ab55-7eb8f0602xlk.shtml",
+          "source": "Corriere della Sera",
+          "time": "2026-12-09T03:13:00.000Z",
+          "summary": "Dal 1 gennaio 2027 si presenta la nuova Dsu con i redditi 2025 per Assegno unico, Adi e bonus nido.",
+          "why": "Ogni Isee precedente scade il 31 dicembre. Devi presentare la nuova Dsu per non perdere i sussidi."
+        },
+        {
+          "title": "Bonus baby sitter 2027 fino a 1.500 euro, a chi spetta e come fare domanda",
+          "url": "https://www.donnesulweb.it/economia/economia-news/bonus-baby-sitter/",
+          "source": "DONNE sul WEB",
+          "time": "2026-12-09T01:48:00.000Z",
+          "summary": "Introdotto il bonus baby sitter 2027 fino a 1.500 euro con voucher da 500 euro al mese per genitori autonomi.",
+          "why": "Offre un contributo economico per la famiglia. Verifica se rientri nei requisiti per fare domanda."
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Fondazione Crt aderisce alla Coalizione europea contro la povertà",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/fondazione-crt-aderisce-alla-coalizione-europea-contro-la-poverta_92a9c8d2-1a26-40a9-9032-47f153d19ee5.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-09T14:46:14.000Z",
+          "summary": "Due progetti da oltre 6 milioni di euro per educazione e lavoro",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Lutto nel Vibonese per la scomparsa di un padre punto di riferimento per la famiglia e la comunità (NOME)",
+          "url": "https://www.zoom24.it/news/309862501894/lutto-nel-vibonese-per-la-scomparsa-di-un-padre-punto-di-riferimento-per-la-famiglia-e-la-comunit-nome",
+          "source": "Zoom24",
+          "time": "2026-12-09T16:47:00.000Z",
+          "summary": "La comunità di Paravati piange la scomparsa di Francesco Apa, venuto a mancare nella giornata di ieri, 8 dicembre, presso l’ospedale Pugliese di Catanzaro. Vedovo di Rosa Mesiano, era un uomo...",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Il videogioco in stop motion di Xbox sta per diventare una serie tv: cosa sappiamo",
+          "url": "https://www.badtaste.it/articoli/il-videogioco-in-stop-motion-di-xbox-sta-per-diventare-una-serie-tv-cosa-sappiamo",
+          "source": "BadTaste",
+          "time": "2026-12-09T15:45:02.000Z",
+          "summary": "Il videogioco gotico-fantasy di Xbox, South of Midnight, diventa una serie tv prodotta da Higher Ground.",
+          "why": "Segnala l'uscita di una nuova serie streaming di rilievo. Nessuna azione richiesta."
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Monza, Varela si ferma in allenamento: condizioni da monitorare in vista della Juve",
+          "url": "https://www.msn.com/it-it/notizie/other/monza-varela-si-ferma-in-allenamento-condizioni-da-monitorare-in-vista-della-juve/ar-AA2jczMf",
+          "source": "La Gazzetta dello Sport",
+          "time": "2026-12-09T07:22:00.000Z",
+          "summary": "Problemi fisici in casa Monza con Varela che si è fermato durante l'allenamento a causa di un indolenzimento muscolare in vista della sfida contro la Juventus.",
+          "why": "Riporta le condizioni fisiche di un giocatore in vista di una prossima partita."
+        },
+        {
+          "title": "Reggina, il 4-3-3 convince Marchionni: il nuovo modulo può rilanciare il progetto amaranto",
+          "url": "https://www.telemia.it/reggina-il-4-3-3-convince-marchionni-il-nuovo-modulo-puo-rilanciare-il-progetto-amaranto/",
+          "source": "Telemia",
+          "time": "2026-12-09T03:25:00.000Z",
+          "summary": "La Reggina riparte dalle indicazioni positive del nuovo modulo 4-3-3 e valuta le soluzioni in attacco con l'arrivo di Convitto dopo la vittoria sul PraiaTortora.",
+          "why": "Aggiornamenti tecnico-tattici e di rosa sulla squadra calabrese."
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Max Verstappen unveils Daytona 24 Hours livery",
+          "url": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-09T16:18:21.000Z",
+          "summary": "Max Verstappen ha svelato la livrea che utilizzerà sulla sua Mercedes-AMG GT3 in occasione della 24 Ore di Daytona 2027.",
+          "why": "Notizia ufficiale riguardante i programmi motoristici di Max Verstappen."
+        },
+        {
+          "title": "Guenther Steiner reveals Tech3 still needs a new title sponsor to replace Red Bull",
+          "url": "https://www.motorsport.com/motogp/news/guenther-steiner-reveals-tech3-still-searching-for-new-title-sponsor-to-replace-red-bull/10881696/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-09T15:50:38.000Z",
+          "summary": "Guenther Steiner ha confermato che il team MotoGP Tech3 è ancora alla ricerca di un nuovo title sponsor per la stagione 2027 dopo l'addio di Red Bull.",
+          "why": "Aggiornamento ufficiale sul team Tech3 in vista del prossimo campionato."
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+          "source": "The Block",
+          "time": "2026-12-09T13:45:02.000Z",
+          "summary": "Bitcoin ha probabilmente toccato il minimo di ciclo con il selloff e punta a rimbalzare verso i 50.000 dollari.",
+          "why": "Monitora l'andamento del tuo portafoglio crypto. Nessuna azione immediata necessaria."
+        }
+      ]
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin rimbalza verso i 50000 dollari, con K33 che indica il probabile raggiungimento del minimo di ciclo dopo il recente selloff, in vista della decisione della Fed.",
+    "etf": "Nessuna causa evidente nelle notizie di oggi."
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "1 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 49,
+    "sourcesOk": 48,
+    "sourcesFail": 1,
+    "fetched": 828,
+    "assigned": 224,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
