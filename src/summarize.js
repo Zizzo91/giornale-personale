@@ -312,12 +312,15 @@ function mergeFootball(fixtures, tvList, config) {
       return both || (tt.length >= 2 && tt.every((w) => et.includes(w)));
     });
     const fallback = competitionChannel(config, f.league);
+    const channel = hit?.canale || fallback || "";
     return {
       time: f.time,
       event: f.event,
       league: f.league,
-      channel: hit?.canale || fallback || "",
-      certainty: hit?.certezza || (fallback ? "media" : ""),
+      channel,
+      // Se il canale viene dai diritti TV della competizione è affidabile,
+      // non va marcato come "bassa" solo perché l'IA non l'ha trovato.
+      certainty: hit?.canale ? hit.certezza || "media" : channel ? "media" : "",
       channelSource: hit?.canale ? "notizie" : fallback ? "diritti TV" : "",
     };
   });
@@ -338,12 +341,13 @@ function mergeF1(sessions, tvList, defaultChannel) {
   return sessions.map((s) => {
     const label = norm(s.session);
     const hit = (tvList || []).find((t) => norm(t?.evento || "").includes(label));
+    const channel = hit?.canale || defaultChannel || "";
     return {
       time: s.time,
       event: s.session,
       league: s.circuit,
-      channel: hit?.canale || defaultChannel || "",
-      certainty: hit?.certezza || (defaultChannel ? "media" : ""),
+      channel,
+      certainty: hit?.canale ? hit.certezza || "media" : channel ? "media" : "",
     };
   });
 }

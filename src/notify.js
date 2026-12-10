@@ -10,7 +10,7 @@ function marketLine(data) {
   const etfs = data.markets?.etfs || [];
   const parts = [];
   if (btc?.price != null) {
-    parts.push(`${btc.symbol || ""} BTC €${eur(btc.price, 0)} ${btc.change == null ? "" : `(${pct(btc.change)})`}`);
+    parts.push(`${btc.code || "BTC"} €${eur(btc.price, 0)} ${btc.change == null ? "" : `(${pct(btc.change)})`}`);
   }
   const etfPart = etfs
     .filter((e) => e.price != null)
