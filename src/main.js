@@ -142,7 +142,7 @@ async function main() {
   console.log("→ Raccolta notizie");
   const [news, markets, sports, weather] = await Promise.all([
     collectNews(config, now, (line) => console.log(line)),
-    getMarkets(config).catch(() => ({ crypto: [], etfs: [], drivers: { crypto: "", etf: "" } })),
+    getMarkets(config).catch(() => ({ crypto: [], etfs: [], drivers: { crypto: "", etf: "", perSymbol: {} } })),
     getSports(config, date).catch(() => ({ football: [], f1: [], motogp: [] })),
     getWeather(config.weather).catch(() => null),
   ]);
@@ -206,6 +206,7 @@ async function main() {
     weather,
     markets,
     tv: highlights.tv,
+    lead: highlights.lead || null,
     tl_dr: highlights.tl_dr,
     sections,
     drivers: highlights.drivers,

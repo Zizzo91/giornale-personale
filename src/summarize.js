@@ -35,7 +35,7 @@ function sectionBlock(sec) {
 }
 
 function buildNewsPrompt({ sections, interests, dateLong }) {
-  return `Sei l'editor di un giornale personale quotidiano. Oggi è ${dateLong}. Scrivi in italiano.
+  return `Sei l'editor di un giornale personale quotidiano. Oggi è ${dateLong}. Scrivi in italiano, stile quotidiano: concreto, asciutto, senza enfasi.
 
 PROFILO DEL LETTORE:
 """
@@ -46,17 +46,19 @@ REGOLE:
 1. Usa SOLO gli articoli elencati sotto. Non inventare fatti, nomi, numeri, date o link.
 2. Scegli solo ciò che è davvero rilevante per il lettore. Scarta duplicati, pubblicità, notizie fuori tema, cronaca nera e gossip.
 3. Per ogni articolo scelto restituisci l'id ESATTO, un summary (max 220 caratteri: il fatto in sé) e un why (max 120 caratteri: perché conta per lui, e cosa può fare se c'è un'azione).
-4. tl_dr: esattamente 5 punti, max 130 caratteri, i più importanti della giornata, in ordine di priorità. Ogni punto deve riferirsi a una notizia che hai scelto nelle sezioni.
-5. Per ogni sezione scegli i 2-3 articoli più utili, entro il massimo indicato nel titolo della sezione. Lascia una sezione vuota solo se nessun articolo è davvero pertinente: il lettore vuole copertura di tutte le sue aree.
-6. Non scrivere "secondo l'articolo" o "il titolo dice": scrivi direttamente il fatto.
-7. Se un titolo è in inglese, riassumilo in italiano.
-8. Se di un articolo hai solo il titolo e nessun estratto, riassumi solo ciò che il titolo dice: non aggiungere dettagli, numeri o conseguenze che non conosci.
+4. lead: l'id dell'articolo più importante della giornata per questo lettore (uno solo, deve essere tra quelli che hai scelto).
+5. tl_dr: esattamente 5 punti, max 130 caratteri, i più importanti della giornata, in ordine di priorità. Ogni punto deve riferirsi a una notizia che hai scelto nelle sezioni.
+6. Copertura: scegli ALMENO 2 articoli per ogni sezione che ne ha almeno 2 pertinenti, fino al massimo indicato nel titolo della sezione. Il lettore vuole un giornale completo, non un assaggio: una sezione vuota va bene solo se nessun articolo è pertinente.
+7. Per "Cinema e serie TV" preferisci uscite in sala, arrivi in streaming, nuove stagioni, classifiche e notizie di produzione; evita recensioni generiche e pettegolezzi.
+8. Non scrivere "secondo l'articolo" o "il titolo dice": scrivi direttamente il fatto.
+9. Se un titolo è in inglese, riassumilo in italiano.
+10. Se di un articolo hai solo il titolo e nessun estratto, riassumi solo ciò che il titolo dice: non aggiungere dettagli, numeri o conseguenze che non conosci.
 
 ARTICOLI DISPONIBILI:
 ${sections.map(sectionBlock).join("\n\n")}
 
 FORMATO DI RISPOSTA (JSON, niente altro testo):
-{"tl_dr":["punto 1","punto 2","punto 3","punto 4","punto 5"],
+{"lead":"ID_ARTICOLO","tl_dr":["punto 1","punto 2","punto 3","punto 4","punto 5"],
  "sections":{${sections.map((s) => `"${s.id}":[{"id":"ID_ARTICOLO","summary":"...","why":"..."}]`).join(", ")}}}
 Usa solo gli id di sezione qui elencati. Se una sezione non ha nulla di valido, lasciala come array vuoto.`;
 }
@@ -70,7 +72,7 @@ function buildSportPrompt({ football, sessions, moto, articles, dateLong }) {
     : "(nessuna sessione F1 rilevata)";
   return `Sei un editor sportivo. Oggi è ${dateLong}. Scrivi in italiano.
 
-PARTITE DI CALCIO DA CONSIDERARE:
+PARTITE DI CALCIO DA CONSIDERARE (orari ufficiali, copia il testo esatto dopo il trattino):
 ${fx}
 
 SESSIONI F1:
@@ -83,14 +85,14 @@ ARTICOLI (contengono spesso orari e canali TV):
 ${articles.map(itemLine).join("\n") || "(nessuno)"}
 
 COMPITO:
-- football_tv: per ogni partita, restituisci evento (es. "Monza – Brescia"), ora (HH:MM, ora italiana) e canale italiano (es. "Sky Sport 1", "DAZN", "TV8"). Se il canale non è indicato negli articoli lascia canale "" e certezza "bassa". Non inventare canali.
-- f1_tv e motogp_tv: stessa cosa per le sessioni (es. "Prove libere 1", "Qualifiche", "Gara").
-- calcio: fino a 2 notizie rilevanti (Monza, Reggina, italiane in Europa) con id esatto, summary (max 200) e why (max 110).
-- f1: fino a 2 notizie (F1 o MotoGP) con id esatto, summary (max 200) e why (max 110).
+- football_tv: una riga per OGNI partita elencata sopra. In "evento" copia ESATTAMENTE il testo della partita (es. se sopra c'è "Hapoel Beer Sheva – Juventus", scrivi "Hapoel Beer Sheva – Juventus", non invertire e non abbreviare). In "ora" metti HH:MM ora italiana. In "canale" il canale italiano se compare negli articoli (es. "Sky Sport 1", "DAZN", "TV8", "Amazon Prime Video"); se non compare lascia "" e certezza "bassa". Non inventare canali.
+- f1_tv e motogp_tv: stessa cosa per le sessioni (es. "Prove libere 1", "Qualifiche", "Gara"), copiando il nome della sessione.
+- calcio: fino a 3 notizie rilevanti (Monza, Reggina, italiane in Europa) con id esatto, summary (max 200) e why (max 110).
+- f1: fino a 3 notizie (F1 o MotoGP) con id esatto, summary (max 200) e why (max 110).
 Scarta calciomercato e retroscena: tieni solo notizie utili (partite, risultati, infortuni, ufficialità).
 
 FORMATO DI RISPOSTA (JSON, niente altro testo):
-{"football_tv":[{"evento":"Monza – Brescia","ora":"15:00","canale":"DAZN","certezza":"alta"}],
+{"football_tv":[{"evento":"Hapoel Beer Sheva – Juventus","ora":"18:45","canale":"Sky Sport","certezza":"alta"}],
  "f1_tv":[{"evento":"Qualifiche","ora":"16:00","canale":"Sky Sport F1","certezza":"alta"}],
  "motogp_tv":[{"evento":"Gara","ora":"14:00","canale":"Sky Sport MotoGP","certezza":"media"}],
  "calcio":[{"id":"ID_ARTICOLO","summary":"...","why":"..."}],
@@ -99,37 +101,44 @@ Se non hai elementi per una lista, usa un array vuoto.`;
 }
 
 function buildMarketPrompt({ markets, articles, dateLong }) {
-  const crypto = markets.crypto
-    .map((c) => `${c.label}: ${c.price == null ? "n/d" : `€${c.price.toLocaleString("it-IT")}`} (${c.change == null ? "n/d" : `${c.change >= 0 ? "+" : ""}${c.change.toFixed(2)}%`} 24h)`)
+  const rows = [
+    ...markets.crypto.map((c) => ({ sym: c.code || c.label || "BTC", label: c.label, price: c.price, change: c.change, suffix: "24h" })),
+    ...markets.etfs.map((e) => ({ sym: e.code || e.symbol || e.label, label: e.label, price: e.price, change: e.change, suffix: "seduta" })),
+  ];
+  const data = rows
+    .map(
+      (r) =>
+        `${r.sym} (${r.label}): ${r.price == null ? "n/d" : `€${r.price.toLocaleString("it-IT")}`} — ${
+          r.change == null ? "variazione n/d" : `${r.change >= 0 ? "+" : ""}${r.change.toFixed(2)}% (${r.suffix})`
+        }`
+    )
     .join("\n");
-  const etfs = markets.etfs
-    .map((e) => `${e.label}: ${e.price == null ? "n/d" : `€${e.price.toLocaleString("it-IT")}`} (${e.change == null ? "n/d" : `${e.change >= 0 ? "+" : ""}${e.change.toFixed(2)}%`})`)
-    .join("\n");
-  return `Sei un analista di mercati. Oggi è ${dateLong}. Scrivi in italiano, tono asciutto.
+  return `Sei un analista di mercati. Oggi è ${dateLong}. Scrivi in italiano, tono asciutto e concreto.
 
-DATI DI OGGI:
-CRYPTO
-${crypto || "(nessun dato)"}
+DATI DI OGGI (segno e variazione sono reali):
+${data || "(nessun dato)"}
 
-ETF
-${etfs || "(nessun dato)"}
-
-ARTICOLI UTILI:
+ARTICOLI DI OGGI SU MERCATI E MACRO:
 ${articles.map(itemLine).join("\n") || "(nessuno)"}
 
-COMPITO: scrivi due frasi brevi (max 200 caratteri ciascuna) che spieghino COSA HA MOSSO i mercati:
-- crypto: cosa ha mosso Bitcoin (ETF, tassi, regolazione, liquidazioni, notizie macro)
-- etf: cosa ha mosso i principali mercati azionari
-Usa solo cause citate negli articoli. Se non trovi una causa, scrivi esattamente: "Nessuna causa evidente nelle notizie di oggi." Non inventare numeri.
+COMPITO:
+Per OGNI simbolo elencato sopra scrivi una spiegazione da giornale (max 200 caratteri) che risponda a "perché si muove così oggi".
+- Parti dal dato: "giù dell'x%", "in rialzo", "seduta piatta" e aggiungi la causa.
+- Usa come causa SOLO ciò che è scritto negli articoli (dati macro, decisioni banche centrali, trimestrali, flussi ETF, notizie sul settore).
+- Se gli articoli non spiegano il movimento, scrivi cosa si può dire con certezza (es. "Nessuna causa nelle notizie di oggi: listino in attesa dei dati sull'inflazione") senza inventare cause o numeri.
+- Non ripetere la stessa frase per tutti i simboli: se il driver è comune, dillo una volta e differenzia con il dato del singolo indice.
+- Mai consigli di investimento.
 
 FORMATO DI RISPOSTA (JSON, niente altro testo):
-{"crypto":"una frase","etf":"una frase"}`;
+{"market_why":[{"simbolo":"BTC","testo":"..."},{"simbolo":"SWDA","testo":"..."}]}
+Una voce per ogni simbolo: ${rows.map((r) => r.sym).join(", ") || "nessuno"}.`;
 }
 
 function schemaNews(ids) {
   return {
     type: "OBJECT",
     properties: {
+      lead: { type: "STRING" },
       tl_dr: { type: "ARRAY", items: { type: "STRING" } },
       sections: {
         type: "OBJECT",
@@ -137,7 +146,7 @@ function schemaNews(ids) {
         required: ids,
       },
     },
-    required: ["tl_dr", "sections"],
+    required: ["lead", "tl_dr", "sections"],
   };
 }
 
@@ -153,13 +162,21 @@ const schemaSport = {
   required: ["football_tv", "f1_tv", "motogp_tv", "calcio", "f1"],
 };
 
+const MARKET_WHY = {
+  type: "OBJECT",
+  properties: {
+    simbolo: { type: "STRING" },
+    testo: { type: "STRING" },
+  },
+  required: ["simbolo", "testo"],
+};
+
 const schemaMarket = {
   type: "OBJECT",
   properties: {
-    crypto: { type: "STRING" },
-    etf: { type: "STRING" },
+    market_why: { type: "ARRAY", items: MARKET_WHY },
   },
-  required: ["crypto", "etf"],
+  required: ["market_why"],
 };
 
 export function fallbackSection(sec) {
@@ -168,14 +185,18 @@ export function fallbackSection(sec) {
     id: sec.id,
     label: sec.label,
     icon: sec.icon,
-    items: sec.items.slice(0, max).map((it) => ({
-      title: it.title,
-      url: it.url,
-      source: it.source,
-      time: it.publishedAt,
-      summary: truncate(it.snippet, 220),
-      why: "",
-    })),
+    items: sec.items.slice(0, max).map(fallbackItem),
+  };
+}
+
+function fallbackItem(it) {
+  return {
+    title: it.title,
+    url: it.url,
+    source: it.source,
+    time: it.publishedAt,
+    summary: truncate(it.snippet, 220),
+    why: "",
   };
 }
 
@@ -192,13 +213,17 @@ export function fallbackTldr(sections, n = 5) {
 
 function fallbackTv(config, sports) {
   return {
-    football: (sports.football || []).map((f) => ({
-      time: f.time,
-      event: f.event,
-      league: f.league,
-      channel: f.channel || "",
-      certainty: "",
-    })),
+    football: (sports.football || []).map((f) => {
+      const ch = f.channel || competitionChannel(config, f.league);
+      return {
+        time: f.time,
+        event: f.event,
+        league: f.league,
+        channel: ch,
+        certainty: ch ? "media" : "",
+        channelSource: ch ? "diritti TV" : "",
+      };
+    }),
     f1: (sports.f1 || []).map((s) => ({
       time: s.time,
       event: s.session,
@@ -220,6 +245,7 @@ function pickItems(sec, list, used) {
     if (used.has(src.url)) continue;
     used.add(src.url);
     out.push({
+      id: src.id,
       title: src.title,
       url: src.url,
       source: src.source,
@@ -232,7 +258,38 @@ function pickItems(sec, list, used) {
   return out;
 }
 
-function mergeFootball(fixtures, tvList) {
+const NAME_STOP = new Set([
+  "ac", "fc", "ss", "as", "us", "cf", "sc", "afc", "cd", "ud", "sv", "club", "calcio",
+  "the", "de", "di", "do", "da", "dos", "der", "von", "van", "team",
+]);
+
+function nameTokens(s) {
+  return String(s || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .split(" ")
+    .filter((w) => w.length >= 3 && !NAME_STOP.has(w));
+}
+
+function eventHasTeam(eventTokens, teamName) {
+  const t = nameTokens(teamName);
+  return t.length > 0 && t.some((w) => eventTokens.includes(w));
+}
+
+function competitionChannel(config, league) {
+  const map = config?.sports?.football?.competitionChannels || {};
+  const l = norm(league || "");
+  if (!l) return "";
+  for (const [key, value] of Object.entries(map)) {
+    if (l.includes(norm(key))) return value;
+  }
+  return "";
+}
+
+function mergeFootball(fixtures, tvList, config) {
   if (!fixtures.length) {
     return (tvList || [])
       .filter((t) => t?.evento)
@@ -245,18 +302,23 @@ function mergeFootball(fixtures, tvList) {
       }));
   }
   return fixtures.map((f) => {
-    const home = norm(f.home || "");
-    const away = norm(f.away || "");
+    const et = nameTokens(`${f.event || ""} ${f.home || ""} ${f.away || ""}`);
     const hit = (tvList || []).find((t) => {
-      const s = norm(t?.evento || "");
-      return home && away && s.includes(home) && s.includes(away);
+      const tt = nameTokens(t?.evento || "");
+      if (!tt.length) return false;
+      // entrambe le squadre devono comparire nell'evento scritto dall'IA
+      const both = eventHasTeam(tt, f.home) && eventHasTeam(tt, f.away);
+      // oppure l'evento dell'IA è contenuto nel testo ufficiale (nomi abbreviati)
+      return both || (tt.length >= 2 && tt.every((w) => et.includes(w)));
     });
+    const fallback = competitionChannel(config, f.league);
     return {
       time: f.time,
       event: f.event,
       league: f.league,
-      channel: hit?.canale || "",
-      certainty: hit?.certezza || "",
+      channel: hit?.canale || fallback || "",
+      certainty: hit?.certezza || (fallback ? "media" : ""),
+      channelSource: hit?.canale ? "notizie" : fallback ? "diritti TV" : "",
     };
   });
 }
@@ -292,15 +354,18 @@ function mergeF1(sessions, tvList, defaultChannel) {
  */
 export async function buildHighlights({ config, interests, news, sports, markets, dateLong, log = () => {}, useLLM = true }) {
   const result = {
+    lead: null,
     tl_dr: fallbackTldr(news.sections),
     sections: news.sections.map(fallbackSection),
     tv: fallbackTv(config, sports),
-    drivers: { crypto: "", etf: "" },
+    drivers: { crypto: "", etf: "", perSymbol: {} },
     llm: null,
     warnings: [],
   };
 
   if (!useLLM || !isLLMEnabled()) {
+    const first = result.sections.find((s) => s.items?.length);
+    if (first) result.lead = { ...first.items[0], section: first.label, sectionId: first.id };
     result.warnings.push(
       useLLM
         ? "IA non configurata: edizione generata dai soli titoli."
@@ -343,9 +408,14 @@ export async function buildHighlights({ config, interests, news, sports, markets
       });
       meta.calls++;
       newsOk = true;
+      const pickedById = new Map();
       for (const sec of newsSections) {
-        llmBySection.set(sec.id, pickItems(sec, data?.sections?.[sec.id], used));
+        const items = pickItems(sec, data?.sections?.[sec.id], used);
+        llmBySection.set(sec.id, items);
+        for (const it of items) pickedById.set(it.id, { item: it, sec });
       }
+      const lead = pickedById.get(String(data?.lead || ""));
+      if (lead) result.lead = { ...lead.item, section: lead.sec.label, sectionId: lead.sec.id };
       const tldr = (data?.tl_dr || []).filter((s) => typeof s === "string" && s.trim()).slice(0, 5);
       if (tldr.length) result.tl_dr = tldr.map((s) => truncate(s, 140));
     } catch (err) {
@@ -375,7 +445,7 @@ export async function buildHighlights({ config, interests, news, sports, markets
       sportOk = true;
       if (calcioSec) llmBySection.set("calcio", pickItems(calcioSec, data?.calcio, used));
       if (f1Sec) llmBySection.set("f1", pickItems(f1Sec, data?.f1, used));
-      result.tv.football = mergeFootball(sports.football || [], data?.football_tv);
+      result.tv.football = mergeFootball(sports.football || [], data?.football_tv, config);
       result.tv.f1 = mergeF1(sports.f1 || [], data?.f1_tv, config.sports?.f1?.defaultChannel);
       if ((data?.motogp_tv || []).length) {
         result.tv.motogp = data.motogp_tv
@@ -392,10 +462,16 @@ export async function buildHighlights({ config, interests, news, sports, markets
   if (mercatiSec?.items.length && (markets.crypto.length || markets.etfs.length)) {
     try {
       const prompt = buildMarketPrompt({ markets, articles: mercatiSec.items, dateLong });
-      const { data } = await completeJSON({ prompt, schema: schemaMarket, temperature: 0.2, maxTokens: 800, label: "mercati" });
+      const { data } = await completeJSON({ prompt, schema: schemaMarket, temperature: 0.2, maxTokens: 900, label: "mercati" });
       meta.calls++;
-      result.drivers.crypto = truncate(data?.crypto || "", 240);
-      result.drivers.etf = truncate(data?.etf || "", 240);
+      for (const w of data?.market_why || []) {
+        const sym = String(w?.simbolo || "").trim().toUpperCase();
+        const text = truncate(String(w?.testo || ""), 230);
+        if (sym && text) result.drivers.perSymbol[sym] = text;
+      }
+      result.drivers.crypto = result.drivers.perSymbol.BTC || "";
+      result.drivers.etf =
+        result.drivers.perSymbol.SWDA || result.drivers.perSymbol.CSPX || result.drivers.perSymbol.CNDX || "";
     } catch (err) {
       meta.errors.push(`mercati: ${String(err?.message || err)}`);
       log(`  ✗ IA mercati: ${String(err?.message || err)}`);
@@ -410,13 +486,35 @@ export async function buildHighlights({ config, interests, news, sports, markets
     const picked = (llmBySection.get(sec.id) || []).slice(0, sec.show ?? 2);
     // Copertura minima: se l'IA non ha scelto nulla ma ci sono articoli,
     // mostro il più recente invece di lasciare l'area vuota.
-    const items = picked.length
-      ? picked
-      : sec.items.length
-        ? fallbackSection({ ...sec, show: 1 }).items
-        : [];
+    let items = picked;
+    if (!items.length) {
+      items = sec.items.length ? fallbackSection({ ...sec, show: 1 }).items : [];
+    } else {
+      // L'IA a volte è troppo selettiva: garantisco almeno 2 voci per sezione
+      // quando ci sono abbastanza articoli pertinenti.
+      const target = Math.min(2, sec.show ?? 2, sec.items.length);
+      const have = new Set(items.map((it) => it.url));
+      for (const it of sec.items) {
+        if (items.length >= target) break;
+        if (have.has(it.url)) continue;
+        have.add(it.url);
+        items = [...items, fallbackItem(it)];
+      }
+    }
     return { ...fallback, items };
   });
+
+  // Lead garantito: se l'IA non l'ha indicato (o ha dato un id errato),
+  // apro con la prima notizia disponibile.
+  if (!result.lead) {
+    for (const sec of result.sections) {
+      const it = sec.items.find((x) => x.url);
+      if (it) {
+        result.lead = { ...it, section: sec.label, sectionId: sec.id };
+        break;
+      }
+    }
+  }
 
   // Completa i 5 punti se l'IA ne ha restituiti meno.
   if (result.tl_dr.length < 5) {

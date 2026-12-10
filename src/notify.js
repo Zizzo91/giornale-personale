@@ -53,6 +53,8 @@ export function buildMessage(data, { siteUrl = "", userName = "Simone" } = {}) {
   }
   const mk = marketLine(data);
   if (mk) lines.push(mk);
+  const btcWhy = data.drivers?.perSymbol?.BTC || data.drivers?.crypto;
+  if (btcWhy) lines.push(`↳ ${escapeHtml(btcWhy)}`);
 
   const fb = tvLines(data.tv?.football, 6);
   const f1 = tvLines(data.tv?.f1, 4);

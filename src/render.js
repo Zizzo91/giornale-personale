@@ -24,6 +24,12 @@ h1{font-size:clamp(26px,7vw,38px);line-height:1.1;margin:6px 0 12px;letter-spaci
 .chip{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
 .card h2{margin:0 0 12px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.lead{margin:14px 0}
+.lead .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700;margin:0 0 6px}
+.lead h2{font-size:clamp(21px,4.4vw,27px);line-height:1.22;margin:0 0 8px;letter-spacing:-.01em}
+.lead h2 a{color:var(--text)}
+.lead p{margin:0 0 8px}
+.lead .src{font-size:13px;color:var(--muted)}
 .tldr{margin:0;padding-left:20px}
 .tldr li{margin:0 0 8px;font-weight:550}
 .tldr li:last-child{margin-bottom:0}
@@ -94,21 +100,23 @@ function tvList(entries) {
     .join("")}</ul>`;
 }
 
-function marketCard(m) {
+function marketCard(m, why) {
   const price = m.price == null ? "n/d" : `€${eur(m.price, m.price >= 100 ? 2 : 4)}`;
   const chg = m.change == null ? "" : `<span class="chg ${changeClass(m.change)}">${pct(m.change)}</span>`;
   const spark = m.spark
     ? `<svg class="spark" viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="${m.spark}"/></svg>`
     : "";
+  const note = why ? `<p class="mk-why">${escapeHtml(why)}</p>` : "";
   return `<div class="mk">
     <div class="mk-top"><span>${escapeHtml(m.symbol || "")} ${escapeHtml(m.label)}</span>${chg}</div>
-    <div class="mk-price">${price}</div>${spark}
+    <div class="mk-price">${price}</div>${spark}${note}
   </div>`;
 }
 
-function sectionHtml(sec) {
-  if (!sec.items?.length) return "";
-  const items = sec.items
+function sectionHtml(sec, skipUrl = "") {
+  const list = (sec.items || []).filter((it) => it.url !== skipUrl);
+  if (!list.length) return "";
+  const items = list
     .map(
       (it) => `<article class="item">
       <h3><a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a></h3>
@@ -167,6 +175,18 @@ export function renderEdition(data, { siteUrl = "" } = {}) {
         }% pioggia</span>`
       : "";
 
+  const leadHtml = data.lead?.url
+    ? `<section class="lead">
+    <p class="kicker">Il fatto del giorno · ${escapeHtml(data.lead.section || "")}</p>
+    <h2><a href="${escapeHtml(data.lead.url)}" target="_blank" rel="noopener">${escapeHtml(
+        data.lead.title
+      )}</a></h2>
+    ${data.lead.summary ? `<p>${escapeHtml(data.lead.summary)}</p>` : ""}
+    ${data.lead.why ? `<p class="why">${escapeHtml(data.lead.why)}</p>` : ""}
+    <p class="src">${escapeHtml(data.lead.source || "")}</p>
+  </section>`
+    : "";
+
   const tldr = data.tl_dr?.length
     ? `<section class="card"><h2>In 30 secondi</h2><ol class="tldr">${data.tl_dr
         .map((t) => `<li>${escapeHtml(t)}</li>`)
@@ -181,19 +201,26 @@ export function renderEdition(data, { siteUrl = "" } = {}) {
   const tv = tvBlocks ? `<section class="card"><h2>Oggi in TV</h2>${tvBlocks}</section>` : "";
 
   const mkCards = [...(data.markets?.crypto || []), ...(data.markets?.etfs || [])];
-  const drivers =
-    data.drivers && (data.drivers.crypto || data.drivers.etf)
+  const perSymbol = data.drivers?.perSymbol || {};
+  const whyFor = (m) => {
+    const keys = [m.code, m.short, m.symbol].filter(Boolean).map((k) => String(k).toUpperCase());
+    for (const k of keys) if (perSymbol[k]) return perSymbol[k];
+    return "";
+  };
+  // Blocco di sintesi solo se l'IA non ha spiegato i singoli simboli.
+  const genericDrivers =
+    !Object.keys(perSymbol).length && (data.drivers?.crypto || data.drivers?.etf)
       ? `<p class="drivers">${data.drivers.crypto ? `<b>Crypto:</b> ${escapeHtml(data.drivers.crypto)}` : ""}${
           data.drivers.crypto && data.drivers.etf ? "<br>" : ""
         }${data.drivers.etf ? `<b>ETF:</b> ${escapeHtml(data.drivers.etf)}` : ""}</p>`
       : "";
   const markets = mkCards.length
     ? `<section class="card"><h2>Mercati</h2><div class="mk-grid">${mkCards
-        .map(marketCard)
-        .join("")}</div>${drivers}</section>`
+        .map((m) => marketCard(m, whyFor(m)))
+        .join("")}</div>${genericDrivers}</section>`
     : "";
 
-  const sections = (data.sections || []).map(sectionHtml).join("");
+  const sections = (data.sections || []).map((s) => sectionHtml(s, data.lead?.url)).join("");
 
   const warnings = (data.warnings || []).length
     ? `<div class="warnbox">${data.warnings.map(escapeHtml).join("<br>")}</div>`
@@ -211,6 +238,7 @@ export function renderEdition(data, { siteUrl = "" } = {}) {
     </div>
   </header>
   ${warnings}
+  ${leadHtml}
   ${tldr}
   ${tv}
   ${markets}

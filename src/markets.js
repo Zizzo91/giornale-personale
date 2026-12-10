@@ -63,6 +63,7 @@ async function getCrypto(list) {
         /* sparkline opzionale */
       }
       return {
+        code: c.code || c.symbol || c.label || "",
         label: c.label,
         symbol: c.symbol || "",
         price: p?.eur ?? null,
@@ -76,6 +77,7 @@ async function getCrypto(list) {
 
 async function getEtf(entry) {
   const base = {
+    code: entry.short || entry.symbol || entry.isin || "",
     symbol: entry.short || entry.symbol || entry.isin || "",
     label: entry.label,
     short: entry.short || entry.symbol || "",
@@ -138,5 +140,5 @@ export async function getMarkets(config) {
     getCrypto(cryptoList),
     Promise.all(etfList.map((e) => getEtf(e))),
   ]);
-  return { crypto, etfs, drivers: { crypto: "", etf: "" } };
+  return { crypto, etfs, drivers: { crypto: "", etf: "", perSymbol: {} } };
 }

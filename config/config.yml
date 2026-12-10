@@ -26,7 +26,8 @@ weather:
 markets:
   crypto:
     - id: bitcoin
-      label: BTC
+      code: BTC
+      label: Bitcoin
       symbol: "₿"
   etfs:
     - isin: IE00B4L5Y983
@@ -54,6 +55,16 @@ sports:
        "Fiorentina", "Bologna", "Como", "Torino", "Udinese", "Genoa", "Cagliari",
        "Lecce", "Verona", "Parma", "Sassuolo", "Pisa", "Cremonese", "Empoli",
        "Venezia", "Sampdoria", "Palermo", "Bari", "Spezia", "Catanzaro"]
+    # Canale usato quando nessuna notizia lo indica (diritti TV Italia).
+    # Se l'IA trova il canale negli articoli, quello vince sempre.
+    competitionChannels:
+      "Champions League": "Sky Sport / Amazon Prime Video / TV8"
+      "Europa League": "Sky Sport / TV8"
+      "Conference League": "Sky Sport"
+      "Serie A": "DAZN / Sky Sport"
+      "Serie B": "DAZN / LaB Channel"
+      "Serie C": "Sky Sport / Now"
+      "Coppa Italia": "Mediaset (Italia 1 / Canale 5)"
   f1:
     enabled: true
     # Canale indicato quando le notizie non lo dicono (diritti Sky in Italia)
@@ -130,18 +141,18 @@ sections:
   - id: cinema
     label: Cinema e serie TV
     icon: "🎬"
-    pool: 10
-    show: 6
+    pool: 14
+    show: 5
     exclude:
       ["gossip", "vip", "reality", "grande fratello", "gf vip", "oroscopo", "retroscena",
        "ballando", "uomo e donna", "pomeriggio cinque", "isola dei famosi", "temptation",
-       "calciomercato", "videogioch", "recensione", "walkthrough"]
+       "calciomercato", "videogioch", "walkthrough"]
 
   - id: calcio
     label: Calcio
     icon: "⚽"
-    pool: 10
-    show: 2
+    pool: 12
+    show: 3
     match:
       ["calcio", "serie a", "serie b", "serie c", "champions", "europa league",
        "conference league", "coppa italia", "monza", "reggina", "partita", "gol",
@@ -151,14 +162,14 @@ sections:
   - id: f1
     label: F1 e MotoGP
     icon: "🏎️"
-    pool: 10
-    show: 2
+    pool: 12
+    show: 3
 
   - id: mercati
     label: Mercati e Bitcoin
     icon: "📈"
-    pool: 6
-    show: 2
+    pool: 12
+    show: 3
 
 # ------------------------------------------------------------
 #  FONTI
@@ -337,6 +348,31 @@ sources:
     url: "https://www.tvblog.it/rss"
     sections: [cinema]
 
+  - name: "ANSA Cinema"
+    type: rss
+    url: "https://www.ansa.it/sito/notizie/cultura/cinema/cinema_rss.xml"
+    sections: [cinema]
+
+  - name: "Repubblica Spettacoli"
+    type: rss
+    url: "https://www.repubblica.it/rss/spettacoli/rss2.0.xml"
+    sections: [cinema]
+
+  - name: "Movieplayer"
+    type: rss
+    url: "https://movieplayer.it/feed/"
+    sections: [cinema]
+
+  - name: "Ciak"
+    type: rss
+    url: "https://www.ciakmagazine.it/feed/"
+    sections: [cinema]
+
+  - name: "TV Sorrisi e Canzoni"
+    type: rss
+    url: "https://www.sorrisi.com/feed/"
+    sections: [cinema]
+
   - name: "Nuove uscite"
     type: bing
     q: "nuove uscite cinema streaming Netflix Prime Video Disney+"
@@ -353,6 +389,18 @@ sources:
     sections: [cinema]
 
   # ---------------- Calcio ----------------
+  - name: "ANSA Sport Calcio"
+    type: rss
+    url: "https://www.ansa.it/sito/notizie/sport/calcio/calcio_rss.xml"
+    sections: [calcio]
+    match: true
+
+  - name: "Calcio e Finanza"
+    type: rss
+    url: "https://www.calcioefinanza.it/feed/"
+    sections: [calcio]
+    match: true
+
   - name: "Partite oggi"
     type: bing
     q: "partite oggi tv"
@@ -452,4 +500,31 @@ sources:
   - name: "Borse"
     type: bing
     q: "borsa oggi Wall Street Nasdaq futures"
+    sections: [mercati]
+
+  - name: "Wall Street chiusura"
+    type: bing
+    q: "Wall Street S&P 500 Nasdaq chiusura mercati azionari"
+    sections: [mercati]
+    windowHours: 48
+
+  - name: "Bitcoin cause"
+    type: bing
+    q: "Bitcoin prezzo ETF afflussi Federal Reserve"
+    sections: [mercati]
+    windowHours: 48
+
+  - name: "Il Sole 24 Ore — Finanza"
+    type: rss
+    url: "https://www.ilsole24ore.com/rss/finanza.xml"
+    sections: [mercati]
+
+  - name: "Investing.com Italia"
+    type: rss
+    url: "https://it.investing.com/rss/news_285.rss"
+    sections: [mercati]
+
+  - name: "Wall Street Italia"
+    type: rss
+    url: "https://www.wallstreetitalia.com/feed/"
     sections: [mercati]
