@@ -2,11 +2,11 @@
   "date": "2026-12-10",
   "dateLong": "Giovedì 10 dicembre",
   "dateShort": "gio 10 dic",
-  "generatedAt": "2026-12-10T09:56:01.246Z",
+  "generatedAt": "2026-12-10T10:17:04.601Z",
   "weather": {
     "place": "Lissone",
-    "temp": 6.6,
-    "feels": 4.4,
+    "temp": 7.9,
+    "feels": 5.7,
     "min": -1.1,
     "max": 10,
     "rain": 0,
@@ -16,41 +16,45 @@
   "markets": {
     "crypto": [
       {
-        "label": "BTC",
+        "code": "BTC",
+        "label": "Bitcoin",
         "symbol": "₿",
-        "price": 43971,
-        "change": -0.7676584476782047,
+        "price": 43991,
+        "change": -1.319022411405733,
         "currency": "EUR",
         "spark": "M2.0,2.0 L6.6,6.1 L11.1,4.4 L15.7,3.0 L20.3,2.5 L24.9,4.8 L29.4,4.0 L34.0,3.9 L38.6,4.5 L43.1,5.2 L47.7,4.3 L52.3,4.5 L56.9,4.2 L61.4,5.1 L66.0,12.8 L70.6,22.9 L75.1,26.0 L79.7,21.5 L84.3,20.4 L88.9,20.6 L93.4,16.6 L98.0,20.1"
       }
     ],
     "etfs": [
       {
+        "code": "SWDA",
         "symbol": "SWDA",
         "label": "Mondo (MSCI World)",
         "short": "SWDA",
-        "price": 127.56,
-        "change": -0.55,
+        "price": 127.55,
+        "change": -0.56,
         "currency": "EUR",
         "spark": "",
         "asOf": "2026-12-10"
       },
       {
+        "code": "CSPX",
         "symbol": "CSPX",
         "label": "S&P 500",
         "short": "CSPX",
-        "price": 716.75,
+        "price": 716.71,
         "change": -0.55,
         "currency": "EUR",
         "spark": "",
         "asOf": "2026-12-10"
       },
       {
+        "code": "CNDX",
         "symbol": "CNDX",
         "label": "Nasdaq 100",
         "short": "CNDX",
-        "price": 1403.8,
-        "change": -0.9,
+        "price": 1404.3,
+        "change": -0.86,
         "currency": "EUR",
         "spark": "",
         "asOf": "2026-12-10"
@@ -58,7 +62,8 @@
     ],
     "drivers": {
       "crypto": "",
-      "etf": ""
+      "etf": "",
+      "perSymbol": {}
     }
   },
   "tv": {
@@ -67,40 +72,55 @@
         "time": "2026-12-10T18:45:00+01:00",
         "event": "Hapoel Beer Sheva – Juventus",
         "league": "UEFA Europa League",
-        "channel": "",
-        "certainty": "bassa"
+        "channel": "Sky Sport / TV8",
+        "certainty": "bassa",
+        "channelSource": "diritti TV"
       },
       {
         "time": "2026-12-10T18:45:00+01:00",
         "event": "Getafe – Inter Club d'Escaldes",
         "league": "UEFA Europa Conference League",
-        "channel": "",
-        "certainty": "bassa"
+        "channel": "Sky Sport",
+        "certainty": "bassa",
+        "channelSource": "diritti TV"
       },
       {
         "time": "2026-12-10T18:45:00+01:00",
         "event": "Riga – Atalanta",
         "league": "UEFA Europa Conference League",
-        "channel": "",
-        "certainty": "bassa"
+        "channel": "Sky Sport",
+        "certainty": "bassa",
+        "channelSource": "diritti TV"
       },
       {
         "time": "2026-12-10T21:00:00+01:00",
         "event": "AC Milan – Sunderland",
         "league": "UEFA Europa League",
-        "channel": "",
-        "certainty": "bassa"
+        "channel": "Sky Sport 1",
+        "certainty": "bassa",
+        "channelSource": "notizie"
       }
     ],
     "f1": [],
     "motogp": []
   },
+  "lead": {
+    "id": "dad73176",
+    "title": "ISEE 2027, scatta il rinnovo: Assegno unico, ADI e bonus nido a rischio riduzione o sospensione. Le scadenze, i documenti da preparare e dove presentare la nuova DSU",
+    "url": "https://www.ascuolaoggi.com/post/isee-2027-scatta-il-rinnovo-assegno-unico-adi-e-bonus-nido-a-rischio-riduzione-o-sospensione",
+    "source": "ascuolaoggi",
+    "time": "2026-12-09T16:00:00.000Z",
+    "summary": "L'attestazione ISEE scade il 31 dicembre e va aggiornata per evitare la riduzione o sospensione di Assegno unico, ADI e bonus nido.",
+    "why": "Rischio concreto sulla gestione dei sussidi familiari: devi preparare i documenti e presentare la DSU.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
   "tl_dr": [
-    "Scade il 31 dicembre l'attestazione ISEE: rischio di riduzione o sospensione per Assegno unico, ADI e bonus nido.",
-    "A Monza il Comune delibera il manto in sintetico per il campo da calcio della Promozione.",
-    "Patricia Lupi è la nuova segretaria generale della Fiom Monza e Brianza.",
-    "A Pizzo approvata una variante per accelerare i cantieri sul molo e lungomare.",
-    "Hong Kong approva una legge di sgravio fiscale sulle criptovalute per fondi privati e family office."
+    "Entro il 31 dicembre serve rinnovare l'ISEE per non perdere Assegno unico, Adi e bonus nido.",
+    "A Lissone il Comune delibera il manto in sintetico per il campo da calcio: torna a giocare in casa.",
+    "Monza registra una riduzione dei rifiuti urbani, con la differenziata che sale al 75%.",
+    "A Pizzo approvata la variante per completare i cantieri del molo Pizzapundi sulla costa.",
+    "La Federal Reserve alza i tassi di 25 punti base portando il costo del denaro al 4-4,25%."
   ],
   "sections": [
     {
@@ -109,12 +129,20 @@
       "icon": "📍",
       "items": [
         {
+          "title": "In Brianza per Natale c'è un albero parlante: dove trovarlo",
+          "url": "https://www.monzatoday.it/eventi/natale-albero-parlante-piazza-lissone.html",
+          "source": "MonzaToday",
+          "time": "2026-12-04T16:00:00.000Z",
+          "summary": "In via Santi Pietro e Paolo a Lissone torna l'albero parlante, attrazione centrale del calendario natalizio fino a gennaio.",
+          "why": "Segnala gli eventi in città nei prossimi giorni. Verifica date e luoghi se vuoi partecipare."
+        },
+        {
           "title": "Calcio Promozione. Lissone stavolta corre. Vetta in palio con Mariano: \"Il progetto continua»",
           "url": "https://www.ilgiorno.it/sport/calcio/calcio-promozione-lissone-stavolta-corre-b84950f3",
           "source": "Il Giorno",
           "time": "2026-12-04T00:03:00.000Z",
-          "summary": "Il Comune ha deliberato e si sta provvedendo a stendere il manto in sintetico per il girone di ritorno a Lissone.",
-          "why": "Incide direttamente sulla squadra locale di Promozione. Controlla lo stato dei lavori per le partite casalinghe."
+          "summary": "Il Comune di Lissone ha deliberato il rifacimento in sintetico del campo sportivo per far terminare l'esilio alla squadra.",
+          "why": "Impatta sulla squadra di calcio locale e sulla gestione degli impianti cittadini."
         }
       ]
     },
@@ -124,20 +152,20 @@
       "icon": "🏙️",
       "items": [
         {
-          "title": "Patricia Lupi corona il suo sogno: è la terza donna alla guida della Fiom Monza e Brianza: “Ora un approccio contrattuale”",
-          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/patricia-lupi-corona-sogno-terza-donna-alla-guida-fiom-xcdkq37v",
-          "source": "Il Giorno — Monza e Brianza",
-          "time": "2026-12-10T01:00:00.000Z",
-          "summary": "Patricia Lupi è stata nominata nuova segretaria generale della Fiom Monza e Brianza.",
-          "why": "Rilevante per il panorama sindacale e industriale locale. Tieni monitorati i futuri sviluppi contrattuali."
-        },
-        {
           "title": "Monza produce sempre meno rifiuti. E tre su quattro adesso finiscono nella differenziata",
           "url": "https://www.ilgiorno.it/monza-brianza/cronaca/monza-produce-sempre-meno-rifiuti-42438124",
           "source": "Il Giorno — Monza e Brianza",
           "time": "2026-12-10T05:53:04.000Z",
-          "summary": "Nel periodo fra il 2015 e il 2025 ogni cittadino a Monza ha prodotto in media 74,47 chili in meno di scarti generici.",
-          "why": "Mostra l'andamento della raccolta differenziata in città e l'impatto ecologico locale."
+          "summary": "Tra il 2015 e il 2025 ogni cittadino di Monza ha prodotto in media 74 chili in meno di rifiuti indifferenziati.",
+          "why": "Traccia i dati ambientali e la gestione dei rifiuti nella tua città."
+        },
+        {
+          "title": "Patricia Lupi corona il suo sogno: è la terza donna alla guida della Fiom Monza e Brianza: “Ora un approccio contrattuale”",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/patricia-lupi-corona-sogno-terza-donna-alla-guida-fiom-xcdkq37v",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-10T01:00:00.000Z",
+          "summary": "Patricia Lupi è la nuova segretaria generale della Fiom Cgil di Monza e Brianza per affrontare la complessa fase industriale.",
+          "why": "Rilevante per il quadro sindacale e produttivo del territorio brianzolo."
         }
       ]
     },
@@ -151,8 +179,16 @@
           "url": "https://www.ascuolaoggi.com/post/isee-2027-scatta-il-rinnovo-assegno-unico-adi-e-bonus-nido-a-rischio-riduzione-o-sospensione",
           "source": "ascuolaoggi",
           "time": "2026-12-09T16:00:00.000Z",
-          "summary": "L'attestazione ISEE scade il 31 dicembre: rischio riduzione o sospensione per Assegno unico, ADI e bonus nido.",
-          "why": "Riguarda direttamente i sussidi familiari. Devi presentare la nuova DSU prima della scadenza per evitare blocchi."
+          "summary": "L'attestazione ISEE scade il 31 dicembre e va aggiornata per evitare la riduzione o sospensione di Assegno unico, ADI e bonus nido.",
+          "why": "Rischio concreto sulla gestione dei sussidi familiari: devi preparare i documenti e presentare la DSU."
+        },
+        {
+          "title": "Bonus asilo nido 2026: ricevute, scadenze e come aggiornare la domanda per il 2027",
+          "url": "https://www.lapiazzaweb.it/news/attualita/849246/bonus-asilo-nido-2026-ricevute-scadenze-e-come-aggiornare-la-domanda-per-il-2027.html",
+          "source": "La Piazza Web",
+          "time": "2026-12-08T01:58:00.000Z",
+          "summary": "Dal 2026 la domanda per il bonus asilo nido assume validità pluriennale, semplificando la procedura per le famiglie.",
+          "why": "Evita di ripetere l'intera pratica ogni anno. Verifica i requisiti per il prossimo anno."
         }
       ]
     },
@@ -162,12 +198,20 @@
       "icon": "💼",
       "items": [
         {
-          "title": "Inps, 4,77 milioni gli stranieri iscritti nel 2025, 86% lavoratori",
-          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/inps-477-milioni-gli-stranieri-iscritti-nel-2025-86-lavoratori_c19696cc-b044-41dd-97b8-94ecdd16f5ae.html",
+          "title": "Warsh, 'l'inflazione rimane elevata, garantiremo la stabilità dei prezzi'",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-linflazione-rimane-elevata-garantiremo-la-stabilita-dei-prezzi_5d83fb2e-1de9-492b-8f5a-6520c8cd4ded.html",
           "source": "ANSA Economia",
-          "time": "2026-12-10T09:41:47.000Z",
-          "summary": "Crescita del 2,61% sul 2024. Oltre un milione in più sul 2016",
-          "why": ""
+          "time": "2026-12-09T19:49:16.000Z",
+          "summary": "Warsh dichiara che l'inflazione rimane elevata e che la priorità resta la stabilità dei prezzi e il sostegno all'occupazione.",
+          "why": "Indica le prospettive macroeconomiche generali che influenzano i mercati e il lavoro."
+        },
+        {
+          "title": "Spotify taglia 400 posti di lavoro, non esclude altre riduzioni nel 2027",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/spotify-taglia-400-posti-di-lavoro-non-esclude-altre-riduzioni-nel_4e4d3ad9-5f5a-40a6-b070-653202f382eb.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-09T10:53:23.000Z",
+          "summary": "Spotify annuncia un taglio di 400 posti di lavoro a causa della riorganizzazione legata anche all'intelligenza artificiale.",
+          "why": "Monitora le dinamiche globali dell'occupazione nei settori digitali e tecnologici."
         }
       ]
     },
@@ -181,16 +225,16 @@
           "url": "https://www.zoom24.it/news/159538646534/molo-lungomare-pizzo-cantieri-accelerare",
           "source": "Zoom24",
           "time": "2026-12-10T09:44:00.000Z",
-          "summary": "Approvata una variante per completare il molo Pizzapundi a Pizzo e mettere in sicurezza la costa.",
-          "why": "Interessa la viabilità marittima e la sicurezza del territorio d'origine. Verifica l'avanzamento dei cantieri."
+          "summary": "Approvata una variante a Pizzo per accelerare i cantieri del molo Pizzapundi e mettere in sicurezza la costa.",
+          "why": "Segnala gli interventi pubblici e di messa in sicurezza nel tuo territorio d'origine."
         },
         {
-          "title": "Sostegno scolastico, altri cinque posti in deroga per le scuole del Vibonese. Ecco dove",
-          "url": "https://www.zoom24.it/news/296977600006/sostegno-scolastico-cinque-posti-deroga-scuole-vibonese",
-          "source": "Zoom24",
-          "time": "2026-12-10T08:57:13.000Z",
-          "summary": "Assegnati cinque ulteriori posti in deroga per il sostegno scolastico nelle scuole della provincia di Vibo Valentia.",
-          "why": "Migliora i servizi scolastici locali nella provincia d'origine."
+          "title": "Ferrovie Taurensi, Ranuccio presenta una mozione in Consiglio regionale",
+          "url": "https://www.corrieredellacalabria.it/2026/12/10/ferrovie-taurensi-ranuccio-presenta-una-mozione-in-consiglio-regionale/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-10T08:24:05.000Z",
+          "summary": "Presentata in Consiglio regionale una mozione per realizzare una moderna metropolitana di superficie nella Piana di Gioia Tauro.",
+          "why": "Rilevante per i trasporti e le infrastrutture nell'area calabrese di riferimento."
         }
       ]
     },
@@ -200,12 +244,20 @@
       "icon": "🎬",
       "items": [
         {
-          "title": "The Exit 8 è il nuovo horror tratto da un videogioco che fa sembrare Backrooms roba da poco",
-          "url": "https://www.bestmovie.it/news/the-exit-8-horror-videogioco-cinema-backrooms/984108/",
+          "title": "Film e serie in streaming per questo weekend: cosa vedere su Netflix, Disney+ e altro dall’11 dicembre",
+          "url": "https://www.bestmovie.it/news/film-serie-streaming-weekend-cosa-vedere-netflix-disney-prime-apple/984118/",
           "source": "Bestmovie",
-          "time": "2026-12-10T09:40:51.000Z",
-          "summary": "The Exit 8 è il nuovo film horror tratto da un videogioco in arrivo al cinema.",
-          "why": "Nuova uscita cinematografica di genere. Valuta la visione se ti interessa l'adattamento da videogiochi."
+          "time": "2026-12-10T10:04:32.000Z",
+          "summary": "Tra le novità in streaming del weekend arrivano il ritorno di Cameron Diaz e il finale di Maxton Hall su Prime e Netflix.",
+          "why": "Offerta di intrattenimento per il tempo libero sulle principali piattaforme."
+        },
+        {
+          "title": "“Dune” è un thriller politico. Villeneuve: “Un monito contro chi usa la religione per avere potere”",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/10/news/dune_e_un_thriller_politico_villeneuve_un_monito_contro_chi_usa_le_religione_per_avere_potere-425784641/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-10T08:56:55.000Z",
+          "summary": "Il regista Denis Villeneuve definisce Dune un thriller politico e un monito contro l'uso della religione per il potere.",
+          "why": "Approfondimento sull'uscita cinematografica in arrivo a dicembre."
         }
       ]
     },
@@ -215,12 +267,28 @@
       "icon": "⚽",
       "items": [
         {
-          "title": "Reggina in agguato. Vibonese, testa all’Avola",
-          "url": "https://catanzaro.gazzettadelsud.it/articoli/calcio/2026/12/10/reggina-in-agguato-vibonese-testa-allavola-74bbba9b-30b0-4d21-b172-b78cb0f94bec/",
-          "source": "Gazzetta del Sud - Catanzaro",
-          "time": "2026-12-10T00:33:00.000Z",
-          "summary": "La Reggina è in agguato nella lotta per la vetta della classifica, mentre la Vibonese sposta l'attenzione sulla prossima trasferta siciliana contro l'Avola.",
-          "why": "Aggiornamento sul campionato della Reggina."
+          "title": "Champions League: Inter beffata nel recupero, il Borussia la ribalta",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/champions-league-inter-beffata-nel-recupero-il-borussia-la-ribalta_7acb1e56-bcae-41a1-ac72-707bf151bc29.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-10T06:18:01.000Z",
+          "summary": "L'Inter viene beffata nel recupero dal Borussia Dortmund che la ribalta sul 2-1, complicando la qualificazione diretta in Champions League. A Siviglia finisce 0-0 tra il Betis e il Como.",
+          "why": "Risultati e resoconto delle squadre italiane impegnate nelle competizioni europee."
+        },
+        {
+          "title": "Il pareggio con il Betis porta il Como almeno ai playoff Champions: volano i ricavi UEFA",
+          "url": "https://www.calcioefinanza.it/2026/12/10/ricavi-champions-league-como-2026-2027/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-10T08:45:36.000Z",
+          "summary": "Il pareggio ottenuto contro il Betis garantisce al Como l'accesso almeno ai playoff di Champions League, portando importanti ricavi UEFA nelle casse del club lariano.",
+          "why": "Aggiornamento sui traguardi europei del Como in Champions League."
+        },
+        {
+          "title": "Offese al ds della Roma D'Amico, ammenda di 10.000 euro a Luca Percassi",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/10/offese-al-ds-della-roma-damico-ammenda-di-10.000-euro-a-luca-percassi_7c0f82b1-69ac-4524-aa64-b287321b08b2.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-10T10:03:58.000Z",
+          "summary": "Ammenda di 10.000 euro inflitta a Luca Percassi per offese al ds della Roma D'Amico in seguito alla partita del 5 settembre; il denaro sarà devoluto alla comunità di Sant'Egidio.",
+          "why": "Provvedimento disciplinare ufficiale nel campionato italiano."
         }
       ]
     },
@@ -234,16 +302,24 @@
           "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
           "source": "Autosport",
           "time": "2026-12-10T09:13:34.000Z",
-          "summary": "Il team principal della Ferrari Frederic Vasseur ha dichiarato che sono evidenti i punti su cui la scuderia deve migliorare in vista della stagione di F1 2027.",
-          "why": "Dichiarazioni ufficiali Ferrari sulla F1."
+          "summary": "Il team principal della Ferrari, Fred Vasseur, ha dichiarato che sono evidenti i punti deboli su cui la scuderia deve migliorare in vista della stagione di Formula 1 del 2027.",
+          "why": "Dichiarazioni ufficiali sui piani futuri della Ferrari in F1."
         },
         {
           "title": "Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season",
           "url": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
           "source": "Motorsport.com",
           "time": "2026-12-10T00:31:08.000Z",
-          "summary": "McLaren Racing ha annunciato che Ella Häkkinen, figlia di Mika Häkkinen, gareggerà nel campionato F1 Academy 2027 a bordo di una vettura Rodin.",
-          "why": "Ufficialità ingaggio F1 Academy."
+          "summary": "La McLaren ha annunciato che Ella Häkkinen, figlia di Mika, farà parte del team per la stagione 2027 della F1 Academy.",
+          "why": "Ufficialità di mercato e sviluppo piloti per il campionato."
+        },
+        {
+          "title": "Marc Marquez's title celebration in Barcelona postponed after 50,000 ticket requests",
+          "url": "https://www.motorsport.com/motogp/news/marc-marquez-barcelona-celebration-postponed/10881911/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-10T07:18:00.000Z",
+          "summary": "L'evento celebrativo per il titolo di Marc Marquez a Barcellona, previsto inizialmente per il 12 dicembre, è stato posticipato in occasione del Gran Premio di Catalogna MotoGP del 2027.",
+          "why": "Comunicazione ufficiale sul rinvio di un evento della MotoGP."
         }
       ]
     },
@@ -253,19 +329,33 @@
       "icon": "📈",
       "items": [
         {
-          "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
-          "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+          "title": "Fed alza i tassi di 25 punti base e annuncia nuovi aumenti nel 2027. Trump su tutte le furie",
+          "url": "https://www.wallstreetitalia.com/fed-alza-i-tassi-di-25-punti-base-e-annuncia-nuovi-aumenti-nel-2027-trump-su-tutte-le-furie/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-10T08:16:16.000Z",
+          "summary": "La Federal Reserve alza i tassi al 4%-4,25% e prevede ulteriori strette nel 2027, con reazioni forti dei mercati.",
+          "why": "Influenza direttamente i tassi d'interesse, i mutui e i rendimenti dei tuoi investimenti finanziari."
+        },
+        {
+          "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+          "url": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
           "source": "The Block",
-          "time": "2026-12-10T09:37:13.000Z",
-          "summary": "Hong Kong ha approvato una legge di sgravio fiscale sulle criptovalute per fondi privati e family office.",
-          "why": "Influisce sul mercato crypto globale. Monitora gli effetti sui flussi di capitali istituzionali."
+          "time": "2026-12-10T10:09:13.000Z",
+          "summary": "Le istituzioni europee raggiungono un accordo sul quadro giuridico per la creazione dell'euro digitale in vista del pilota 2027.",
+          "why": "Novità regolatoria fondamentale per il futuro dei pagamenti digitali e della valuta europea."
         }
       ]
     }
   ],
   "drivers": {
-    "crypto": "Bitcoin è sceso a causa del rialzo dei tassi di interesse di 25 punti base deciso dalla Federal Reserve, nonostante le pressioni per i tagli.",
-    "etf": "Nessuna causa evidente nelle notizie di oggi."
+    "crypto": "Giù dell'1,32% oggi. Nessuna causa specifica nelle notizie crypto odierne, che registrano solo l'estensione delle esenzioni fiscali per i fondi a Hong Kong.",
+    "etf": "In calo dello 0,56% nella seduta. I mercati risentono della stretta monetaria con la Fed che alza i tassi al 4%-4,25% e preannuncia ulteriori aumenti.",
+    "perSymbol": {
+      "BTC": "Giù dell'1,32% oggi. Nessuna causa specifica nelle notizie crypto odierne, che registrano solo l'estensione delle esenzioni fiscali per i fondi a Hong Kong.",
+      "SWDA": "In calo dello 0,56% nella seduta. I mercati risentono della stretta monetaria con la Fed che alza i tassi al 4%-4,25% e preannuncia ulteriori aumenti.",
+      "CSPX": "In calo dello 0,55% nella seduta. L'indice azionario sconta le decisioni della Federal Reserve sui tassi e l'attesa per i prossimi dati sull'inflazione.",
+      "CNDX": "Giù dello 0,86% nella seduta. Il comparto tecnologico soffre la decisione della Fed sui tassi e gli avvisi di Nvidia su possibili multe significative."
+    }
   },
   "llm": {
     "provider": "gemini",
@@ -277,11 +367,11 @@
     "1 fonti non raggiungibili."
   ],
   "stats": {
-    "sourcesTotal": 49,
-    "sourcesOk": 48,
+    "sourcesTotal": 61,
+    "sourcesOk": 60,
     "sourcesFail": 1,
-    "fetched": 893,
-    "assigned": 219,
+    "fetched": 1102,
+    "assigned": 329,
     "errors": [
       {
         "source": "Comune di Lissone",
