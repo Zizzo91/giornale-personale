@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-10",
+  "dateLong": "Giovedì 10 dicembre",
+  "dateShort": "gio 10 dic",
+  "generatedAt": "2026-12-10T09:56:01.246Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 6.6,
+    "feels": 4.4,
+    "min": -1.1,
+    "max": 10,
+    "rain": 0,
+    "icon": "☁️",
+    "label": "nuvoloso"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "label": "BTC",
+        "symbol": "₿",
+        "price": 43971,
+        "change": -0.7676584476782047,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,6.1 L11.1,4.4 L15.7,3.0 L20.3,2.5 L24.9,4.8 L29.4,4.0 L34.0,3.9 L38.6,4.5 L43.1,5.2 L47.7,4.3 L52.3,4.5 L56.9,4.2 L61.4,5.1 L66.0,12.8 L70.6,22.9 L75.1,26.0 L79.7,21.5 L84.3,20.4 L88.9,20.6 L93.4,16.6 L98.0,20.1"
+      }
+    ],
+    "etfs": [
+      {
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 127.56,
+        "change": -0.55,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-10"
+      },
+      {
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 716.75,
+        "change": -0.55,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-10"
+      },
+      {
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1403.8,
+        "change": -0.9,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-10"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": ""
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "2026-12-10T18:45:00+01:00",
+        "event": "Hapoel Beer Sheva – Juventus",
+        "league": "UEFA Europa League",
+        "channel": "",
+        "certainty": "bassa"
+      },
+      {
+        "time": "2026-12-10T18:45:00+01:00",
+        "event": "Getafe – Inter Club d'Escaldes",
+        "league": "UEFA Europa Conference League",
+        "channel": "",
+        "certainty": "bassa"
+      },
+      {
+        "time": "2026-12-10T18:45:00+01:00",
+        "event": "Riga – Atalanta",
+        "league": "UEFA Europa Conference League",
+        "channel": "",
+        "certainty": "bassa"
+      },
+      {
+        "time": "2026-12-10T21:00:00+01:00",
+        "event": "AC Milan – Sunderland",
+        "league": "UEFA Europa League",
+        "channel": "",
+        "certainty": "bassa"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "tl_dr": [
+    "Scade il 31 dicembre l'attestazione ISEE: rischio di riduzione o sospensione per Assegno unico, ADI e bonus nido.",
+    "A Monza il Comune delibera il manto in sintetico per il campo da calcio della Promozione.",
+    "Patricia Lupi è la nuova segretaria generale della Fiom Monza e Brianza.",
+    "A Pizzo approvata una variante per accelerare i cantieri sul molo e lungomare.",
+    "Hong Kong approva una legge di sgravio fiscale sulle criptovalute per fondi privati e family office."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Calcio Promozione. Lissone stavolta corre. Vetta in palio con Mariano: \"Il progetto continua»",
+          "url": "https://www.ilgiorno.it/sport/calcio/calcio-promozione-lissone-stavolta-corre-b84950f3",
+          "source": "Il Giorno",
+          "time": "2026-12-04T00:03:00.000Z",
+          "summary": "Il Comune ha deliberato e si sta provvedendo a stendere il manto in sintetico per il girone di ritorno a Lissone.",
+          "why": "Incide direttamente sulla squadra locale di Promozione. Controlla lo stato dei lavori per le partite casalinghe."
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Patricia Lupi corona il suo sogno: è la terza donna alla guida della Fiom Monza e Brianza: “Ora un approccio contrattuale”",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/patricia-lupi-corona-sogno-terza-donna-alla-guida-fiom-xcdkq37v",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-10T01:00:00.000Z",
+          "summary": "Patricia Lupi è stata nominata nuova segretaria generale della Fiom Monza e Brianza.",
+          "why": "Rilevante per il panorama sindacale e industriale locale. Tieni monitorati i futuri sviluppi contrattuali."
+        },
+        {
+          "title": "Monza produce sempre meno rifiuti. E tre su quattro adesso finiscono nella differenziata",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/monza-produce-sempre-meno-rifiuti-42438124",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-10T05:53:04.000Z",
+          "summary": "Nel periodo fra il 2015 e il 2025 ogni cittadino a Monza ha prodotto in media 74,47 chili in meno di scarti generici.",
+          "why": "Mostra l'andamento della raccolta differenziata in città e l'impatto ecologico locale."
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "ISEE 2027, scatta il rinnovo: Assegno unico, ADI e bonus nido a rischio riduzione o sospensione. Le scadenze, i documenti da preparare e dove presentare la nuova DSU",
+          "url": "https://www.ascuolaoggi.com/post/isee-2027-scatta-il-rinnovo-assegno-unico-adi-e-bonus-nido-a-rischio-riduzione-o-sospensione",
+          "source": "ascuolaoggi",
+          "time": "2026-12-09T16:00:00.000Z",
+          "summary": "L'attestazione ISEE scade il 31 dicembre: rischio riduzione o sospensione per Assegno unico, ADI e bonus nido.",
+          "why": "Riguarda direttamente i sussidi familiari. Devi presentare la nuova DSU prima della scadenza per evitare blocchi."
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Inps, 4,77 milioni gli stranieri iscritti nel 2025, 86% lavoratori",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/inps-477-milioni-gli-stranieri-iscritti-nel-2025-86-lavoratori_c19696cc-b044-41dd-97b8-94ecdd16f5ae.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-10T09:41:47.000Z",
+          "summary": "Crescita del 2,61% sul 2024. Oltre un milione in più sul 2016",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Molo e lungomare, a Pizzo cantieri da accelerare",
+          "url": "https://www.zoom24.it/news/159538646534/molo-lungomare-pizzo-cantieri-accelerare",
+          "source": "Zoom24",
+          "time": "2026-12-10T09:44:00.000Z",
+          "summary": "Approvata una variante per completare il molo Pizzapundi a Pizzo e mettere in sicurezza la costa.",
+          "why": "Interessa la viabilità marittima e la sicurezza del territorio d'origine. Verifica l'avanzamento dei cantieri."
+        },
+        {
+          "title": "Sostegno scolastico, altri cinque posti in deroga per le scuole del Vibonese. Ecco dove",
+          "url": "https://www.zoom24.it/news/296977600006/sostegno-scolastico-cinque-posti-deroga-scuole-vibonese",
+          "source": "Zoom24",
+          "time": "2026-12-10T08:57:13.000Z",
+          "summary": "Assegnati cinque ulteriori posti in deroga per il sostegno scolastico nelle scuole della provincia di Vibo Valentia.",
+          "why": "Migliora i servizi scolastici locali nella provincia d'origine."
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "The Exit 8 è il nuovo horror tratto da un videogioco che fa sembrare Backrooms roba da poco",
+          "url": "https://www.bestmovie.it/news/the-exit-8-horror-videogioco-cinema-backrooms/984108/",
+          "source": "Bestmovie",
+          "time": "2026-12-10T09:40:51.000Z",
+          "summary": "The Exit 8 è il nuovo film horror tratto da un videogioco in arrivo al cinema.",
+          "why": "Nuova uscita cinematografica di genere. Valuta la visione se ti interessa l'adattamento da videogiochi."
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Reggina in agguato. Vibonese, testa all’Avola",
+          "url": "https://catanzaro.gazzettadelsud.it/articoli/calcio/2026/12/10/reggina-in-agguato-vibonese-testa-allavola-74bbba9b-30b0-4d21-b172-b78cb0f94bec/",
+          "source": "Gazzetta del Sud - Catanzaro",
+          "time": "2026-12-10T00:33:00.000Z",
+          "summary": "La Reggina è in agguato nella lotta per la vetta della classifica, mentre la Vibonese sposta l'attenzione sulla prossima trasferta siciliana contro l'Avola.",
+          "why": "Aggiornamento sul campionato della Reggina."
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
+          "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-10T09:13:34.000Z",
+          "summary": "Il team principal della Ferrari Frederic Vasseur ha dichiarato che sono evidenti i punti su cui la scuderia deve migliorare in vista della stagione di F1 2027.",
+          "why": "Dichiarazioni ufficiali Ferrari sulla F1."
+        },
+        {
+          "title": "Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season",
+          "url": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-10T00:31:08.000Z",
+          "summary": "McLaren Racing ha annunciato che Ella Häkkinen, figlia di Mika Häkkinen, gareggerà nel campionato F1 Academy 2027 a bordo di una vettura Rodin.",
+          "why": "Ufficialità ingaggio F1 Academy."
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+          "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+          "source": "The Block",
+          "time": "2026-12-10T09:37:13.000Z",
+          "summary": "Hong Kong ha approvato una legge di sgravio fiscale sulle criptovalute per fondi privati e family office.",
+          "why": "Influisce sul mercato crypto globale. Monitora gli effetti sui flussi di capitali istituzionali."
+        }
+      ]
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin è sceso a causa del rialzo dei tassi di interesse di 25 punti base deciso dalla Federal Reserve, nonostante le pressioni per i tagli.",
+    "etf": "Nessuna causa evidente nelle notizie di oggi."
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "1 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 49,
+    "sourcesOk": 48,
+    "sourcesFail": 1,
+    "fetched": 893,
+    "assigned": 219,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
