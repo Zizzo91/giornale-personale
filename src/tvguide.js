@@ -1,5 +1,9 @@
-import { fetchText } from "./lib/http.js";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+import { fetchText, UA } from "./lib/http.js";
 import { decodeEntities, norm } from "./lib/text.js";
+
+const run = promisify(execFile);
 
 const SOURCE_URL = "https://t.me/s/CampioneIT";
 const CPOP_INDEX = "https://cpop.it/categorie/attualita";
@@ -314,32 +318,53 @@ export function parseCpopArticle(html, dateISO) {
   return { entries: [], title: "", date: "" };
 }
 
+/**
+ * Alcune CDN (CronacaPop) rispondono 403 al TLS fingerprint di Node/undici
+ * ma servono la pagina a curl. Teniamo Node come prima scelta e curl come
+ * riserva solo per questa fonte, senza cambiare le altre.
+ */
+async function fetchCpop(url) {
+  try {
+    return await fetchText(url, { timeout: 15000, retries: 1, accept: "text/html" });
+  } catch (err) {
+    if (process.platform === "win32") throw err;
+    try {
+      const { stdout } = await run(
+        "curl",
+        [
+          "-sSfL",
+          "--max-time",
+          "20",
+          "-A",
+          UA,
+          "-H",
+          "Accept-Language: it-IT,it;q=0.9",
+          url,
+        ],
+        { timeout: 25000, maxBuffer: 8 * 1024 * 1024 }
+      );
+      if (!stdout || stdout.length < 500) throw err;
+      return stdout;
+    } catch {
+      throw err;
+    }
+  }
+}
+
 /** Scarica il palinsesto TV di CronacaPop per la data indicata. */
 export async function getCpopTv(dateISO) {
   try {
-    const index = await fetchText(CPOP_INDEX, {
-      timeout: 15000,
-      retries: 1,
-      accept: "text/html",
-    });
+    const index = await fetchCpop(CPOP_INDEX);
     let url = findCpopUrl(index, dateISO);
     if (!url) {
       // La categoria a volte è in cache: la home pubblica lo stesso link.
-      const home = await fetchText(CPOP_BASE, {
-        timeout: 15000,
-        retries: 1,
-        accept: "text/html",
-      });
+      const home = await fetchCpop(CPOP_BASE);
       url = findCpopUrl(home, dateISO);
     }
     if (!url) {
       return { entries: [], error: "articolo di oggi non trovato", url: CPOP_INDEX };
     }
-    const html = await fetchText(url, {
-      timeout: 15000,
-      retries: 1,
-      accept: "text/html",
-    });
+    const html = await fetchCpop(url);
     const parsed = parseCpopArticle(html, dateISO);
     return {
       entries: parsed.entries,
