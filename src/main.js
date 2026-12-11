@@ -164,13 +164,14 @@ async function main() {
   if (sports.footballError) {
     console.log(`   ✗ Partite (api-football): ${sports.footballError}`);
   }
-  if (sports.guideError) {
-    console.log(`   ✗ Palinsesto TV: ${sports.guideError}`);
-  } else if (sports.guide?.length) {
+  if (sports.guide?.length) {
     const s = sports.guideSources || {};
+    const warning = sports.guideError ? ` · avviso: ${sports.guideError}` : "";
     console.log(
-      `   ✓ Palinsesto TV: ${sports.guide.length} eventi (CampioneIT ${s.campione ?? 0}, CronacaPop ${s.cpop ?? 0})`
+      `   ✓ Palinsesto TV: ${sports.guide.length} eventi (CampioneIT ${s.campione ?? 0}, CronacaPop ${s.cpop ?? 0})${warning}`
     );
+  } else if (sports.guideError) {
+    console.log(`   ✗ Palinsesto TV: ${sports.guideError}`);
   }
 
   const seenSet = seenFromPreviousDays(loadSeen(), date, config.settings?.dedupeDays || 7);
