@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-11",
+  "dateLong": "Venerdì 11 dicembre",
+  "dateShort": "ven 11 dic",
+  "generatedAt": "2026-12-11T13:03:13.151Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 10.5,
+    "feels": 7.8,
+    "min": 0.8,
+    "max": 10.9,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 43090,
+        "change": -3.0793453254070733,
+        "currency": "EUR",
+        "spark": "M2.0,5.7 L6.6,3.9 L11.1,2.6 L15.7,2.0 L20.3,4.4 L24.9,3.6 L29.4,3.4 L34.0,4.1 L38.6,4.8 L43.1,3.9 L47.7,4.1 L52.3,3.8 L56.9,4.7 L61.4,12.6 L66.0,22.9 L70.6,26.0 L75.1,21.4 L79.7,20.3 L84.3,20.5 L88.9,16.4 L93.4,20.4 L98.0,20.7"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 125.16,
+        "change": -1.45,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-11"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 703.7,
+        "change": -1.46,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-11"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1382,
+        "change": -1.69,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-11"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "2026-12-11T14:00:00+01:00",
+        "event": "Albinoleffe U20 – Monza U20",
+        "league": "Campionato Primavera - 1",
+        "channel": "",
+        "certainty": "",
+        "channelSource": ""
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "e57b2e0e",
+    "title": "Sport all’aperto, quasi 90mila euro alla Brianza: finanziate tre nuove aree tra Lissone, Monza e Villasanta",
+    "url": "https://www.mbnews.it/2026/12/sport-allaperto-quasi-90mila-euro-alla-brianza-finanziate-tre-nuove-aree-tra-lissone-monza-e-villasanta/",
+    "source": "MBNews",
+    "time": "2026-12-10T23:38:00.000Z",
+    "summary": "Regione Lombardia finanzia tre aree sportive all'aperto tra Lissone, Monza e Villasanta. Il contributo principale va a Lissone per un'area al parco Piermarini.",
+    "why": "Interesse diretto per la vivibilità e gli spazi pubblici a Lissone. Verifica l'avvio del progetto.",
+    "section": "Lissone",
+    "sectionId": "lissone"
+  },
+  "tl_dr": [
+    "Regione Lombardia finanzia tre nuove aree sportive all'aperto in Brianza, con il contributo maggiore destinato a Lissone.",
+    "Riapre in anticipo il ponte di via Zanzi a Monza, ripristinando la viabilità sul fiume Lambro in entrambe le direzioni.",
+    "Entro il 31 dicembre va presentata la domanda per il bonus asilo nido 2026, anche senza la retta pagata.",
+    "L'Istat rileva la perdita di 33 mila posti di lavoro in Italia nel terzo trimestre, con disoccupazione in aumento.",
+    "Netflix annuncia la nuova serie tv Hanno tutti ragione scritta e diretta da Paolo Sorrentino."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Sport all’aperto, quasi 90mila euro alla Brianza: finanziate tre nuove aree tra Lissone, Monza e Villasanta",
+          "url": "https://www.mbnews.it/2026/12/sport-allaperto-quasi-90mila-euro-alla-brianza-finanziate-tre-nuove-aree-tra-lissone-monza-e-villasanta/",
+          "source": "MBNews",
+          "time": "2026-12-10T23:38:00.000Z",
+          "summary": "Regione Lombardia finanzia tre aree sportive all'aperto tra Lissone, Monza e Villasanta. Il contributo principale va a Lissone per un'area al parco Piermarini.",
+          "why": "Interesse diretto per la vivibilità e gli spazi pubblici a Lissone. Verifica l'avvio del progetto."
+        },
+        {
+          "title": "Minori e mondo digitale: un incontro per riflettere sul ruolo degli adulti",
+          "url": "https://www.monzatoday.it/attualita/minori-smartphone-social-incontro-lissone.html",
+          "source": "MonzaToday",
+          "time": "2026-12-08T01:49:00.000Z",
+          "summary": "A Lissone torna la rassegna Altrove con un incontro pubblico dedicato al rapporto tra i minori, gli schermi e il mondo digitale.",
+          "why": "Evento locale di rilievo sociale per famiglie e residenti a Lissone."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Sport all’aperto in Brianza: quasi 90mila euro per Monza, Lissone e Villasanta",
+          "url": "https://www.monza-news.it/news/517213163014/sport-all-aperto-in-brianza-quasi-90mila-euro-per-monza-lissone-e-villasanta",
+          "source": "Monza-News",
+          "time": "2026-12-10T11:46:00.000Z"
+        },
+        {
+          "title": "Torna la Raccolta dei Giochi con gli Amici dei Pompieri di Lissone",
+          "url": "https://www.mbnews.it/2026/12/regali-bambini-ospedali-pompieri-lissone/",
+          "source": "MBNews",
+          "time": "2026-12-10T09:03:00.000Z"
+        },
+        {
+          "title": "L’energia del gospel e le melodie del pop a Lissone. A Carate banda e cantanti lirici tra sinfonie e opera",
+          "url": "https://www.msn.com/it-it/intrattenimento/musica/l-energia-del-gospel-e-le-melodie-del-pop-a-lissone-a-carate-banda-e-cantanti-lirici-tra-sinfonie-e-opera/ar-AA2iTUkR",
+          "source": "Il Giorno",
+          "time": "2026-12-04T20:29:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza, il ponte di via Zanzi riapre in anticipo: il Lambro non divide più la città",
+          "url": "https://www.mbnews.it/2026/12/monza-il-ponte-di-via-zanzi-riapre-in-anticipo-il-lambro-non-divide-piu-la-citta/",
+          "source": "MBNews",
+          "time": "2026-12-11T04:05:00.000Z",
+          "summary": "Il ponte di via Zanzi a Monza riapre in anticipo dopo i lavori di consolidamento, ripristinando il transito sul Lambro in entrambe le direzioni.",
+          "why": "Risolve un nodo cruciale della viabilità locale per chi si sposta tra Lissone e Monza."
+        },
+        {
+          "title": "Avanguardia al San Gerardo di Monza: impiantata per la prima volta una protesi di astragalo personalizzata in 3D",
+          "url": "https://www.ilgiorno.it/salute/avanguardia-san-gerardo-monza-impiantata-protesi-astragalo-personalizzata-3d-ebe6n05g",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-11T10:35:55.000Z",
+          "summary": "Primo impianto in Italia di una protesi di astragalo personalizzata in 3D all'ospedale San Gerardo di Monza, eseguito su un paziente con grave trauma.",
+          "why": "Segnala l'eccellenza e le innovazioni sanitarie nel principale ospedale del territorio."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il Brianteo come lo stadio del Real Betis. Una ‘Pelusciada’ durante Monza-Milan",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-brianteo-come-lo-stadio-55533710",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-11T05:30:49.000Z"
+        },
+        {
+          "title": "Ottant’anni fa dopo le bombe serviva sangue. Avis racconta le sue origini",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/ottantanni-fa-dopo-le-bombe-f49371a2",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-11T05:03:56.000Z"
+        },
+        {
+          "title": "Generazione impresa Monza e Brianza",
+          "url": "https://www.monzatoday.it/eventi/generazione-impresa-11-dicembre.html",
+          "source": "MonzaToday",
+          "time": "2026-12-11T05:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Ore 15.23 – Bonus asilo nido 2026, domande entro il 31 dicembre anche se la retta non è ancora stata pagata",
+          "url": "https://www.fiscal-focus.it/news-24/ore-15-23-bonus-asilo-nido-2026-domande-entro-il-31-dicembre-anche-se-la-retta-non-e-ancora-stata-pagata,3,191139",
+          "source": "Fiscal Focus",
+          "time": "2026-12-09T16:00:00.000Z",
+          "summary": "Scade il 31 dicembre il termine per presentare all'INPS la domanda relativa al bonus asilo nido 2026, indipendentemente dal pagamento della retta.",
+          "why": "Scadenza fiscale e assistenziale imperdibile: verifica se puoi fare domanda prima del termine."
+        },
+        {
+          "title": "Isee 2027, date del rinnovo e scadenze: si rischia l’Assegno unico al minimo",
+          "url": "https://quifinanza.it/fisco-tasse/bonus-fiscali/isee-2027-rinnovo-scadenze-assegno-unico/1027623/",
+          "source": "QuiFinanza",
+          "time": "2026-12-11T02:45:00.000Z",
+          "summary": "L'Isee 2027 va rinnovato per non ricevere l'Assegno unico al minimo: senza nuova Dsu da marzo scattano le riduzioni.",
+          "why": "Adempimento economico cruciale per evitare tagli sull'assegno unico. Va presentata la nuova Dsu."
+        },
+        {
+          "title": "Moto, scooter e bici cargo elettriche: in Lombardia incentivi fino a 5.000 euro",
+          "url": "https://www.gazzetta.it/motori/la-mia-moto/10-12-2026/incentivi-lombardia-2026-per-moto-scooter-elettrici-e-cargo-bike-importi-e-requisiti.shtml",
+          "source": "La Gazzetta dello Sport",
+          "time": "2026-12-10T10:16:00.000Z",
+          "summary": "Regione Lombardia stanzia 2,3 milioni di euro in incentivi fino a 5.000 euro per l'acquisto di moto, scooter, microcar e bici cargo elettriche.",
+          "why": "Contributo economico regionale per la mobilità sostenibile: verifica i requisiti per accedere al bando."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Censi, 'su contactless-Atm numeri contenuti e rimborsi già fatti'",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/11/censi-su-contactless-atm-numeri-contenuti-e-rimborsi-gia-fatti_ef6d29ae-d1e9-4733-960c-4045ebb9e581.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-11T11:17:39.000Z"
+        },
+        {
+          "title": "Bonus in scadenza a dicembre 2026: quali rischiano di sparire nel 2027",
+          "url": "https://www.trend-online.com/2026/12/11/bonus-2026-in-scadenza/",
+          "source": "Trend Online",
+          "time": "2026-12-11T02:19:00.000Z"
+        },
+        {
+          "title": "Gelo nelle aule, a Cremona gli studenti abbandonano la scuola",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/10/gelo-nelle-aule-a-cremona-gli-studenti-abbandonano-la-scuola_ba97d8a4-5c2b-441f-a114-bed0fe572124.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-10T17:44:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Istat, l’Italia perde 33 mila posti di lavoro nel terzo trimestre e sale la disoccupazione",
+          "url": "https://www.milanofinanza.it/news/lavoro-l-occupazione-rallenta-33-mila-posti-in-meno-nel-terzo-trimestre-disoccupati-in-aumento-202612111222453142",
+          "source": "Milano Finanza",
+          "time": "2026-12-11T04:25:00.000Z",
+          "summary": "L'Istat registra la perdita di 33 mila posti di lavoro in Italia nel terzo trimestre, contestualmente all'aumento del tasso di disoccupazione.",
+          "why": "Fotografia macroeconomica essenziale per monitorare lo stato del mercato del lavoro nazionale."
+        },
+        {
+          "title": "Ex Ilva, i sindacati convocati a Palazzo Chigi il 17 dicembre",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/ex-ilva-sindacati-convocati-a-palazzo-chigi-il-17-dicembre_135cddaf-91f5-4bd1-b33c-6baeb12821a1.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-11T10:37:29.000Z",
+          "summary": "I sindacati sono stati convocati a Palazzo Chigi il 17 dicembre per fare il punto sulla vertenza legata all'Ex Ilva.",
+          "why": "Aggiornamento cruciale sulle trattative industriali e occupazionali di rilevanza nazionale."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Inps, nei prossimi 10 anni un terzo dei lavoratori pubblici avrà l'età per la pensione",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/inps-nei-prossimi-10-anni-un-terzo-lavoratori-pubblici-avra-leta-per_3e51b318-aa22-4acf-ae02-b391e380eed3.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-11T10:43:32.000Z"
+        },
+        {
+          "title": "Lavoro, occupati in calo nel trimestre ma confermano forte crescita sul 2025",
+          "url": "https://finanza.repubblica.it/News/2026/12/11/lavoro_occupati_in_calo_nel_trimestre_ma_confermano_forte_crescita_sul_2025-53/",
+          "source": "Economia e Finanza - Repubblica.it",
+          "time": "2026-12-11T04:00:00.000Z"
+        },
+        {
+          "title": "Lavoro, l’Italia perde slancio: aumentano i disoccupati, crescono i contratti stabili e i costi per le imprese",
+          "url": "https://euroborsa.it/lavoro-italia-terzo-trimestre-2026.aspx",
+          "source": "euroborsa",
+          "time": "2026-12-11T02:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Vibo, rubati gli addobbi di Natale all'ospedale \"Jazzolino\"",
+          "url": "https://www.zoom24.it/news/416162942470/vibo-rubati-addobbi-natale-ospedale-jazzolino",
+          "source": "Zoom24",
+          "time": "2026-12-11T11:19:00.000Z",
+          "summary": "Ignoti hanno rubato gli addobbi natalizi dall'albero allestito dal personale sanitario nel reparto di Radiologia dell'ospedale di Vibo Valentia.",
+          "why": "Cronaca locale che tocca la comunità di riferimento nel Vibonese."
+        },
+        {
+          "title": "Festa del Cioccolato a Vibo, Ketty De Luca replica: \"L'evento non è organizzato dal Comune\"",
+          "url": "https://www.zoom24.it/news/261544119814/festa-cioccolato-vibo-ketty-de-luca-replica-evento",
+          "source": "Zoom24",
+          "time": "2026-12-11T10:51:00.000Z",
+          "summary": "L'assessore comunale al Commercio di Vibo Valentia, Ketty De Luca, precisa che la Festa del Cioccolato non è organizzata direttamente dal Comune.",
+          "why": "Aggiornamento amministrativo e politico sulle attività ed eventi nel territorio di Vibo."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Sequestro da 300mila euro tra Reggio Calabria e Milano, sigilli a una palazzina",
+          "url": "https://www.corrieredellacalabria.it/2026/12/11/sequestro-da-300mila-euro-tra-reggio-calabria-e-milano-sigilli-a-una-palazzina/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-11T13:00:04.000Z"
+        },
+        {
+          "title": "M5S Vibo, sostegno al taglio degli stipendi dei consiglieri regionali: «Basta privilegi mentre la Calabria affonda»",
+          "url": "https://www.zoom24.it/news/175644773894/m5s-vibo-sostegno-taglio-stipendi-consiglieri-regionali",
+          "source": "Zoom24",
+          "time": "2026-12-11T12:52:00.000Z"
+        },
+        {
+          "title": "Belcastro, il Riesame revoca i domiciliari al sindaco Torchia. Annullata l’ordinanza cautelare",
+          "url": "https://www.corrieredellacalabria.it/2026/12/11/belcastro-il-riesame-revoca-i-domiciliari-al-sindaco-torchia-annullata-lordinanza-cautelare/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-11T11:42:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Paolo Sorrentino sbarca su Netflix con \"Hanno tutti ragione\": la nuova serie riporta in scena Tony Pagoda",
+          "url": "https://www.badtaste.it/articoli/paolo-sorrentino-sbarca-su-netflix-con-hanno-tutti-ragione-la-nuova-serie-riporta-in-scena-tony-pagoda",
+          "source": "BadTaste",
+          "time": "2026-12-11T12:24:31.000Z",
+          "summary": "Netflix annuncia Hanno tutti ragione, la nuova serie televisiva in quattro episodi scritta e diretta da Paolo Sorrentino e tratta dal suo romanzo.",
+          "why": "Segnalazione di una major release in arrivo sulle piattaforme streaming di riferimento."
+        },
+        {
+          "title": "A Knight of the Seven Kingdoms 2, il trailer anticipa la data delle nuove avventure di Dunk ed Egg",
+          "url": "https://movieplayer.it/news/knight-seven-kingdoms-2-trailer-nuova-avventura-dunk-egg_172404/",
+          "source": "Movieplayer",
+          "time": "2026-12-11T12:00:35.000Z",
+          "summary": "HBO Max ha pubblicato il primo teaser trailer della seconda stagione di A Knight of the Seven Kingdoms, anticipando un salto temporale.",
+          "why": "Novità sulle uscite di serie TV di punta nel panorama internazionale."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il corsetto, la recensione: una gabbia di ferro per liberare il proprio spirito",
+          "url": "https://www.badtaste.it/recensioni/il-corsetto-la-recensione-una-gabbia-di-ferro-per-liberare-il-proprio-spirito",
+          "source": "BadTaste",
+          "time": "2026-12-11T13:00:13.000Z"
+        },
+        {
+          "title": "Avengers: Doomsday, ora è ufficiale: anche QUEL personaggio sarà nel film!",
+          "url": "https://www.bestmovie.it/news/avengers-doomsday-ora-e-ufficiale-anche-quel-personaggio-sara-nel-film/984232/",
+          "source": "Bestmovie",
+          "time": "2026-12-11T12:51:24.000Z"
+        },
+        {
+          "title": "Puella Magi Madoka Magica - Il risveglio di Walpurgis, la recensione: di Santi e demoni",
+          "url": "https://www.badtaste.it/recensioni/puella-magi-madoka-magica-il-risveglio-di-walpurgis-la-recensione-di-santi-e-demoni",
+          "source": "BadTaste",
+          "time": "2026-12-11T12:45:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Udinese-Frosinone, oggi in Serie A: orario, probabili formazioni e dove vederla in tv",
+          "url": "https://www.lapresse.it/calcio/2026/12/11/udinese-frosinone-oggi-in-serie-a-orario-probabili-formazioni-e-dove-vederla-in-tv/",
+          "source": "LaPresse",
+          "time": "2026-12-10T23:37:00.000Z",
+          "summary": "Udinese-Frosinone apre la 15esima giornata di Serie A oggi venerdì 11 dicembre 2026, con orario, probabili formazioni e dove vederla in TV.",
+          "why": "Partita di Serie A e programmazione TV."
+        },
+        {
+          "title": "Calcio: Juve; Cabal operato a Londra, rientrerà tra tre mesi",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/calcio-juve-cabal-operato-a-londra-rientrera-tra-tre-mesi_f1431eb3-0f3d-4457-8cb4-57b135ee68ce.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-11T09:01:20.000Z",
+          "summary": "Il difensore della Juventus Juan Cabal è stato operato a Londra dopo un infortunio muscolare e rientrerà tra tre mesi.",
+          "why": "Infortunio e operazione per un giocatore."
+        },
+        {
+          "title": "Calcio: Roma; Mancini niente derby, distorsione caviglia con interessamento legamento",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/calcio-roma-mancini-niente-derby-distorsione-caviglia-con-interessamento-legamento_3266b50b-7c49-4065-8e1a-ea7da4061114.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-11T12:22:33.000Z",
+          "summary": "Il difensore della Roma Gianluca Mancini salterà il derby a causa di una distorsione alla caviglia con interessamento dei legamenti.",
+          "why": "Infortunio di un difensore in vista del derby."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Scatto dell’Italia nella corsa al quinto posto in Champions: sfide decisive a gennaio",
+          "url": "https://www.calcioefinanza.it/2026/12/11/ranking-quinto-posto-champions-league-2027-2028/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-11T10:01:15.000Z"
+        },
+        {
+          "title": "La Juve vince ancora ed è prima in Europa League: salgono i premi UEFA",
+          "url": "https://www.calcioefinanza.it/2026/12/11/ricavi-juventus-europa-league/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-11T09:42:30.000Z"
+        },
+        {
+          "title": "Calcio: Sla; studio, il rischio raddoppia tra i giocatori professionisti",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/calcio-sla-studio-il-rischio-raddoppia-tra-i-giocatori-professionisti_3f2849f5-1e43-49fb-94f4-2903ec20f943.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-11T09:36:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-11T10:33:10.000Z",
+          "summary": "Lewis Hamilton sostiene che la Ferrari avrebbe vinto il titolo piloti e costruttori nella stagione F1 2026 se avesse avuto una power unit paragonabile a quella della Mercedes.",
+          "why": "Dichiarazioni di Hamilton sulla stagione F1 2026 della Ferrari."
+        },
+        {
+          "title": "The three factors that stopped Kimi Antonelli from winning the F1 Abu Dhabi GP",
+          "url": "https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-11T11:50:59.000Z",
+          "summary": "Analisi dei tre fattori che hanno impedito a Kimi Antonelli di vincere l'undicesimo GP della sua trionfale stagione d'esordio in Formula 1 ad Abu Dhabi.",
+          "why": "Approfondimento sulla stagione di F1 di Kimi Antonelli."
+        },
+        {
+          "title": "MotoGP confirms new race start times for 2027 to avoid F1 clashes",
+          "url": "https://www.autosport.com/motogp/news/motogp-confirms-new-race-start-times-for-2027-to-avoid-f1-clashes/10882164/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-11T10:02:12.000Z",
+          "summary": "La MotoGP ha confermato i nuovi orari di partenza delle gare per il 2027 per evitare la sovrapposizione con i Gran Premi di Formula 1.",
+          "why": "Cambiamento ufficiale nel calendario e negli orari della MotoGP."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
+          "url": "https://www.autosport.com/super-formula/news/jack-doohans-confidence-rebuilt-with-second-super-formula-test-after-bruising-2025-outing/10882231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-11T13:01:41.000Z"
+        },
+        {
+          "title": "Jack Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
+          "url": "https://www.motorsport.com/super-formula/news/jack-doohan-rebuilds-confidence-with-super-formula-test/10882224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-11T12:48:43.000Z"
+        },
+        {
+          "title": "Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers",
+          "url": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-11T11:31:14.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Unicredit attua la scalata su Commerzbank: la banca italiana supera simbolicamente il 50%",
+          "url": "https://www.wallstreetitalia.com/unicredit-attua-la-scalata-su-commerzbank-la-banca-italiana-supera-simbolicamente-il-50/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-11T12:24:30.000Z",
+          "summary": "UniCredit ha portato al 50,05% la partecipazione potenziale in Commerzbank, sommando azioni e derivati senza superare il controllo effettivo.",
+          "why": "Movimento finanziario di primo piano nel settore bancario europeo."
+        },
+        {
+          "title": "Borsa di Tokyo in forte calo: Nikkei chiude a -3,76%",
+          "url": "https://www.wallstreetitalia.com/news/borsa-di-tokyo-in-forte-calo-nikkei-chiude-a-376/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-11T08:55:22.000Z",
+          "summary": "La Borsa di Tokyo ha chiuso la seduta in forte calo, con l'indice Nikkei a -3,76% in scia alle perdite registrate dai mercati statunitensi.",
+          "why": "Andamento dei mercati globali utile per valutare lo scenario finanziario internazionale."
+        },
+        {
+          "title": "Scalable Capital lancia in Italia il conto deposito vincolato: fino al 4,50% annuo",
+          "url": "https://www.wallstreetitalia.com/news/scalable-capital-lancia-in-italia-il-conto-deposito-vincolato-fino-al-450-annuo/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-11T08:38:17.000Z",
+          "summary": "Scalable Capital lancia in Italia il nuovo conto deposito vincolato con tassi fissi fino al 4,50% annuo lordo per durate fino a 24 mesi.",
+          "why": "Nuova opportunità d'investimento e gestione della liquidità per i risparmiatori."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Premarket: Planet Labs e RH crollano sulle previsioni; Nvidia rimbalza",
+          "url": "https://it.investing.com/news/stock-market-news/premarket-planet-labs-e-rh-crollano-sulle-previsioni-nvidia-rimbalza-3686116",
+          "source": "Investing.com Italia",
+          "time": "2026-12-11T11:57:38.000Z"
+        },
+        {
+          "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+          "source": "The Block",
+          "time": "2026-12-11T11:45:59.000Z"
+        },
+        {
+          "title": "Borsa Usa, futures poco mossi dopo sell-off causato da IA, scommesse su rialzi tassi",
+          "url": "https://it.investing.com/news/stock-market-news/borsa-usa-futures-poco-mossi-dopo-selloff-causato-da-iascommesse-su-rialzi-tassi-3686006",
+          "source": "Investing.com Italia",
+          "time": "2026-12-11T11:32:19.000Z"
+        }
+      ]
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin cede il 3,08% in 24 ore. Tra le notizie di oggi figurano movimenti storici su indirizzi dormienti di Ethereum e nuove regole FDIC per le stablecoin, ma nessun driver macro specifico spiega direttamente il calo.",
+    "etf": "MSCI World in calo dell'1,45% risentendo del clima di avversione al rischio globale, alimentato dai sell-off sui mercati asiatici e dai timori legati ai finanziamenti per le infrastrutture dell'intelligenza artificiale.",
+    "perSymbol": {
+      "BTC": "Bitcoin cede il 3,08% in 24 ore. Tra le notizie di oggi figurano movimenti storici su indirizzi dormienti di Ethereum e nuove regole FDIC per le stablecoin, ma nessun driver macro specifico spiega direttamente il calo.",
+      "SWDA": "MSCI World in calo dell'1,45% risentendo del clima di avversione al rischio globale, alimentato dai sell-off sui mercati asiatici e dai timori legati ai finanziamenti per le infrastrutture dell'intelligenza artificiale.",
+      "CSPX": "S&P 500 in calo dell'1,46% nella seduta odierna, penalizzato dal generale sell-off azionario legato ai timori sull'intelligenza artificiale e alle scommesse sui tassi di interesse a Wall Street.",
+      "CNDX": "Nasdaq 100 giù dell'1,69% a causa del sell-off guidato dai timori sui finanziamenti per le infrastrutture dell'intelligenza artificiale e dalle pressioni sui titoli tecnologici globali."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "1 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 61,
+    "sourcesOk": 60,
+    "sourcesFail": 1,
+    "fetched": 1121,
+    "assigned": 329,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
