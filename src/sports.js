@@ -1,5 +1,6 @@
 import { fetchJson } from "./lib/http.js";
 import { norm, dateISOInRome } from "./lib/text.js";
+import { getTvGuide } from "./tvguide.js";
 
 const F1_LABELS = {
   "practice 1": "Prove libere 1",
@@ -102,14 +103,20 @@ async function getFootball(config, dateISO) {
 export async function getSports(config, dateISO) {
   const footballEnabled = config?.sports?.football?.enabled !== false;
   const f1Enabled = config?.sports?.f1?.enabled !== false;
-  const [football, f1] = await Promise.all([
+  const [football, f1, guide] = await Promise.all([
     footballEnabled ? getFootball(config, dateISO) : Promise.resolve({ fixtures: [], error: null }),
     getF1(dateISO),
+    getTvGuide(dateISO),
   ]);
   return {
     football: football.fixtures,
     footballError: football.error,
     f1,
     motogp: [],
+    // Palinsesto TV del giorno (CampioneIT + CronacaPop): canali specifici
+    // come Sky Sport Uno/Arena/Mix/Calcio e NOW.
+    guide: guide.entries,
+    guideError: guide.error,
+    guideSources: guide.sources,
   };
 }

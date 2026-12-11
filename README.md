@@ -99,7 +99,7 @@ Dopo ogni modifica: `npm run build:dry`.
 
 - **Fonti senza RSS** (MonzaToday, Il Vibonese, Comingsoon, INPS, Regione Lombardia) sono coperte da Bing News RSS, che restituisce link diretti all'articolo.
 - **Finestre temporali**: i feed RSS usano 30 ore, le rassegne Bing 96 ore (alcune query locali 7 giorni), il feed del Comune di Lissone 30 giorni perché pubblica a intermittenza. Il file `data/seen.json` evita di ripetere per 7 giorni la stessa notizia.
-- **Canali TV**: gli orari vengono da fonti strutturate quando disponibili; il canale viene cercato nelle notizie "dove vedere" e, se manca, dedotto dai diritti TV della competizione (`sports.football.competitionChannels`, `sports.f1.defaultChannel`). Solo se nessuna delle due fonti lo conosce la pagina scrive "canale da verificare".
+- **Canali TV**: ogni mattina `src/tvguide.js` legge il palinsesto pubblico di CampioneIT (`t.me/s/CampioneIT`) e l'articolo "Sport in TV oggi" di CronacaPop (`cpop.it`), che pubblica i canali prima delle 07:30. I due elenchi vengono uniti: CampioneIT ha la precedenza, CronacaPop completa gli eventi a cui manca l'emittente. Il canale trovato dalle notizie e i diritti TV della competizione (`sports.football.competitionChannels`, `sports.f1.defaultChannel`) restano come ultima riserva. La pagina mostra la fonte accanto al canale.
 - **Ora legale**: due cron UTC + guard sull'ora di Roma, così l'edizione arriva alle 07:30 tutto l'anno.
 - **Yahoo Finance** è un endpoint non ufficiale: se cambia, i prezzi ETF mostrano `n/d` ma il resto funziona.
 

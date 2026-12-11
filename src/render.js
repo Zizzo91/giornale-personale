@@ -17,6 +17,15 @@ body{margin:0;background:var(--bg);color:var(--text);
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:760px;margin:0 auto;padding:18px 16px 64px}
+.masthead{border-top:3px solid var(--text);border-bottom:1px solid var(--line);padding:9px 0 12px;margin-bottom:6px}
+.mast-top{display:flex;justify-content:space-between;gap:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.mast-brand{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:clamp(30px,8.5vw,46px);line-height:1.02;text-align:center;letter-spacing:.01em;margin:10px 0 9px;font-weight:700}
+.mast-meta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px 0;margin-bottom:8px}
+.mast-meta strong{color:var(--text);font-weight:600}
+.mast-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 12px;font-size:12px;line-height:1.4}
+.mast-nav a{color:var(--muted)}
+.mast-nav a:hover{color:var(--text)}
+.mast-tools{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;align-items:center;margin-top:9px;color:var(--muted);font-size:14px}
 .hero{padding:10px 0 6px}
 .brand{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
 h1{font-size:clamp(26px,7vw,38px);line-height:1.1;margin:6px 0 12px;letter-spacing:-.02em}
@@ -25,8 +34,12 @@ h1{font-size:clamp(26px,7vw,38px);line-height:1.1;margin:6px 0 12px;letter-spaci
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
 .card h2{margin:0 0 12px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
 .lead{margin:14px 0}
-.lead .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700;margin:0 0 6px}
-.lead h2{font-size:clamp(21px,4.4vw,27px);line-height:1.22;margin:0 0 8px;letter-spacing:-.01em}
+.lead .kicker,.databox .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700;margin:0 0 6px}
+.databox{border-top:2px solid var(--text);border-bottom:1px solid var(--line);padding:12px 0;margin:18px 0}
+.databig{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:clamp(24px,5vw,32px);line-height:1.1;font-weight:700;margin:0 0 6px;letter-spacing:-.01em}
+.datatext{font-size:15px;color:var(--muted);margin:0;line-height:1.5}
+.datatext b{color:var(--text)}
+.lead h2{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:clamp(24px,5.4vw,34px);line-height:1.16;margin:0 0 8px;letter-spacing:-.015em}
 .lead h2 a{color:var(--text)}
 .lead p{margin:0 0 8px}
 .lead .src{font-size:13px;color:var(--muted)}
@@ -43,6 +56,9 @@ h1{font-size:clamp(26px,7vw,38px);line-height:1.1;margin:6px 0 12px;letter-spaci
 .tv .meta{color:var(--muted);font-size:13px}
 .tv .lg{opacity:.9}
 .tv .ch{color:var(--muted);font-size:13px}
+.tv .via{color:var(--muted);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;opacity:.8}
+.tv .via::before{content:"· "}
+.tv-note{color:var(--muted);font-size:12px;margin:9px 0 0;line-height:1.4}
 .tv .warn{color:var(--accent2);font-size:12px}
 .mk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .mk{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:11px}
@@ -55,15 +71,22 @@ h1{font-size:clamp(26px,7vw,38px);line-height:1.1;margin:6px 0 12px;letter-spaci
 .mk-why{font-size:13px;color:var(--muted);margin:8px 0 0}
 .drivers{font-size:14px;color:var(--muted);margin:12px 0 0}
 .drivers b{color:var(--text)}
-.sec{margin:28px 0 0}
-.sec h2{display:flex;align-items:center;gap:8px;font-size:19px;margin:0 0 10px;letter-spacing:-.01em}
-.item{padding:12px 0;border-top:1px solid var(--line)}
+.sec{margin:30px 0 0}
+.sec h2{display:flex;align-items:center;gap:8px;font-size:12px;margin:0 0 12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);border-bottom:3px double var(--line);padding-bottom:7px}
+.sec h2 span{font-size:15px;letter-spacing:0}
+.item{padding:14px 0;border-top:1px solid var(--line)}
 .item:first-of-type{border-top:0;padding-top:0}
-.item h3{margin:0 0 5px;font-size:17px;line-height:1.35;font-weight:650}
+.item h3{margin:0 0 6px;font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:20px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
 .item p{margin:0 0 6px}
-.summary{color:var(--text)}
+.summary{color:var(--text);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:16px;line-height:1.5}
 .why{color:var(--muted);font-size:14px;border-left:2px solid var(--accent);padding-left:9px}
 .src{display:flex;gap:8px;color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.05em}
+.briefs{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.briefs h4{margin:0 0 6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.briefs ul{list-style:none;margin:0;padding:0}
+.briefs li{padding:5px 0;border-bottom:1px dotted var(--line);font-size:14px;line-height:1.4}
+.briefs li:last-child{border-bottom:0}
+.briefs .b-src{color:var(--muted);font-size:12px;margin-left:6px;white-space:nowrap}
 .empty{color:var(--muted);font-size:14px;margin:4px 0}
 .warnbox{background:var(--card2);border:1px solid var(--line);color:var(--muted);border-radius:12px;padding:10px 12px;font-size:13px;margin:12px 0}
 footer{margin-top:38px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;line-height:1.6}
@@ -72,7 +95,7 @@ footer{margin-top:38px;padding-top:16px;border-top:1px solid var(--line);color:v
 .arc li:first-child{border-top:0}
 .arc .d{font-weight:700;font-size:16px}
 .arc .t{color:var(--muted);font-size:14px;margin-top:3px}
-@media(max-width:420px){.item h3{font-size:16px}}
+@media(max-width:420px){.item h3{font-size:18px}.mast-meta{flex-direction:column;gap:2px;align-items:flex-start}}
 `;
 
 function fmtTime(t) {
@@ -93,9 +116,12 @@ function tvList(entries) {
         ? `<span class="ch">${escapeHtml(e.channel)}</span>`
         : `<span class="warn">canale da verificare</span>`;
       const league = e.league ? `<span class="lg">${escapeHtml(e.league)}</span> ` : "";
+      const via = e.channelSource
+        ? `<span class="via">${escapeHtml(e.channelSource)}</span>`
+        : "";
       return `<li><time>${escapeHtml(fmtTime(e.time))}</time><div><div class="ev">${escapeHtml(
         e.event
-      )}</div><div class="meta">${league}${ch}</div></div></li>`;
+      )}</div><div class="meta">${league}${ch}${via}</div></div></li>`;
     })
     .join("")}</ul>`;
 }
@@ -128,9 +154,19 @@ function sectionHtml(sec, skipUrl = "") {
     </article>`
     )
     .join("");
+  const briefs = (sec.briefs || []).length
+    ? `<div class="briefs"><h4>In breve</h4><ul>${sec.briefs
+        .map(
+          (it) =>
+            `<li><a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(
+              it.title
+            )}</a><span class="b-src">${escapeHtml(it.source)}</span></li>`
+        )
+        .join("")}</ul></div>`
+    : "";
   return `<section class="sec" id="${escapeHtml(sec.id)}">
     <h2><span aria-hidden="true">${escapeHtml(sec.icon || "•")}</span> ${escapeHtml(sec.label)}</h2>
-    ${items}
+    ${items}${briefs}
   </section>`;
 }
 
@@ -162,7 +198,7 @@ if ("serviceWorker" in navigator) {
 </html>`;
 }
 
-export function renderEdition(data, { siteUrl = "" } = {}) {
+export function renderEdition(data, { siteUrl = "", editionNumber = 1 } = {}) {
   const title = `Giornale — ${data.dateLong}`;
   const description = (data.tl_dr || []).slice(0, 2).join(" · ") || "Giornale personale quotidiano";
 
@@ -198,7 +234,16 @@ export function renderEdition(data, { siteUrl = "" } = {}) {
     data.tv?.f1?.length ? `<div class="tv-block"><h3>🏎️ F1</h3>${tvList(data.tv.f1)}</div>` : "",
     data.tv?.motogp?.length ? `<div class="tv-block"><h3>🏍️ MotoGP</h3>${tvList(data.tv.motogp)}</div>` : "",
   ].join("");
-  const tv = tvBlocks ? `<section class="card"><h2>Oggi in TV</h2>${tvBlocks}</section>` : "";
+  const skyOnNow = [...(data.tv?.football || []), ...(data.tv?.f1 || []), ...(data.tv?.motogp || [])].some((e) =>
+    /sky sport/i.test(e.channel || "")
+  );
+  const tv = tvBlocks
+    ? `<section class="card"><h2>Oggi in TV</h2>${tvBlocks}${
+        skyOnNow
+          ? `<p class="tv-note">I canali Sky Sport sono disponibili anche in streaming su NOW.</p>`
+          : ""
+      }</section>`
+    : "";
 
   const mkCards = [...(data.markets?.crypto || []), ...(data.markets?.etfs || [])];
   const perSymbol = data.drivers?.perSymbol || {};
@@ -220,7 +265,31 @@ export function renderEdition(data, { siteUrl = "" } = {}) {
         .join("")}</div>${genericDrivers}</section>`
     : "";
 
-  const sections = (data.sections || []).map((s) => sectionHtml(s, data.lead?.url)).join("");
+  // "Il dato" come nei quotidiani: il movimento più ampio della giornata,
+  // con la spiegazione già presente nelle card dei mercati.
+  const movers = mkCards.filter((m) => m.change != null);
+  const topMover = movers.length
+    ? [...movers].sort((a, b) => Math.abs(b.change) - Math.abs(a.change))[0]
+    : null;
+  const topWhy = topMover ? whyFor(topMover) : "";
+  const dataBox = topMover
+    ? `<section class="databox">
+    <p class="kicker">Il dato</p>
+    <p class="databig">${escapeHtml(topMover.code || topMover.short || topMover.label || "")} <span class="${changeClass(
+        topMover.change
+      )}">${pct(topMover.change)}</span></p>
+    <p class="datatext"><b>L'approfondimento.</b> ${escapeHtml(
+      topWhy || `${topMover.label || "Mercato"} si muove tra i principali riferimenti della giornata.`
+    )}</p>
+  </section>`
+    : "";
+
+  const allSections = data.sections || [];
+  const mkIndex = allSections.findIndex((s) => s.id === "mercati");
+  const beforeMk = mkIndex >= 0 ? allSections.slice(0, mkIndex) : allSections;
+  const afterMk = mkIndex >= 0 ? allSections.slice(mkIndex) : [];
+  const sectionsBefore = beforeMk.map((s) => sectionHtml(s, data.lead?.url)).join("");
+  const sectionsAfter = afterMk.map((s) => sectionHtml(s, data.lead?.url)).join("");
 
   const warnings = (data.warnings || []).length
     ? `<div class="warnbox">${data.warnings.map(escapeHtml).join("<br>")}</div>`
@@ -229,20 +298,27 @@ export function renderEdition(data, { siteUrl = "" } = {}) {
   const stats = data.stats || {};
   const llm = data.llm ? `${data.llm.provider}/${data.llm.model}` : "nessuna IA";
 
-  const body = `<header class="hero">
-    <div class="brand">Giornale personale</div>
-    <h1>${escapeHtml(data.dateLong)}</h1>
-    <div class="hero-meta">
-      ${weather}
-      <a class="chip" href="archivio.html">Archivio</a>
-    </div>
+  const body = `<header class="masthead">
+    <div class="mast-top"><span>Quotidiano digitale del mattino</span><span>Aggiornamento ore ${escapeHtml(
+      timeRome(data.generatedAt)
+    )}</span></div>
+    <div class="mast-brand">Giornale Personale</div>
+    <div class="mast-meta"><span>Edizione n. ${escapeHtml(String(editionNumber))}</span><strong>${escapeHtml(
+      data.dateLong
+    )}</strong></div>
+    <nav class="mast-nav">${(data.sections || [])
+      .map((s) => `<a href="#${escapeHtml(s.id)}">${escapeHtml(s.label)}</a>`)
+      .join("")}</nav>
+    <div class="mast-tools">${weather}<a class="chip" href="archivio.html">Archivio</a></div>
   </header>
   ${warnings}
   ${leadHtml}
+  ${dataBox}
   ${tldr}
+  ${sectionsBefore}
   ${tv}
+  ${sectionsAfter}
   ${markets}
-  ${sections}
   <footer>
     Edizione del ${escapeHtml(data.date)} · generata alle ${escapeHtml(timeRome(data.generatedAt))}.<br>
     ${stats.sourcesOk ?? 0}/${stats.sourcesTotal ?? 0} fonti · ${stats.fetched ?? 0} notizie lette · ${

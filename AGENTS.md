@@ -21,6 +21,7 @@ src/lib/llm.js         adapter multi-provider con retry e JSON schema
 src/lib/http.js        fetch con timeout/retry/concorrenza
 src/markets.js         BTC + ETF con sparkline
 src/sports.js          partite (API-Football opz.) + sessioni F1 (OpenF1)
+src/tvguide.js         palinsesto TV (CampioneIT + CronacaPop) e canali specifici
 src/weather.js         meteo Lissone (Open-Meteo)
 src/summarize.js       3 prompt (notizie / sport / mercati) + fallback
 src/render.js          HTML, archivio, PWA, CSS inline
@@ -44,6 +45,7 @@ public/                output generato (gitignored)
 - UA globale = Safari: alcuni siti (aiscat.it) chiudono la connessione con UA Chrome. Non cambiarlo senza rifare `build:dry`.
 - Con `LLM_PROVIDER=groq` il prompt viene compattato (5 articoli per sezione) perché il free tier ha 8k token/minuto; i 429 vengono ritentati con attesa.
 - Gemini `2.5-flash` è il provider consigliato: schema JSON nativo, nessun problema di token.
+- I canali TV non vanno inventati: `src/tvguide.js` usa CampioneIT e CronacaPop; le notizie e i diritti TV sono solo fallback. Il blocco "Oggi in TV" mostra la fonte accanto al canale.
 
 ## Pipeline
 1. `collect.js`: RSS + Bing + dedupe (URL e titolo) + match per sezione (30h RSS, 96h Bing, eccezioni per fonte)

@@ -109,11 +109,20 @@ function readEditions() {
 function writePublic(editions, siteUrl) {
   fs.rmSync(PUBLIC_DIR, { recursive: true, force: true });
   fs.mkdirSync(PUBLIC_DIR, { recursive: true });
-  for (const ed of editions) {
-    fs.writeFileSync(path.join(PUBLIC_DIR, `${ed.date}.html`), renderEdition(ed, { siteUrl }));
-  }
+  editions.forEach((ed, i) => {
+    const editionNumber = editions.length - i;
+    fs.writeFileSync(
+      path.join(PUBLIC_DIR, `${ed.date}.html`),
+      renderEdition(ed, { siteUrl, editionNumber })
+    );
+  });
   const latest = editions[0];
-  if (latest) fs.writeFileSync(path.join(PUBLIC_DIR, "index.html"), renderEdition(latest, { siteUrl }));
+  if (latest) {
+    fs.writeFileSync(
+      path.join(PUBLIC_DIR, "index.html"),
+      renderEdition(latest, { siteUrl, editionNumber: editions.length })
+    );
+  }
   fs.writeFileSync(path.join(PUBLIC_DIR, "archivio.html"), renderArchive(editions, { siteUrl }));
   fs.writeFileSync(path.join(PUBLIC_DIR, "manifest.webmanifest"), MANIFEST);
   fs.writeFileSync(path.join(PUBLIC_DIR, "sw.js"), SERVICE_WORKER);
@@ -143,7 +152,7 @@ async function main() {
   const [news, markets, sports, weather] = await Promise.all([
     collectNews(config, now, (line) => console.log(line)),
     getMarkets(config).catch(() => ({ crypto: [], etfs: [], drivers: { crypto: "", etf: "", perSymbol: {} } })),
-    getSports(config, date).catch(() => ({ football: [], f1: [], motogp: [] })),
+    getSports(config, date).catch(() => ({ football: [], f1: [], motogp: [], guide: [] })),
     getWeather(config.weather).catch(() => null),
   ]);
 
@@ -154,6 +163,14 @@ async function main() {
 
   if (sports.footballError) {
     console.log(`   ✗ Partite (api-football): ${sports.footballError}`);
+  }
+  if (sports.guideError) {
+    console.log(`   ✗ Palinsesto TV: ${sports.guideError}`);
+  } else if (sports.guide?.length) {
+    const s = sports.guideSources || {};
+    console.log(
+      `   ✓ Palinsesto TV: ${sports.guide.length} eventi (CampioneIT ${s.campione ?? 0}, CronacaPop ${s.cpop ?? 0})`
+    );
   }
 
   const seenSet = seenFromPreviousDays(loadSeen(), date, config.settings?.dedupeDays || 7);
@@ -191,6 +208,12 @@ async function main() {
       time: it.time || null,
       summary: it.summary || "",
       why: it.why || "",
+    })),
+    briefs: (s.briefs || []).map((it) => ({
+      title: it.title,
+      url: it.url,
+      source: it.source,
+      time: it.time || null,
     })),
   }));
 

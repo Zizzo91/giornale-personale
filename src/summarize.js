@@ -186,6 +186,16 @@ export function fallbackSection(sec) {
     label: sec.label,
     icon: sec.icon,
     items: sec.items.slice(0, max).map(fallbackItem),
+    briefs: sec.items.slice(max, max + 3).map(briefItem),
+  };
+}
+
+function briefItem(it) {
+  return {
+    title: it.title,
+    url: it.url,
+    source: it.source,
+    time: it.publishedAt,
   };
 }
 
@@ -212,26 +222,11 @@ export function fallbackTldr(sections, n = 5) {
 }
 
 function fallbackTv(config, sports) {
+  const guide = sports.guide || [];
   return {
-    football: (sports.football || []).map((f) => {
-      const ch = f.channel || competitionChannel(config, f.league);
-      return {
-        time: f.time,
-        event: f.event,
-        league: f.league,
-        channel: ch,
-        certainty: ch ? "media" : "",
-        channelSource: ch ? "diritti TV" : "",
-      };
-    }),
-    f1: (sports.f1 || []).map((s) => ({
-      time: s.time,
-      event: s.session,
-      league: s.circuit,
-      channel: config.sports?.f1?.defaultChannel || "",
-      certainty: "media",
-    })),
-    motogp: [],
+    football: mergeFootball(sports.football || [], [], config, guide),
+    f1: mergeF1(sports.f1 || [], [], config.sports?.f1?.defaultChannel, guide),
+    motogp: mergeMotogp(guide),
   };
 }
 
@@ -289,8 +284,69 @@ function competitionChannel(config, league) {
   return "";
 }
 
-function mergeFootball(fixtures, tvList, config) {
+function teamInEvent(eventTokens, teamName) {
+  const t = nameTokens(teamName);
+  return t.length > 0 && t.every((w) => eventTokens.includes(w));
+}
+
+function guideFootballEntry(fixture, guide) {
+  const matches = (guide || []).filter((g) => fixtureGuideMatch(fixture, g));
+  if (!matches.length) return null;
+  return matches.sort((a, b) => guideScore(b) - guideScore(a))[0];
+}
+
+function fixtureGuideMatch(fixture, g) {
+  if (g.sport && g.sport !== "calcio") return false;
+  const et = nameTokens(`${fixture.event || ""} ${fixture.home || ""} ${fixture.away || ""}`);
+  const gt = nameTokens(g.event || "");
+  if (!gt.length) return false;
+  if (teamInEvent(gt, fixture.home) && teamInEvent(gt, fixture.away)) return true;
+  // Nomi abbreviati: tutte le parole dell'evento guidato sono nel testo ufficiale.
+  return gt.length >= 2 && gt.every((w) => et.includes(w));
+}
+
+function guideScore(g) {
+  return (g?.channel ? 2 : 0) + (g?.source === "CampioneIT" ? 1 : 0);
+}
+
+function guideToTv(g) {
+  const source = g.source || "CampioneIT";
+  return {
+    time: g.time,
+    event: g.event,
+    league: g.league || "",
+    channel: g.channel || "",
+    certainty: g.certainty || (source === "CampioneIT" ? "alta" : "media"),
+    channelSource: source,
+  };
+}
+
+function tvMinutes(value) {
+  const m = String(value || "").match(/(\d{1,2}):(\d{2})/);
+  return m ? Number(m[1]) * 60 + Number(m[2]) : 24 * 60;
+}
+
+function sortTv(list) {
+  return [...list].sort((a, b) => tvMinutes(a.time) - tvMinutes(b.time));
+}
+
+/** Eventi di calcio del palinsesto che non sono già coperti dalle partite. */
+function footballExtras(fixtures, guide) {
+  return (guide || [])
+    .filter((g) => (!g.sport || g.sport === "calcio") && g.channel)
+    .filter((g) => !(fixtures || []).some((f) => fixtureGuideMatch(f, g)))
+    .map(guideToTv);
+}
+
+function mergeFootball(fixtures, tvList, config, guide) {
   if (!fixtures.length) {
+    // Senza fixture il blocco TV resta utile: è il palinsesto calcio del giorno.
+    const fromGuide = sortTv(
+      (guide || [])
+        .filter((g) => (!g.sport || g.sport === "calcio") && g.channel)
+        .map(guideToTv)
+    ).slice(0, 12);
+    if (fromGuide.length) return fromGuide;
     return (tvList || [])
       .filter((t) => t?.evento)
       .map((t) => ({
@@ -301,33 +357,73 @@ function mergeFootball(fixtures, tvList, config) {
         certainty: t.certezza || "",
       }));
   }
-  return fixtures.map((f) => {
-    const et = nameTokens(`${f.event || ""} ${f.home || ""} ${f.away || ""}`);
+  const fromFixtures = fixtures.map((f) => {
     const hit = (tvList || []).find((t) => {
       const tt = nameTokens(t?.evento || "");
       if (!tt.length) return false;
       // entrambe le squadre devono comparire nell'evento scritto dall'IA
       const both = eventHasTeam(tt, f.home) && eventHasTeam(tt, f.away);
       // oppure l'evento dell'IA è contenuto nel testo ufficiale (nomi abbreviati)
-      return both || (tt.length >= 2 && tt.every((w) => et.includes(w)));
+      return both || (tt.length >= 2 && tt.every((w) => etHasWord(f, w)));
     });
+    const guided = guideFootballEntry(f, guide);
     const fallback = competitionChannel(config, f.league);
-    const channel = hit?.canale || fallback || "";
+    const channel = guided?.channel || hit?.canale || fallback || "";
     return {
       time: f.time,
       event: f.event,
       league: f.league,
       channel,
-      // Se il canale viene dai diritti TV della competizione è affidabile,
-      // non va marcato come "bassa" solo perché l'IA non l'ha trovato.
-      certainty: hit?.canale ? hit.certezza || "media" : channel ? "media" : "",
-      channelSource: hit?.canale ? "notizie" : fallback ? "diritti TV" : "",
+      // Prima il palinsesto TV (CampioneIT/CronacaPop), poi le notizie,
+      // infine i diritti TV della competizione.
+      certainty: guided?.channel
+        ? guided.certainty || "alta"
+        : hit?.canale
+          ? hit.certezza || "media"
+          : channel
+            ? "media"
+            : "",
+      channelSource: guided?.channel
+        ? guided.source || "CampioneIT"
+        : hit?.canale
+          ? "notizie"
+          : fallback
+            ? "diritti TV"
+            : "",
     };
   });
+  return sortTv([...fromFixtures, ...footballExtras(fixtures, guide)]).slice(0, 12);
 }
 
-function mergeF1(sessions, tvList, defaultChannel) {
+function etHasWord(fixture, word) {
+  const et = nameTokens(`${fixture.event || ""} ${fixture.home || ""} ${fixture.away || ""}`);
+  return et.includes(word);
+}
+
+function guideSessionEntry(session, guide) {
+  const label = norm(session);
+  const matches = (guide || []).filter((g) => {
+    if (g.sport && g.sport !== "f1" && g.sport !== "motori") return false;
+    const ev = norm(g.event || "");
+    return ev === label || ev.includes(label) || label.includes(ev);
+  });
+  if (!matches.length) return null;
+  return matches.sort((a, b) => guideScore(b) - guideScore(a))[0];
+}
+
+function mergeF1(sessions, tvList, defaultChannel, guide) {
   if (!sessions.length) {
+    const fromGuide = sortTv(
+      (guide || [])
+        .filter((g) => {
+          if (!g.channel) return false;
+          if (g.sport === "f1" || g.sport === "motori") return true;
+          const t = norm(`${g.event} ${g.league}`);
+          return /formula 1|\bf1\b/.test(t);
+        })
+        .map(guideToTv)
+    );
+    if (fromGuide.length) return fromGuide;
     return (tvList || [])
       .filter((t) => t?.evento)
       .map((t) => ({
@@ -339,17 +435,42 @@ function mergeF1(sessions, tvList, defaultChannel) {
       }));
   }
   return sessions.map((s) => {
-    const label = norm(s.session);
-    const hit = (tvList || []).find((t) => norm(t?.evento || "").includes(label));
-    const channel = hit?.canale || defaultChannel || "";
+    const hit = (tvList || []).find((t) => norm(t?.evento || "").includes(norm(s.session)));
+    const guided = guideSessionEntry(s.session, guide);
+    const channel = guided?.channel || hit?.canale || defaultChannel || "";
     return {
       time: s.time,
       event: s.session,
       league: s.circuit,
       channel,
-      certainty: hit?.canale ? hit.certezza || "media" : channel ? "media" : "",
+      certainty: guided?.channel
+        ? guided.certainty || "alta"
+        : hit?.canale
+          ? hit.certezza || "media"
+          : channel
+            ? "media"
+            : "",
+      channelSource: guided?.channel
+        ? guided.source || "CampioneIT"
+        : hit?.canale
+          ? "notizie"
+          : defaultChannel
+            ? "diritti TV"
+            : "",
     };
   });
+}
+
+function mergeMotogp(guide) {
+  return sortTv(
+    (guide || [])
+      .filter((g) => {
+        if (!g.channel) return false;
+        if (g.sport === "motogp") return true;
+        return /motogp|moto gp|moto2|moto3/.test(norm(`${g.event} ${g.league}`));
+      })
+      .map(guideToTv)
+  );
 }
 
 /**
@@ -449,9 +570,17 @@ export async function buildHighlights({ config, interests, news, sports, markets
       sportOk = true;
       if (calcioSec) llmBySection.set("calcio", pickItems(calcioSec, data?.calcio, used));
       if (f1Sec) llmBySection.set("f1", pickItems(f1Sec, data?.f1, used));
-      result.tv.football = mergeFootball(sports.football || [], data?.football_tv, config);
-      result.tv.f1 = mergeF1(sports.f1 || [], data?.f1_tv, config.sports?.f1?.defaultChannel);
-      if ((data?.motogp_tv || []).length) {
+      result.tv.football = mergeFootball(sports.football || [], data?.football_tv, config, sports.guide);
+      result.tv.f1 = mergeF1(
+        sports.f1 || [],
+        data?.f1_tv,
+        config.sports?.f1?.defaultChannel,
+        sports.guide
+      );
+      const motogpGuide = mergeMotogp(sports.guide);
+      if (motogpGuide.length) {
+        result.tv.motogp = motogpGuide;
+      } else if ((data?.motogp_tv || []).length) {
         result.tv.motogp = data.motogp_tv
           .filter((t) => t?.evento)
           .map((t) => ({ time: t.ora || "", event: t.evento, league: "", channel: t.canale || "", certainty: t.certezza || "" }));
@@ -505,7 +634,12 @@ export async function buildHighlights({ config, interests, news, sports, markets
         items = [...items, fallbackItem(it)];
       }
     }
-    return { ...fallback, items };
+    const usedUrls = new Set(items.map((it) => it.url));
+    const briefs = sec.items
+      .filter((it) => !usedUrls.has(it.url))
+      .slice(0, 3)
+      .map(briefItem);
+    return { ...fallback, items, briefs };
   });
 
   // Lead garantito: se l'IA non l'ha indicato (o ha dato un id errato),
