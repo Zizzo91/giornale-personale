@@ -11,23 +11,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Probe with Node fetch
+      - name: Probe with Node https
         run: |
           node - <<'JS'
+          import https from "node:https";
           const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15";
-          const urls = [
-            "https://cpop.it/categorie/attualita",
-            "https://cpop.it/",
-            "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-11-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
-            "https://t.me/s/CampioneIT",
-          ];
-          for (const url of urls) {
-            try {
-              const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "text/html", "Accept-Language": "it-IT,it;q=0.9" }, redirect: "follow" });
-              const t = await res.text();
-              console.log(res.status, t.length, url, /articleBody/.test(t) ? "articleBody" : "");
-            } catch (e) {
-              console.log("ERR", url, e.message);
-            }
-          }
+          const url = "https://cpop.it/categorie/attualita";
+          await new Promise((resolve) => {
+            https.get(url, { headers: { "User-Agent": UA, Accept: "text/html", "Accept-Language": "it-IT,it;q=0.9" } }, (res) => {
+              let len = 0;
+              res.on("data", (c) => (len += c.length));
+              res.on("end", () => { console.log("https.get", res.statusCode, len); resolve(); });
+            }).on("error", (e) => { console.log("ERR", e.message); resolve(); });
+          });
           JS
+          curl -sL -o /dev/null -w "curl %{http_code}\n" -A "$UA" "https://cpop.it/categorie/attualita"
+        env:
+          UA: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15"
