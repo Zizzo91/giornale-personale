@@ -1,0 +1,29 @@
+name: Check TV sources
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe
+        run: |
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15"
+          for u in \
+            "https://cpop.it/categorie/attualita" \
+            "https://cpop.it/" \
+            "https://www.sportintv.it/" \
+            "https://www.sportmediaset.mediaset.it/" \
+            "https://www.tuttosport.com/" \
+            "https://www.gazzetta.it/" \
+            "https://www.corrieredellosport.it/" \
+            "https://www.eurosport.it/" \
+            "https://www.sky.it/" \
+            "https://t.me/s/CampioneIT" \
+            "https://r.jina.ai/https://cpop.it/" \
+            "https://api.allorigins.win/raw?url=https%3A%2F%2Fcpop.it%2F" ; do
+            code=$(curl -sL -o /dev/null -w "%{http_code}" --max-time 20 -A "$UA" "$u" || echo "ERR")
+            echo "$code $u"
+          done
