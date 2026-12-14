@@ -22,6 +22,7 @@ src/lib/http.js        fetch con timeout/retry/concorrenza
 src/markets.js         BTC + ETF con sparkline
 src/sports.js          partite (API-Football opz.) + sessioni F1 (OpenF1)
 src/tvguide.js         palinsesto TV (CampioneIT + CronacaPop) e canali specifici
+src/schedule.js        orologio di Roma: pubblica / aspetta / passa il turno
 src/weather.js         meteo Lissone (Open-Meteo)
 src/summarize.js       3 prompt (notizie / sport / mercati) + fallback
 src/render.js          HTML, archivio, PWA, CSS inline
@@ -34,6 +35,7 @@ public/                output generato (gitignored)
 - `npm run build` — edizione completa (IA + Telegram se configurati)
 - `npm run build:dry` — senza IA e senza Telegram (test fonti)
 - `npm run build:local` — con IA, senza Telegram
+- `GIORNALE_NOW=2026-12-15T02:00:00Z node src/schedule.js` — prova l'orologio a freddo (nessuna attesa reale); `GIORNALE_TARGET=HH:MM` per spostare l'orario, `GIORNALE_BUDGET=minuti` per accorciare l'attesa, `GIORNALE_MODE=manual` per simulare il pulsante manuale
 
 ## Regole di progetto
 - Le chiavi stanno solo in `.env` (locale) o GitHub Secrets. Mai nel codice o in `config/`.
@@ -55,7 +57,7 @@ public/                output generato (gitignored)
 5. `notify.js`: digest Telegram (< 4096 caratteri)
 
 ## Deploy
-Workflow `.github/workflows/daily.yml`: due cron UTC (05:30 e 06:30) + guard sull'ora di Roma = 07:xx, commit di `data/`, deploy artifact su Pages. `workflow_dispatch` per esecuzione manuale.
+Workflow `.github/workflows/daily.yml`: cron ogni 12 ore (05:00 e 17:00 UTC) + `src/schedule.js`, che guarda l'ora reale di Roma perché i cron GitHub arrivano anche 12-16h in ritardo. Lo script decide: `run` (pubblica), `skip` (`data/YYYY-MM-DD.json` già presente), `wait` (dorme lui fino alle 07:25), `handoff` (avvia un altro run con `mode=chain` e gli passa il turno). Poi commit di `data/` e deploy artifact su Pages. `workflow_dispatch -f mode=manual` pubblica subito: è il pulsante "fallo adesso". Tutto su GitHub, nessun Mac richiesto.
 
 ## Sicurezza
 - Repo pubblico: nessun segreto, pagine con `noindex`.

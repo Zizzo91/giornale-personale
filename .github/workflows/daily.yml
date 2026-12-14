@@ -1,17 +1,28 @@
 name: Giornale personale
 
 on:
+  # GitHub esegue i cron `schedule` con molte ore di ritardo (sul nostro repo
+  # 12-16h): questi orari servono solo ad avviare la catena. `src/schedule.js`
+  # aspetta l'ora reale di Roma (07:25) e, se serve, passa il turno a un altro
+  # run. L'edizione esce così di mattina anche senza Mac acceso.
   schedule:
-    # GitHub usa UTC e non conosce l'ora legale: due cron + guard sull'ora di Roma.
-    # In estate scatta quello delle 05:30 UTC, in inverno quello delle 06:30 UTC.
-    - cron: "30 5 * * *"
-    - cron: "30 6 * * *"
+    - cron: "0 5 * * *"
+    - cron: "0 17 * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "manual = pubblico subito; chain = continua la catena (uso interno)"
+        type: choice
+        options:
+          - manual
+          - chain
+        default: manual
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write # per riavviare il workflow (workflow_dispatch) quando c'è da aspettare
 
 concurrency:
   group: giornale-personale
@@ -20,44 +31,39 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # L'orologio può aspettare fino a ~5h30: il tetto per job è 6h.
+    timeout-minutes: 350
+    env:
+      GIORNALE_MODE: ${{ github.event.inputs.mode || 'chain' }}
+      GIORNALE_EVENT: ${{ github.event_name }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Verifica orario e edizione già presente
-        id: when
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "ok=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          DATE=$(TZ=Europe/Rome date +%F)
-          H=$(TZ=Europe/Rome date +%H)
-          if [ -f "data/$DATE.json" ]; then
-            echo "ok=false" >> "$GITHUB_OUTPUT"
-            echo "Edizione $DATE già presente. Salto."
-          elif [ "$H" -ge 7 ] && [ "$H" -le 9 ]; then
-            echo "ok=true" >> "$GITHUB_OUTPUT"
-            echo "Roma: $H:xx, procedo."
-          else
-            echo "ok=false" >> "$GITHUB_OUTPUT"
-            echo "Fuori orario (Roma: $H). Salto."
-          fi
-
       - name: Setup Node.js
-        if: steps.when.outputs.ok == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: "20"
           cache: "npm"
 
+      - name: Orologio di Roma (07:25)
+        id: clock
+        run: node src/schedule.js
+
+      - name: Passa il turno a un run successivo
+        if: steps.clock.outputs.plan == 'handoff'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run daily.yml --ref "${GITHUB_REF_NAME}" -f mode=chain
+          echo "Catena: nuovo run avviato, continuerà verso le 07:25 di Roma."
+
       - name: Installa dipendenze
-        if: steps.when.outputs.ok == 'true'
+        if: steps.clock.outputs.plan == 'run'
         run: npm ci
 
       - name: Genera l'edizione
-        if: steps.when.outputs.ok == 'true'
+        if: steps.clock.outputs.plan == 'run'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -70,7 +76,7 @@ jobs:
         run: npm run build
 
       - name: Salva edizione nell'archivio
-        if: steps.when.outputs.ok == 'true'
+        if: steps.clock.outputs.plan == 'run'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -84,15 +90,15 @@ jobs:
           fi
 
       - name: Configura Pages
-        if: steps.when.outputs.ok == 'true'
+        if: steps.clock.outputs.plan == 'run'
         uses: actions/configure-pages@v5
 
       - name: Carica artefatto
-        if: steps.when.outputs.ok == 'true'
+        if: steps.clock.outputs.plan == 'run'
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
 
       - name: Pubblica su GitHub Pages
-        if: steps.when.outputs.ok == 'true'
+        if: steps.clock.outputs.plan == 'run'
         uses: actions/deploy-pages@v4
