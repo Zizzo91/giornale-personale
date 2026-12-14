@@ -55,8 +55,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh workflow run daily.yml --ref "${GITHUB_REF_NAME}" -f mode=chain
-          echo "Catena: nuovo run avviato, continuerà verso le 07:25 di Roma."
+          for i in 1 2 3; do
+            if gh workflow run daily.yml --ref "${GITHUB_REF_NAME}" -f mode=chain; then
+              echo "Catena: nuovo run avviato, continuerà verso le 07:25 di Roma."
+              exit 0
+            fi
+            echo "Tentativo $i non riuscito, riprovo fra 30s."
+            sleep 30
+          done
+          echo "::error::Non sono riuscito ad avviare il run successivo della catena."
+          exit 1
 
       - name: Installa dipendenze
         if: steps.clock.outputs.plan == 'run'
