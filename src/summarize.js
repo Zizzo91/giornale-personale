@@ -348,7 +348,7 @@ function mergeFootball(fixtures, tvList, config, guide) {
     ).slice(0, 12);
     if (fromGuide.length) return fromGuide;
     return (tvList || [])
-      .filter((t) => t?.evento)
+      .filter((t) => t?.evento && t?.canale)
       .map((t) => ({
         time: t.ora || "",
         event: t.evento,
@@ -392,7 +392,9 @@ function mergeFootball(fixtures, tvList, config, guide) {
             : "",
     };
   });
-  return sortTv([...fromFixtures, ...footballExtras(fixtures, guide)]).slice(0, 12);
+  return sortTv([...fromFixtures, ...footballExtras(fixtures, guide)])
+    .filter((e) => e.channel)
+    .slice(0, 12);
 }
 
 function etHasWord(fixture, word) {
@@ -425,7 +427,7 @@ function mergeF1(sessions, tvList, defaultChannel, guide) {
     );
     if (fromGuide.length) return fromGuide;
     return (tvList || [])
-      .filter((t) => t?.evento)
+      .filter((t) => t?.evento && t?.canale)
       .map((t) => ({
         time: t.ora || "",
         event: t.evento,
@@ -582,7 +584,7 @@ export async function buildHighlights({ config, interests, news, sports, markets
         result.tv.motogp = motogpGuide;
       } else if ((data?.motogp_tv || []).length) {
         result.tv.motogp = data.motogp_tv
-          .filter((t) => t?.evento)
+          .filter((t) => t?.evento && t?.canale)
           .map((t) => ({ time: t.ora || "", event: t.evento, league: "", channel: t.canale || "", certainty: t.certezza || "" }));
       }
     } catch (err) {
