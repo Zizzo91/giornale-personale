@@ -1,0 +1,608 @@
+{
+  "date": "2026-12-14",
+  "dateLong": "Lunedì 14 dicembre",
+  "dateShort": "lun 14 dic",
+  "generatedAt": "2026-12-14T10:01:34.333Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 3.1,
+    "feels": 0.7,
+    "min": -0.7,
+    "max": 7.6,
+    "rain": 0,
+    "icon": "⛅",
+    "label": "parzialmente nuvoloso"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 43480,
+        "change": -2.720194183879813,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,4.4 L11.1,3.6 L15.7,3.4 L20.3,4.1 L24.9,4.8 L29.4,3.9 L34.0,4.1 L38.6,3.8 L43.1,4.7 L47.7,12.6 L52.3,22.9 L56.9,26.0 L61.4,21.4 L66.0,20.3 L70.6,20.5 L75.1,16.4 L79.7,20.4 L84.3,20.5 L88.9,19.5 L93.4,19.6 L98.0,20.6"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 126.69,
+        "change": 1.05,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-14"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 713.66,
+        "change": 1.12,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-14"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1411,
+        "change": 0.93,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-14"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "18:00",
+        "event": "Bayer Leverkusen – Colonia",
+        "league": "Bundesliga femminile",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:30",
+        "event": "Atalanta – Genoa",
+        "league": "Serie A",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:30",
+        "event": "Serie B",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:00",
+        "event": "Sky Calcio - L'originale",
+        "league": "",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Latina – Livorno",
+        "league": "Serie C",
+        "channel": "Sky Sport Max",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Eldense - FC Andorra",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Serie C",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "2026-12-14T20:45:00+01:00",
+        "event": "Juventus – Monza",
+        "league": "Serie A",
+        "channel": "Sky Sport Uno e Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Hull City – Tottenham",
+        "league": "Premier League",
+        "channel": "Sky Sport Arena",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Espanyol – Celta Vigo",
+        "league": "La Liga",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:15",
+        "event": "Benfica – Braga",
+        "league": "Liga Portugal",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "23:00",
+        "event": "Sky Calcio - L'originale",
+        "league": "",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "19bd53be",
+    "title": "All’allianz stadium (ore 20.45). Monza, appuntamento con la storia. In casa Juve c’è un tabù da sfatare",
+    "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/allallianz-stadium-ore-2045-monza-708cff45",
+    "source": "Il Giorno — Monza e Brianza",
+    "time": "2026-12-14T07:41:00.000Z",
+    "summary": "Questa sera alle 20.45 il Monza affronta la Juventus all'Allianz Stadium con la probabile presenza di Woltemade.",
+    "why": "Partita del Monza: verifica l'orario e il canale televisivo per seguire l'incontro di stasera.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Monza stasera in campo all'Allianz Stadium contro la Juventus alle 20.45.",
+    "Scadenza al 31 dicembre per presentare la domanda del Bonus mamme 2026.",
+    "Borsa di Tokyo in forte rialzo con il Nikkei che supera quota 58.600.",
+    "Record di partecipanti per la Monza Christmas Run a sostegno delle famiglie.",
+    "Uscito su Prime Video il nuovo film italiano di Natale diretto da Matteo Oleotto."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Lissone: scintille in consiglio per l’albero di Natale senza luci",
+          "url": "https://www.msn.com/it-it/notizie/other/lissone-scintille-in-consiglio-per-l-albero-di-natale-senza-luci/ar-AA2jpkcc",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-12T02:37:33.000Z",
+          "summary": "Discussione accesa in consiglio comunale a Lissone per la scelta di installare un albero di Natale privo di luci.",
+          "why": "Riguarda le decisioni dell'amministrazione locale della tua città. Controlla gli aggiornamenti comunali."
+        },
+        {
+          "title": "Torna la Raccolta dei Giochi con gli Amici dei Pompieri di Lissone",
+          "url": "https://www.mbnews.it/2026/12/regali-bambini-ospedali-pompieri-lissone/",
+          "source": "MBNews",
+          "time": "2026-12-10T09:03:00.000Z",
+          "summary": "Iniziativa solidale della Raccolta dei Giochi promossa dagli Amici dei Pompieri di Lissone per i bambini ricoverati.",
+          "why": "Un evento di solidarietà nel territorio brianzolo a cui puoi partecipare per contribuire alla raccolta."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Agrate punta la capolista. Lissone, derby con Arcore",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/agrate-punta-la-capolista-lissone-ebd43f5d",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-13T07:39:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "All’allianz stadium (ore 20.45). Monza, appuntamento con la storia. In casa Juve c’è un tabù da sfatare",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/allallianz-stadium-ore-2045-monza-708cff45",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-14T07:41:00.000Z",
+          "summary": "Questa sera alle 20.45 il Monza affronta la Juventus all'Allianz Stadium con la probabile presenza di Woltemade.",
+          "why": "Partita del Monza: verifica l'orario e il canale televisivo per seguire l'incontro di stasera."
+        },
+        {
+          "title": "La Monza Christmas Run polverizza ogni record di partecipanti e aiuta 830 famiglie in difficoltà",
+          "url": "https://www.monzatoday.it/attualita/monza-christmas-run-2026-record-partecipanti.html",
+          "source": "MonzaToday",
+          "time": "2026-12-13T21:57:00.000Z",
+          "summary": "La Geze Monza Christmas Run ha registrato oltre tremila iscritti, sostenendo ottocentotrenta famiglie in difficoltà.",
+          "why": "Grande partecipazione agli eventi sportivi e di solidarietà locali nel monzese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Giro di vite in Brianza contro la ludopatia. Sanzionati i “fuori orario”",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/giro-di-vite-in-brianza-7797febd",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-14T04:50:43.000Z"
+        },
+        {
+          "title": "Il concerto di Natale (di solidarietà) in Duomo a Monza",
+          "url": "https://www.monzatoday.it/eventi/concerti/concerto-duomo-natale-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-14T02:00:00.000Z"
+        },
+        {
+          "title": "Qualità della vita, Monza e Brianza tra le prime posizioni in Italia",
+          "url": "https://www.monzatoday.it/attualita/monza-brianza-classifica-sole-24-ore.html",
+          "source": "MonzaToday",
+          "time": "2026-12-14T01:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Bonus mamme 2026 fino a 720 euro: scadenza al 31 dicembre, requisiti e regole Inps per l’assegno unico",
+          "url": "https://it.benzinga.com/news/italy/economy/bonus-mamme-2026-720-euro-domanda-inps-scadenza-dicembre/",
+          "source": "Benzinga Italia",
+          "time": "2026-12-13T16:00:00.000Z",
+          "summary": "C'è tempo fino al 31 dicembre per presentare la domanda all'Inps per il Bonus mamme 2026 fino a 720 euro.",
+          "why": "Verifica i requisiti e l'importo per capire se puoi accedere al bonus e presentare la domanda in tempo."
+        },
+        {
+          "title": "Isee 2027, date del rinnovo e scadenze: si rischia l’Assegno unico al minimo",
+          "url": "https://quifinanza.it/fisco-tasse/bonus-fiscali/isee-2027-rinnovo-scadenze-assegno-unico/1027623/",
+          "source": "QuiFinanza",
+          "time": "2026-12-11T02:45:00.000Z",
+          "summary": "L'Isee 2027 andrà rinnovato per evitare di ricevere l'Assegno unico al minimo a partire dal mese di marzo.",
+          "why": "Scadenza fiscale importante: controlla le date per non perdere l'importo pieno dell'assegno unico."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Modello 730",
+          "url": "https://www.money.it/+-Modello-730-+",
+          "source": "Money.it",
+          "time": "2026-12-12T08:16:00.000Z"
+        },
+        {
+          "title": "Rimborso 730: Non hai comunicato l’IBAN? Ecco come arrivano i soldi",
+          "url": "https://www.msn.com/it-it/money/other/rimborso-730-non-hai-comunicato-l-iban-ecco-come-arrivano-i-soldi/ar-AA2jpqmi",
+          "source": "TuttoLavoro24",
+          "time": "2026-12-12T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Istat, 33.000 occupati in meno nel terzo trimestre: cresce la disoccupazione, tengono i contratti stabili",
+          "url": "https://www.fortuneita.com/2026/12/11/istat-mercato-lavoro-terzo-trimestre-2026/",
+          "source": "Fortune Italia",
+          "time": "2026-12-11T09:43:00.000Z",
+          "summary": "Nel terzo trimestre del 2026 l'Istat registra una flessione di trentatré mila occupati e una crescita della disoccupazione.",
+          "why": "Monitora i dati ufficiali sull'andamento del mercato del lavoro e delle stabilità contrattuali."
+        },
+        {
+          "title": "Lavoro, crescono più i disoccupati che gli occupati. Dopo tre anni tornano a salire gli scoraggiati",
+          "url": "https://www.repubblica.it/economia/2026/12/12/news/lavoro_terzo_trimestre_disoccupati_scoraggiati-425789619/",
+          "source": "la Repubblica",
+          "time": "2026-12-11T17:00:00.000Z",
+          "summary": "Crescono i disoccupati e tornano a salire gli scoraggiati, mentre gli over 50 trainano i contratti fissi.",
+          "why": "Offre una panoramica concreta sulle dinamiche occupazionali e sulle difficoltà di inserimento."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Inps, 1,66 milioni di imprese nel 2025, -0,63%, aumentano dipendenti",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/inps-166-milioni-di-imprese-nel-2025-063-aumentano-dipendenti_bbd879b6-bba3-4af1-bc9a-73745aa4582e.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-14T09:17:22.000Z"
+        },
+        {
+          "title": "Il prezzo del gas in avvio di settimana è in deciso calo a 72 euro",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-prezzo-del-gas-in-avvio-di-settimana-e-in-deciso-calo-a-72-euro_d7062ad4-24a4-4d37-b26e-2582d5a101b6.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-14T07:10:06.000Z"
+        },
+        {
+          "title": "Fedriga: occupazione in Friuli-Venezia Giulia +3% nei primi nove mesi del 2026",
+          "url": "https://www.diariofvg.it/2026/12/14/occupazione-fvg-crescita-primi-nove-mesi/",
+          "source": "diariofvg",
+          "time": "2026-12-14T00:09:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Ospedale di Vibo e formazione universitaria, appello a Battistini: «Ora trasformi quell’intuizione in un progetto concreto»",
+          "url": "https://www.zoom24.it/news/27468402182/ospedale-vibo-e-formazione-battistini",
+          "source": "Zoom24",
+          "time": "2026-12-14T09:33:57.000Z",
+          "summary": "Rivolto un appello al generale Battistini per trasformare l'accordo di formazione universitaria in progetti concreti per l'ospedale di Vibo.",
+          "why": "Toccate le tematiche della sanità locale e dei servizi nel Vibonese e nelle tue zone d'origine."
+        },
+        {
+          "title": "Vibo, Monteleone replica a “Cuore Vibonese”: «Nessun errore, ottenuti 48 milioni per nuovi interventi»",
+          "url": "https://www.zoom24.it/news/302346309126/vibo-monteleone-replica-cuore-vibonese",
+          "source": "Zoom24",
+          "time": "2026-12-14T09:26:45.000Z",
+          "summary": "Replica dell'amministrazione comunale di Vibo Valentia alle accuse dell'opposizione sui finanziamenti e sui lavori pubblici.",
+          "why": "Aggiornamento sull'amministrazione locale e sulla gestione dei fondi pubblici nel territorio di origine."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Terremoto in Calabria: Protezione Civile in allerta sui danni",
+          "url": "https://www.zoom24.it/news/439785262598/terremoto-calabria-protezione-civile-allerta-danni",
+          "source": "Zoom24",
+          "time": "2026-12-14T09:40:01.000Z"
+        },
+        {
+          "title": "Vibo, scontro sui finanziamenti per le scuole e sui lavori pubblici",
+          "url": "https://www.quotidianodelsud.it/calabria/vibo-valentia/politica/economia/lavori-pubblici/2026/12/14/vibo-scontro-sui-finanziamenti-per-le-scuole-e-sui-lavori-pubblici",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-14T09:31:25.000Z"
+        },
+        {
+          "title": "Trema ancora il Cosentino, nuova scossa di magnitudo 3.4",
+          "url": "https://www.corrieredellacalabria.it/2026/12/14/trema-ancora-il-cosentino-nuova-scossa-di-magnitudo-3-4/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-14T09:27:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Fargo ha un rivale: su Prime Video, il nuovo film italiano che trasforma il Natale in un incubo",
+          "url": "https://www.badtaste.it/articoli/fargo-ha-un-rivale-su-prime-video-il-nuovo-film-italiano-che-trasforma-il-natale-in-un-incubo",
+          "source": "BadTaste",
+          "time": "2026-12-14T09:34:21.000Z",
+          "summary": "Arriva su Prime Video la nuova commedia crime italiana diretta da Matteo Oleotto ambientata durante le feste natalizie.",
+          "why": "Una nuova uscita da guardare in streaming sulle principali piattaforme durante il periodo festivo."
+        },
+        {
+          "title": "Su Netflix, Cameron Diaz in un nuovo film che batte Un giorno di ordinaria follia, tra caos e imprevisti",
+          "url": "https://www.badtaste.it/articoli/su-netflix-cameron-diaz-in-un-nuovo-film-che-batte-un-giorno-di-ordinaria-follia-tra-caos-e-imprevisti",
+          "source": "BadTaste",
+          "time": "2026-12-14T08:45:03.000Z",
+          "summary": "Disponibile su Netflix il nuovo film con Cameron Diaz che segna il suo ritorno sul set dopo dieci anni di assenza.",
+          "why": "Segnala l'arrivo di un titolo di richiamo nel catalogo di streaming di Netflix."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dunesday, meglio vedere prima Dune 3 o Avengers: Doomsday? La guida alla maratona perfetta",
+          "url": "https://www.bestmovie.it/news/dunesday-meglio-vedere-prima-dune-avengers-doomsday-guida-maratona/984417/",
+          "source": "Bestmovie",
+          "time": "2026-12-14T09:58:00.000Z"
+        },
+        {
+          "title": "Tra film e serie tv, come farsi “natalizzare” in dieci giorni",
+          "url": "https://www.repubblica.it/spettacoli/2026/12/14/news/natale_guida_film_serie_tv_chiara_giovannini-425793863/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-14T09:36:50.000Z"
+        },
+        {
+          "title": "Sanremo 2027, tanti esclusi eccellenti: da GionnyScandal a Paola Turci e Sangiovanni",
+          "url": "https://movieplayer.it/news/sanremo-2027-esclusi-gionny-scandal-paola-turci-sangiovanni_172444/",
+          "source": "Movieplayer",
+          "time": "2026-12-14T09:36:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Calcio: il futuro azzurro è già qui, l'Under 17 campione del mondo per la prima volta",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiale-under-17-litalia-batte-la-spagna-3-1-per-la-prima-volta-e-campione-del_47c3a679-ecc2-4d0f-8726-88c511d952e9.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-14T07:33:35.000Z",
+          "summary": "L'Under 17 italiana si laurea campione del mondo per la prima volta nella storia battendo la Spagna in finale.",
+          "why": "Trionfo storico per la nazionale giovanile azzurra."
+        },
+        {
+          "title": "Rocchi 'giusto annullare il gol a Soulè, Var salva l'arbitro'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/rocchi-giusto-annullare-il-gol-a-soule-var-salva-larbitro_28333b51-90d3-4e3b-9b13-e90906f0e9c0.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-14T08:53:28.000Z",
+          "summary": "Il designatore arbitrale Rocchi analizza gli episodi della 15ª giornata, giudicando corretto l'annullamento del gol a Soulè.",
+          "why": "Chiarimenti ufficiali sugli episodi arbitrali del campionato."
+        },
+        {
+          "title": "Mondiali U17: Ranieri, 'Troppi stranieri nei club di Serie A, il governo ci aiuti'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiali-u17-ranieri-troppi-stranieri-nei-club-di-serie-a-il-governo-ci-aiuti_739b2c6b-2884-412a-878d-7777c9141ec6.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-13T20:44:30.000Z",
+          "summary": "Il DT delle Nazionali giovanili Maurizio Ranieri critica la forte presenza di stranieri nei club di Serie A, invocando riforme.",
+          "why": "Dibattito sulla valorizzazione dei giovani talenti italiani."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Juventus-Monza come e dove vederla: Sky o DAZN? Canale tv, diretta streaming e orario",
+          "url": "https://www.virgilio.it/sport/dove-vedere-juventus-monza-sky-o-dazn-2638266",
+          "source": "Virgilio",
+          "time": "2026-12-14T00:45:00.000Z"
+        },
+        {
+          "title": "Juve Monza streaming live e diretta tv: dove vedere il match di Serie A",
+          "url": "https://www.msn.com/it-it/sport/calcio/juve-monza-streaming-live-e-diretta-tv-dove-vedere-il-match-di-serie-a/ar-AA2jvJPM",
+          "source": "Juventus News 24",
+          "time": "2026-12-14T00:40:00.000Z"
+        },
+        {
+          "title": "Juve-Monza, Sky, Dazn o NOW? Dove vederla in streaming e in tv",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/juve-monza-sky-dazn-o-now-dove-vederla-in-streaming-e-in-tv.shtml",
+          "source": "La Gazzetta dello Sport",
+          "time": "2026-12-14T00:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Ferrari to name Fred Vasseur's successor before 2027 season as team principal steps down",
+          "url": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-14T09:31:11.000Z",
+          "summary": "La Ferrari ha accettato le dimissioni di Fred Vasseur dal ruolo di team principal e general manager con effetto immediato.",
+          "why": "Importante avvicendamento al vertice della Scuderia Ferrari."
+        },
+        {
+          "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
+          "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-13T19:33:21.000Z",
+          "summary": "Il team Aston Martin di Formula 1 ha interrotto la partnership con il fornitore militare statunitense Ondas.",
+          "why": "Decisione ufficiale di sponsorizzazione nel paddock."
+        },
+        {
+          "title": "Antonelli’s record-breaking F1 campaign in numbers",
+          "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-14T08:11:25.000Z",
+          "summary": "Un'analisi statistica ripercorre la stagione da record vissuta da Kimi Antonelli in Formula 1.",
+          "why": "Approfondimento sui record di precocità del pilota."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Vasseur resigns as Ferrari F1 team principal",
+          "url": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-14T09:26:22.000Z"
+        },
+        {
+          "title": "Fred Vasseur resigns from Ferrari F1 team principal role",
+          "url": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-14T09:25:07.000Z"
+        },
+        {
+          "title": "MotoGP to introduce exclusive paddock from 2027",
+          "url": "https://www.motorsport.com/motogp/news/motogp-dedicated-paddock-moto2-moto3-2027/10882673/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-14T09:03:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Borsa di Tokyo in rialzo: Nikkei chiude a +1,94% e supera quota 58.600",
+          "url": "https://www.wallstreetitalia.com/news/borsa-di-tokyo-in-rialzo-nikkei-chiude-a-194-e-supera-quota-58-600/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-14T08:45:11.000Z",
+          "summary": "Chiusura in forte rialzo per la Borsa di Tokyo con il Nikkei a quota 58.600 grazie ai titoli tech americani.",
+          "why": "Segnala l'andamento dei mercati asiatici e dei settori tecnologici globali di riferimento."
+        },
+        {
+          "title": "Borsa Milano in cauto rialzo, attese per mosse banche centrali, bene tech, strappa Lazio",
+          "url": "https://it.investing.com/news/stock-market-news/borsa-milano-in-cauto-rialzo-attese-per-mosse-banche-centrali-bene-tech-strappa-lazio-3687501",
+          "source": "Investing.com Italia",
+          "time": "2026-12-14T08:40:19.000Z",
+          "summary": "Piazza Affari apre in cauto rialzo in attesa delle prossime decisioni delle banche centrali sui tassi.",
+          "why": "Aggiornamento sull'andamento della borsa italiana e sulle mosse future delle autorità monetarie."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Meta, Instagram, Facebook e WhatsApp tornano operativi dopo disservizio globale",
+          "url": "https://it.investing.com/news/stock-market-news/metainstagram-facebook-e-whatsapp-tornano-operativi-dopo-disservizio-globale-3687586",
+          "source": "Investing.com Italia",
+          "time": "2026-12-14T09:24:17.000Z"
+        },
+        {
+          "title": "Petrolio in rimbalzo dai minimi da agosto: il peggio è passato?",
+          "url": "https://it.investing.com/news/stock-market-news/petrolio-in-rimbalzo-dai-minimi-da-agosto-il-peggio-e-passato-3687577",
+          "source": "Investing.com Italia",
+          "time": "2026-12-14T09:20:43.000Z"
+        },
+        {
+          "title": "OPAS su MPS, adesioni sotto l’1%: 5 titoli italiani oltre +18% per dicembre",
+          "url": "https://it.investing.com/news/stock-market-news/opas-su-mps-adesioni-sotto-l1-5-titoli-italiani-oltre-18-per-dicembre-3687574",
+          "source": "Investing.com Italia",
+          "time": "2026-12-14T09:18:35.000Z"
+        }
+      ]
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù del 2,72% nelle 24 ore. Il ribasso si inserisce in un contesto di pressioni di liquidità e problemi operativi nel settore crypto, come evidenziato dai blocchi dei prelievi sulla piattaforma Bamboo.",
+    "etf": "In rialzo dell'1,05% in seduta. L'indice globale beneficia del clima positivo in Asia e Stati Uniti, trainato dal recupero dei titoli tecnologici e dall'attesa per le prossime decisioni delle banche centrali sui tassi.",
+    "perSymbol": {
+      "BTC": "Giù del 2,72% nelle 24 ore. Il ribasso si inserisce in un contesto di pressioni di liquidità e problemi operativi nel settore crypto, come evidenziato dai blocchi dei prelievi sulla piattaforma Bamboo.",
+      "SWDA": "In rialzo dell'1,05% in seduta. L'indice globale beneficia del clima positivo in Asia e Stati Uniti, trainato dal recupero dei titoli tecnologici e dall'attesa per le prossime decisioni delle banche centrali sui tassi.",
+      "CSPX": "In rialzo dell'1,12% in seduta. Il listino statunitense è sostenuto dall'ottimismo sul settore tecnologico e dal clima di fiducia che alimenta i mercati azionari globali in vista delle mosse delle banche centrali.",
+      "CNDX": "In rialzo dello 0,93% in seduta. Il comparto tecnologico guida i guadagni sulla scia del recupero dei titoli tech statunitensi e dell'attenzione focalizzata su giganti del settore come Nvidia."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "1 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 61,
+    "sourcesOk": 60,
+    "sourcesFail": 1,
+    "fetched": 1007,
+    "assigned": 257,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
