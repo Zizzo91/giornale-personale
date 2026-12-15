@@ -135,6 +135,7 @@ async function main() {
     news,
     sports,
     markets,
+    date,
     dateLong,
     useLLM: !noLLM,
     log: (line) => console.log(line),

@@ -34,8 +34,8 @@ function sectionBlock(sec) {
   return `### ${sec.label}${max}\n${sec.items.map(itemLine).join("\n")}`;
 }
 
-function buildNewsPrompt({ sections, interests, dateLong }) {
-  return `Sei l'editor di un giornale personale quotidiano. Oggi è ${dateLong}. Scrivi in italiano, stile quotidiano: concreto, asciutto, senza enfasi.
+function buildNewsPrompt({ sections, interests, dateLong, dateISO }) {
+  return `Sei l'editor di un giornale personale quotidiano. Oggi è ${dateLong} (${dateISO}). Scrivi in italiano, stile quotidiano: concreto, asciutto, senza enfasi.
 
 PROFILO DEL LETTORE:
 """
@@ -53,6 +53,7 @@ REGOLE:
 8. Non scrivere "secondo l'articolo" o "il titolo dice": scrivi direttamente il fatto.
 9. Se un titolo è in inglese, riassumilo in italiano.
 10. Se di un articolo hai solo il titolo e nessun estratto, riassumi solo ciò che il titolo dice: non aggiungere dettagli, numeri o conseguenze che non conosci.
+11. Scarta gli eventi già avvenuti: se dal titolo o dall'estratto risulta una data di evento precedente a oggi (${dateISO}), non sceglierlo. Non presentare mai come imminente un evento che è già passato; se la data non compare, non affermare che è "oggi" o "domani".
 
 ARTICOLI DISPONIBILI:
 ${sections.map(sectionBlock).join("\n\n")}
@@ -479,7 +480,7 @@ function mergeMotogp(guide) {
  * Costruisce i contenuti editoriali. Se l'IA non c'è o fallisce,
  * restituisce un'edizione completa basata sui titoli (mai vuota).
  */
-export async function buildHighlights({ config, interests, news, sports, markets, dateLong, log = () => {}, useLLM = true }) {
+export async function buildHighlights({ config, interests, news, sports, markets, date, dateLong, log = () => {}, useLLM = true }) {
   const result = {
     lead: null,
     tl_dr: fallbackTldr(news.sections),
@@ -525,7 +526,7 @@ export async function buildHighlights({ config, interests, news, sports, markets
   // ---- 1. Notizie ----
   if (newsSections.length) {
     try {
-      const prompt = buildNewsPrompt({ sections: newsSections, interests, dateLong });
+      const prompt = buildNewsPrompt({ sections: newsSections, interests, dateLong, dateISO: date });
       const { data } = await completeJSON({
         prompt,
         schema: schemaNews(newsSections.map((s) => s.id)),

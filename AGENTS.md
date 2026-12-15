@@ -43,6 +43,7 @@ public/                output generato (gitignored)
 ## Regole di progetto
 - Le chiavi stanno solo in `.env` (locale) o GitHub Secrets. Mai nel codice o in `config/`.
 - L'IA non genera mai URL: riceve `id` e restituisce `id + summary + why`. I link vengono dai dati reali.
+- Eventi passati: l'editor riceve la data ISO del giorno e deve scartare gli eventi già avvenuti; le rassegne locali restano a 48h per evitare che annunci di eventi di ieri arrivino in prima pagina.
 - Ogni fonte è isolata: un errore non blocca l'edizione.
 - `data/` è la fonte di verità; `public/` è rigenerabile e non va committato.
 - Dopo modifiche a `config/`: eseguire `npm run build:dry` e controllare i log delle fonti.
@@ -55,7 +56,7 @@ public/                output generato (gitignored)
 - Impaginazione da volantino: `src/render.js` genera pagine a colonne con piega, ombra e numerazione; la modalità `Leggi` resta verticale e la preferenza è in `localStorage`. Nessun overflow orizzontale a 375/390/744 px.
 
 ## Pipeline
-1. `collect.js`: RSS + Bing + dedupe (URL e titolo) + match per sezione (30h RSS, 96h Bing, 30 giorni per le fonti istituzionali di Lissone)
+1. `collect.js`: RSS + Bing + dedupe (URL e titolo) + match per sezione (30h RSS, 96h Bing, 48h per le rassegne locali di Lissone, 30 giorni per le fonti istituzionali). Le finestre lunghe sui feed locali fanno comparire eventi già avvenuti: non rialzarle.
 2. Markets/Sports/Weather in parallelo
 3. `summarize.js`: 3 chiamate LLM (notizie / sport / mercati) con validazione per id; copertura minima di 1 voce per sezione; fallback per gruppo
 4. `main.js`: scrive `data/YYYY-MM-DD.json`, aggiorna `seen.json`, rigenera tutte le pagine

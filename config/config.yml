@@ -239,14 +239,17 @@ sources:
     q: "Lissone"
     sections: [lissone]
     match: true
-    windowHours: 168
+    # Rassegne Bing: finestre lunghe fanno comparire eventi già avvenuti
+    # (es. un evento del 13/12 pubblicato il 12/12 e ancora in prima pagina il 15/12).
+    # 48h bastano per la cronaca locale; i bandi restano sui feed ufficiali a 720h.
+    windowHours: 48
 
   - name: "Lissone dal Comune"
     type: bing
     q: "Lissone Brianza comune"
     sections: [lissone]
     match: true
-    windowHours: 168
+    windowHours: 48
 
   - name: "Rassegna Monza"
     type: bing
