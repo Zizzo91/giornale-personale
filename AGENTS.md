@@ -12,7 +12,7 @@ Giornale quotidiano personalizzato: raccoglie notizie da RSS e Bing News, le fil
 
 ## Struttura
 ```
-config/config.yml      fonti, sezioni, mercati, sport (modificare qui, non il codice)
+config/config.yml      fonti, sezioni, sportelli ufficiali, mercati, sport (modificare qui, non il codice)
 config/interests.md    profilo del lettore nel prompt
 src/main.js            orchestrazione e CLI (--no-llm, --no-notify)
 src/collect.js         fetch fonti, dedupe URL, assegnazione alle sezioni
@@ -48,9 +48,11 @@ public/                output generato (gitignored)
 - Con `LLM_PROVIDER=groq` il prompt viene compattato (5 articoli per sezione) perché il free tier ha 8k token/minuto; i 429 vengono ritentati con attesa.
 - Gemini `2.5-flash` è il provider consigliato: schema JSON nativo, nessun problema di token.
 - I canali TV non vanno inventati: `src/tvguide.js` usa CampioneIT e CronacaPop; le notizie e i diritti TV sono solo fallback. Il blocco "Oggi in TV" mostra la fonte accanto al canale.
+- Bonus e bandi: leggere i feed ufficiali del Comune di Lissone (avvisi, assistenza sociale, bandi) e le rassegne mirate per Provincia MB e Regione Lombardia. Gli URL istituzionali stanno in `config/config.yml` → `utilityLinks` e non passano dall'IA.
+- Impaginazione da volantino: `src/render.js` genera pagine a colonne con piega, ombra e numerazione; la modalità `Leggi` resta verticale e la preferenza è in `localStorage`. Nessun overflow orizzontale a 375/390/744 px.
 
 ## Pipeline
-1. `collect.js`: RSS + Bing + dedupe (URL e titolo) + match per sezione (30h RSS, 96h Bing, eccezioni per fonte)
+1. `collect.js`: RSS + Bing + dedupe (URL e titolo) + match per sezione (30h RSS, 96h Bing, 30 giorni per le fonti istituzionali di Lissone)
 2. Markets/Sports/Weather in parallelo
 3. `summarize.js`: 3 chiamate LLM (notizie / sport / mercati) con validazione per id; copertura minima di 1 voce per sezione; fallback per gruppo
 4. `main.js`: scrive `data/YYYY-MM-DD.json`, aggiorna `seen.json`, rigenera tutte le pagine

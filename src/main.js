@@ -106,21 +106,22 @@ function readEditions() {
     .sort((a, b) => String(b.date).localeCompare(String(a.date)));
 }
 
-function writePublic(editions, siteUrl) {
+function writePublic(editions, siteUrl, utilityLinks = []) {
   fs.rmSync(PUBLIC_DIR, { recursive: true, force: true });
   fs.mkdirSync(PUBLIC_DIR, { recursive: true });
+  const withLinks = (ed) => (ed.utilityLinks?.length ? ed : { ...ed, utilityLinks });
   editions.forEach((ed, i) => {
     const editionNumber = editions.length - i;
     fs.writeFileSync(
       path.join(PUBLIC_DIR, `${ed.date}.html`),
-      renderEdition(ed, { siteUrl, editionNumber })
+      renderEdition(withLinks(ed), { siteUrl, editionNumber })
     );
   });
   const latest = editions[0];
   if (latest) {
     fs.writeFileSync(
       path.join(PUBLIC_DIR, "index.html"),
-      renderEdition(latest, { siteUrl, editionNumber: editions.length })
+      renderEdition(withLinks(latest), { siteUrl, editionNumber: editions.length })
     );
   }
   fs.writeFileSync(path.join(PUBLIC_DIR, "archivio.html"), renderArchive(editions, { siteUrl }));
@@ -233,6 +234,7 @@ async function main() {
     lead: highlights.lead || null,
     tl_dr: highlights.tl_dr,
     sections,
+    utilityLinks: config.utilityLinks || [],
     drivers: highlights.drivers,
     llm: highlights.llm,
     warnings,
@@ -263,7 +265,7 @@ async function main() {
   saveSeen(loadSeen(), data, config.settings?.dedupeDays || 7);
 
   const editions = readEditions();
-  writePublic(editions, siteUrl);
+  writePublic(editions, siteUrl, config.utilityLinks || []);
   console.log(`   Archivio: ${editions.length} giorni`);
   console.log(`   ${path.relative(ROOT, PUBLIC_DIR)}/index.html`);
   if (warnings.length) console.log(`   ⚠ ${warnings.join(" | ")}`);

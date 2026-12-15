@@ -17,6 +17,37 @@ settings:
   # Non ripetere una notizia identica già uscita nei giorni precedenti
   dedupeDays: 7
 
+# Sportelli ufficiali sempre consultabili nella sezione Bonus, bandi e scadenze.
+# URL verificati sulle fonti istituzionali: l'IA non li genera e non li modifica.
+utilityLinks:
+  - label: "Comune di Lissone — buono asilo nido privato"
+    note: "Domanda di erogazione del buono frequenza, servizio attivo"
+    url: "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+  - label: "Comune di Lissone — avvisi e scadenze"
+    note: "Avvisi pubblici del Comune"
+    url: "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+  - label: "Comune di Lissone — Dote Scuola 2026/2027"
+    note: "Buono Scuola e agevolazioni"
+    url: "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+  - label: "Comune di Lissone — bandi di gara"
+    note: "Bandi e avvisi del Comune"
+    url: "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+  - label: "Provincia di Monza e Brianza — avvisi"
+    note: "Avvisi della Stazione Unica Appaltante"
+    url: "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+  - label: "Provincia di Monza e Brianza — bandi"
+    note: "Bandi di gara, concorsi e selezioni"
+    url: "https://www.provincia.mb.it/servizi/bandi/"
+  - label: "Regione Lombardia — Nidi Gratis Plus 2026/2027"
+    note: "Scheda ufficiale: verificare finestra e requisiti"
+    url: "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+  - label: "Regione Lombardia — bandi famiglia"
+    note: "Contributi, nidi e sostegno alle famiglie"
+    url: "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+  - label: "Regione Lombardia — tutti i bandi"
+    note: "Catalogo Bandi e Servizi"
+    url: "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+
 weather:
   enabled: true
   place: Lissone
@@ -112,7 +143,7 @@ sections:
     match:
       ["bonus", "bando", "bandi", "contribut", "agevolaz", "inps", "730", "precompilat",
        "agenzia delle entrate", "regione lombardia", "scadenz", "carta famiglia", "dote",
-       "assegno", "detrazion", "rimbors", "nido", "mensa", "borsa di studio", "tariffa"]
+       "assegno", "detrazion", "rimbors", "nido", "nidi", "asilo", "mensa", "borsa di studio", "tariffa"]
 
   - id: lavoro
     label: Lavoro e CCNL
@@ -265,6 +296,45 @@ sources:
   - name: "Welfare Lombardia"
     type: bing
     q: "Lombardia bonus famiglie nidi Dote scuola"
+    sections: [utility]
+
+  # Bonus e bandi: fonti istituzionali di Comune, Provincia e Regione.
+  - name: "Comune Lissone — Avvisi"
+    type: rss
+    url: "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/feed/"
+    sections: [utility]
+    match: true
+    # Gli avvisi restano utili anche dopo 30 ore: tengo 30 giorni.
+    windowHours: 720
+
+  - name: "Comune Lissone — Assistenza sociale"
+    type: rss
+    url: "https://www.comune.lissone.mb.it/argomento/assistenza-sociale/feed/"
+    sections: [utility]
+    match: true
+    windowHours: 720
+
+  - name: "Comune Lissone — Bandi di gara"
+    type: rss
+    url: "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/feed/"
+    sections: [utility]
+    match: true
+    windowHours: 720
+
+  - name: "Provincia MB — Bandi e avvisi"
+    type: bing
+    q: "Provincia Monza Brianza bandi avvisi contributi"
+    sections: [utility]
+    windowHours: 168
+
+  - name: "Bandi Regione Lombardia"
+    type: bing
+    q: "bandi regione lombardia famiglia contributi nido"
+    sections: [utility]
+
+  - name: "Nidi Gratis Plus Lombardia"
+    type: bing
+    q: "Nidi Gratis Plus 2026 Lombardia domande"
     sections: [utility]
 
   # ---------------- Lavoro / CCNL Autostrade e Trafori ----------------

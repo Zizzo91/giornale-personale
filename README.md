@@ -9,7 +9,7 @@ Tutto **gratis**: GitHub Actions per l'esecuzione, Gemini free tier (o Groq/Open
 ```
 cron GitHub (ogni 30 min)
    └─ orologio di Roma: finestra 07:15–12:30? edizione già esiste?
-      └─ scarica ~40 fonti (RSS + Bing News) + API (CoinGecko, Yahoo, OpenF1, Open-Meteo)
+      └─ scarica ~65 fonti (RSS + Bing News) + API (CoinGecko, Yahoo, OpenF1, Open-Meteo)
          └─ deduplica e assegna ogni notizia alla sezione giusta
             └─ l'IA sceglie, riassume e spiega "perché conta per te"
                └─ genera HTML (oggi + archivio) e lo pubblica su Pages
@@ -21,11 +21,13 @@ Punti chiave:
 - **Niente link inventati**: l'IA riceve gli articoli con un `id` e restituisce solo `id + riassunto`. Titolo, fonte e URL vengono dai dati reali.
 - **Degradazione elegante**: se l'IA è giù, l'edizione esce lo stesso con i titoli RSS. Se una fonte è giù, le altre continuano.
 - **Archivio reale**: ogni edizione è un file `data/YYYY-MM-DD.json`; l'HTML viene rigenerato dallo storico.
+- **Lettura sfogliabile**: l'HTML imita un volantino (colori pieni, colonne, prezzi/numeri in evidenza, piega e ombra); si gira pagina con frecce, swipe o frecce tastiera. Il pulsante **Leggi** passa alla versione verticale continua e ricorda la scelta.
+- **Sportelli ufficiali**: nella sezione Bonus, bandi e scadenze compaiono sempre i link verificati di Comune di Lissone, Provincia di Monza e Brianza e Regione Lombardia.
 
 ## Struttura
 
 ```
-config/config.yml      fonti, sezioni, mercati, sport
+config/config.yml      fonti, sezioni, sportelli ufficiali, mercati, sport
 config/interests.md    il profilo del lettore usato dall'IA
 src/collect.js         download + dedupe + assegnazione alle sezioni
 src/summarize.js       prompt e orchestrazione IA (3 chiamate)
@@ -95,13 +97,15 @@ Il primo deploy pubblica su `https://<utente>.github.io/giornale-personale/`.
 - **Cambiare priorità**: l'ordine di `sections` è l'ordine in pagina.
 - **Escludere argomenti**: aggiungi parole in `exclude` della sezione, o modifica `config/interests.md`.
 - **Mercati**: aggiungi ticker Yahoo in `markets.etfs`.
+- **Sportelli istituzionali**: aggiungi o aggiorna i link in `config/config.yml` → `utilityLinks` (Comune, Provincia, Regione). Vengono mostrati in cima alla sezione Bonus, bandi e scadenze senza passare dall'IA.
 
 Dopo ogni modifica: `npm run build:dry`.
 
 ## Note tecniche
 
-- **Fonti senza RSS** (MonzaToday, Il Vibonese, Comingsoon, INPS, Regione Lombardia) sono coperte da Bing News RSS, che restituisce link diretti all'articolo.
-- **Finestre temporali**: i feed RSS usano 30 ore, le rassegne Bing 96 ore (alcune query locali 7 giorni), il feed del Comune di Lissone 30 giorni perché pubblica a intermittenza. Il file `data/seen.json` evita di ripetere per 7 giorni la stessa notizia.
+- **Fonti senza RSS** (MonzaToday, Il Vibonese, Comingsoon, INPS) sono coperte da Bing News RSS, che restituisce link diretti all'articolo.
+- **Bonus e bandi istituzionali**: oltre alle rassegne Bing, la sezione legge i feed RSS ufficiali del Comune di Lissone (avvisi, assistenza sociale, bandi di gara), con finestra di 30 giorni. Per Provincia di Monza e Brianza e Regione Lombardia, che non espongono RSS affidabili, la sezione usa rassegne mirate più i link verificati in `utilityLinks` (incluso Nidi Gratis Plus 2026/2027 e il buono nido comunale). Nessun importo viene inventato: se una cifra non è nella fonte non compare.
+- **Finestre temporali**: i feed RSS usano 30 ore, le rassegne Bing 96 ore (alcune query locali 7 giorni), i feed del Comune di Lissone 30 giorni perché pubblicano a intermittenza. Il file `data/seen.json` evita di ripetere per 7 giorni la stessa notizia.
 - **Canali TV**: ogni mattina `src/tvguide.js` legge il palinsesto pubblico di CampioneIT (`t.me/s/CampioneIT`) e l'articolo "Sport in TV oggi" di CronacaPop (`cpop.it`), che pubblica i canali prima delle 07:30. I due elenchi vengono uniti: CampioneIT ha la precedenza, CronacaPop completa gli eventi a cui manca l'emittente. Il canale trovato dalle notizie e i diritti TV della competizione (`sports.football.competitionChannels`, `sports.f1.defaultChannel`) restano come ultima riserva. La pagina mostra la fonte accanto al canale. CronacaPop risponde 403 al TLS di Node dai runner: in quel caso la stessa pagina viene letta con `curl`.
 - **Orario di consegna**: i cron di GitHub Actions (`schedule`) possono partire anche 12-16 ore dopo l'orario richiesto. Per questo il workflow gira ogni 30 minuti (`10,40 * * * *`) e `src/schedule.js` guarda l'ora reale di Roma: pubblica solo nella finestra **07:15–12:30** (Roma) e solo se `data/YYYY-MM-DD.json` non esiste ancora. Niente attese né catene: ogni run è veloce, se non è il momento esce. `workflow_dispatch` con `mode=manual` pubblica subito (salta se l'edizione c'è già). Tutto su GitHub: non serve il computer acceso.
 - **Yahoo Finance** è un endpoint non ufficiale: se cambia, i prezzi ETF mostrano `n/d` ma il resto funziona.
