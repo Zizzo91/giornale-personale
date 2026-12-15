@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-15",
+  "dateLong": "Martedì 15 dicembre",
+  "dateShort": "mar 15 dic",
+  "generatedAt": "2026-12-15T09:18:47.180Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 3.2,
+    "feels": 0.8,
+    "min": 0.9,
+    "max": 9.3,
+    "rain": 0,
+    "icon": "☁️",
+    "label": "nuvoloso"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 41638,
+        "change": -4.6563445146176745,
+        "currency": "EUR",
+        "spark": "M2.0,3.0 L6.6,2.2 L11.1,2.0 L15.7,2.7 L20.3,3.5 L24.9,2.5 L29.4,2.7 L34.0,2.4 L38.6,3.3 L43.1,11.7 L47.7,22.7 L52.3,26.0 L56.9,21.1 L61.4,20.0 L66.0,20.1 L70.6,15.8 L75.1,20.0 L79.7,20.1 L84.3,19.1 L88.9,19.2 L93.4,21.6 L98.0,23.1"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 125.66,
+        "change": -0.64,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-15"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 707.93,
+        "change": -0.65,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-15"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1399.7,
+        "change": -1.15,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-15"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "07:30",
+        "event": "Serie B",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "08:30",
+        "event": "Serie C",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Zamora - Betis",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Europa - Malaga",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Bologna – Palermo | Coppa Italia",
+        "league": "ottavi di finale",
+        "channel": "Italia 1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Sedicesimi: Cartagena - Siviglia",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Sedicesimi: Saragozza - Barcellona",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Sedicesimi: Antequera - Villarreal",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "23:15",
+        "event": "Serie A Women Athora",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "9b8a8b87",
+    "title": "Colpo gobbo, il Monza vince in casa della Juve: bomba di Touré, autogol di Gatti ed è rimonta da sogno",
+    "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/juventus-colpo-axnfpjw3",
+    "source": "Il Giorno — Monza e Brianza",
+    "time": "2026-12-14T22:03:20.000Z",
+    "summary": "Il Monza vince in casa della Juventus grazie a una rete di Touré e un autogol di Gatti, ribaltando lo svantaggio iniziale.",
+    "why": "Risultato della squadra del cuore per il campionato di Serie A. Nessuna azione richiesta.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Il Monza batte la Juventus in trasferta con i gol di Touré e l'autogol di Gatti.",
+    "A Lissone arrivano i fondi del bando regionale per lo sport e gli spazi all'aperto.",
+    "Assegno unico di dicembre in pagamento il 16 e 17 dicembre per gli importi invariati.",
+    "Bitcoin in calo fino a 44.000 dollari a causa della svendita azionaria e delle vendite fiscali.",
+    "A Monza arriva il nuovo sistema di videosorveglianza con quattro varchi nella zona della movida."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Incantesimi e bacchette pronte: Harry Potter arriva in Brianza",
+          "url": "https://www.monzatoday.it/eventi/harry-potter-natale-howarts-brianza-lissone.html",
+          "source": "MonzaToday",
+          "time": "2026-12-12T16:00:00.000Z",
+          "summary": "Piazza Libertà a Lissone ospita l'evento a tema Harry Potter intitolato Natale ad Hogwarts, un pomeriggio dedicato ai bambini.",
+          "why": "Un evento locale per famiglie nel centro di Lissone; verifica eventuali modifiche alla viabilità in centro."
+        },
+        {
+          "title": "Sport all’aperto in Brianza: quasi 90mila euro per Monza, Lissone e Villasanta",
+          "url": "https://www.monza-news.it/news/517213163014/sport-all-aperto-in-brianza-quasi-90mila-euro-per-monza-lissone-e-villasanta",
+          "source": "Monza-News",
+          "time": "2026-12-10T11:46:00.000Z",
+          "summary": "La Regione Lombardia finanzia tre progetti per lo sport all'aperto a Lissone, Monza e Villasanta con quasi 90mila euro.",
+          "why": "Riguarda i fondi e la riqualificazione delle aree sportive cittadine. Non sono richieste azioni dirette."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il Lesmo cala un poker. Lissone regola la Casati",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-lesmo-cala-un-poker-251eff46",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-15T07:39:10.000Z"
+        },
+        {
+          "title": "Agrate punta la capolista. Lissone, derby con Arcore",
+          "url": "https://www.msn.com/it-it/sport/calcio/agrate-punta-la-capolista-lissone-derby-con-arcore/ar-AA2jqMJ2",
+          "source": "Il Giorno",
+          "time": "2026-12-12T23:39:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "A Monza la \"nuova\" Ztl: i quattro varchi nei pressi della via della movida (ma non solo)",
+          "url": "https://www.monzatoday.it/attualita/ztl-monza-via-bergamo.html",
+          "source": "MonzaToday",
+          "time": "2026-12-14T22:34:00.000Z",
+          "summary": "A Monza entra in funzione il nuovo sistema di videosorveglianza con quattro varchi nei pressi di via Bergamo.",
+          "why": "Modifica il controllo degli accessi e la circolazione nella zona della movida a Monza. Presta attenzione ai varchi."
+        },
+        {
+          "title": "Colpo gobbo, il Monza vince in casa della Juve: bomba di Touré, autogol di Gatti ed è rimonta da sogno",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/juventus-colpo-axnfpjw3",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-14T22:03:20.000Z",
+          "summary": "Il Monza vince in casa della Juventus grazie a una rete di Touré e un autogol di Gatti, ribaltando lo svantaggio iniziale.",
+          "why": "Risultato della squadra del cuore per il campionato di Serie A. Nessuna azione richiesta."
+        },
+        {
+          "title": "Il concerto di Natale (di solidarietà) in Duomo a Monza",
+          "url": "https://www.monzatoday.it/eventi/concerti/concerto-duomo-natale-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-14T16:00:00.000Z",
+          "summary": "Martedì 15 dicembre alle 20:30 si tiene il concerto di Natale di solidarietà nel Duomo di Monza.",
+          "why": "Segnala un evento serale nel centro di Monza che potrebbe generare afflusso e variazioni di traffico."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "PAGELLE MONZA. Kouadio non crolla mai. Varela sempre decisivo",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/pagelle-monza-kouadio-non-crolla-8b47213c",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-15T07:41:08.000Z"
+        },
+        {
+          "title": "Una Wse Cup amara per Monza. Ora all’Hrcm servirà l’impresa. Intanto domani c’è Castiglione",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/una-wse-cup-amara-per-31e54c14",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-15T07:20:20.000Z"
+        },
+        {
+          "title": "Monza e Brianza scala la classifica della qualità della vita: ottava in Italia. Ma c’è un dato che preoccupa",
+          "url": "https://www.mbnews.it/2026/12/monza-e-brianza-scala-la-classifica-della-qualita-della-vita-ottava-in-italia-ma-ce-un-dato-che-preoccupa/",
+          "source": "MBNews",
+          "time": "2026-12-15T01:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Contributi per cambiare le vecchie caldaie: dalla Regione Lombardia 20 milioni di euro per sostituirle",
+          "url": "https://www.ilgiorno.it/politica/contributi-cambio-caldaia-lombardia-prgotamb",
+          "source": "Il Giorno",
+          "time": "2026-12-14T09:47:00.000Z",
+          "summary": "Regione Lombardia stanzia 20 milioni di euro per sostituire vecchie caldaie a biomassa e gasolio con impianti meno inquinanti.",
+          "why": "Contributo utile per la riqualificazione energetica della casa. Verifica i bandi regionali per accedere ai fondi."
+        },
+        {
+          "title": "Assegno Unico dicembre 2026: date pagamenti e scadenza Isee",
+          "url": "https://www.sbircialanotizia.it/articoli/2026/12/14/assegno-unico-dicembre-2026-pagamenti-isee-2027-k8p4m/",
+          "source": "Sbircia la Notizia Magazine",
+          "time": "2026-12-14T03:32:00.000Z",
+          "summary": "L'Assegno Unico di dicembre 2026 sarà pagato il 16 e 17 dicembre per gli importi invariati, in attesa del rinnovo Dsu.",
+          "why": "Riguarda le date di accredito sul conto corrente. Controlla la ricezione del pagamento nei giorni indicati."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Modello 730",
+          "url": "https://www.money.it/+-Modello-730-+",
+          "source": "Money.it",
+          "time": "2026-12-12T08:16:00.000Z"
+        },
+        {
+          "title": "Rimborso 730: Non hai comunicato l’IBAN? Ecco come arrivano i soldi",
+          "url": "https://www.msn.com/it-it/money/other/rimborso-730-non-hai-comunicato-l-iban-ecco-come-arrivano-i-soldi/ar-AA2jpqmi",
+          "source": "TuttoLavoro24",
+          "time": "2026-12-12T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "A Mirafiori cassa integrazione dal 21 al 31 dicembre sulla linea della 500",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/a-mirafiori-cassa-integrazione-dal-21-al-31-dicembre-sulla-linea-della-500_4b7a4c95-b3e5-474b-9e31-7c831790e21a.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-14T12:56:55.000Z",
+          "summary": "Cassa integrazione a Mirafiori dal 21 al 31 dicembre sulla linea della 500, con ripresa dei turni il 7 gennaio.",
+          "why": "Aggiornamento sull'andamento del settore industriale e manifatturiero italiano. Nessuna azione richiesta."
+        },
+        {
+          "title": "Rimborsi autostradali, app unica operativa dal 2027",
+          "url": "https://www.mobilita.news/item/28975-rimborsi-autostradali-app-unica-operativa-dal-2027.html",
+          "source": "mobilita",
+          "time": "2026-12-14T04:49:00.000Z",
+          "summary": "I rimborsi per i cantieri autostradali restano gestiti dai singoli concessionari, ma nel 2027 è prevista un'app unica.",
+          "why": "Impatto diretto su pedaggi e rimborsi per chi viaggia in autostrada. Per ora continua a usare i canali dei gestori."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lavoro nel Lazio, sale la disoccupazione oltre il 6 per cento. Più persone cercano impiego ma mancano i posti",
+          "url": "https://www.romatoday.it/economia/tasso-occupazione-cgil.html",
+          "source": "RomaToday",
+          "time": "2026-12-14T22:36:00.000Z"
+        },
+        {
+          "title": "Coface, 'colletti bianchi' i più esposti alla concorrenza dell'AI",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/coface-colletti-bianchi-i-piu-esposti-alla-concorrenza-dellai_4c41f5bb-f84b-4ea5-8f68-b86c52c10b8a.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-14T11:53:42.000Z"
+        },
+        {
+          "title": "Inps, 1,66 milioni di imprese nel 2025, -0,63%, aumentano dipendenti",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/inps-166-milioni-di-imprese-nel-2025-063-aumentano-dipendenti_bbd879b6-bba3-4af1-bc9a-73745aa4582e.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-14T10:32:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Vibo, al Polo “Gagliardi” una lezione sui costi umani della tecnologia",
+          "url": "https://www.quotidianodelsud.it/calabria/vibo-valentia/societa-e-cultura/cultura-e-istruzione/2026/12/15/vibo-al-polo-gagliardi-una-lezione-sui-costi-umani-della-tecnologia",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-15T09:08:10.000Z",
+          "summary": "Il Quotidiano del Sud Vibo, al Polo “Gagliardi” una lezione sui costi umani della tecnologia Focus sullo sfruttamento minorile nelle miniere di coltan all’evento svoltosi al Polo Professionale “Gagliardi” di Vibo i cui…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Rogo di rifiuti scoperto con un drone, denunciato un uomo di 48 anni in Calabria",
+          "url": "https://www.zoom24.it/news/487029902854/rogo-rifiuti-scoperto-drone-denunciatouomo-48-anni-calabria",
+          "source": "Zoom24",
+          "time": "2026-12-15T09:03:46.000Z"
+        },
+        {
+          "title": "Simeri Crichi, bloccato un rogo di rifiuti grazie a un drone – VIDEO",
+          "url": "https://www.corrieredellacalabria.it/2026/12/15/simeri-crichi-bloccato-un-rogo-di-rifiuti-grazie-a-un-drone-video/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-15T08:27:24.000Z"
+        },
+        {
+          "title": "Imprese di montagna. Prima che scoppi la polemica sul “neopopolamento”",
+          "url": "https://www.corrieredellacalabria.it/2026/12/15/imprese-di-montagna-prima-che-scoppi-la-polemica-sul-neopopolamento/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-15T07:56:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Ray Gunn, la recensione: Brad Bird reinventa il noir animato su Netflix",
+          "url": "https://movieplayer.it/articoli/ray-gunn-recensione-noir-sci-fi-brad-bird-netflix_38331/",
+          "source": "Movieplayer",
+          "time": "2026-12-15T07:00:00.000Z",
+          "summary": "Arriva su Netflix dal 18 dicembre Ray Gunn, il nuovo film d'animazione in stile noir fantascientifico diretto da Brad Bird.",
+          "why": "Segnalazione di una nuova uscita streaming di rilievo sulla piattaforma. Controlla il catalogo dal giorno dell'uscita."
+        },
+        {
+          "title": "Biglietti Sanremo 2027 ora deciderà la sorte: estrazione, iscrizione e tutto ciò che devi sapere",
+          "url": "https://www.badtaste.it/articoli/biglietti-sanremo-2027-ora-decidera-la-sorte-estrazione-iscrizione-e-tutto-cio-che-devi-sapere",
+          "source": "BadTaste",
+          "time": "2026-12-15T09:15:41.000Z",
+          "summary": "Sanremo 2027, biglietti solo a estrazione: registrazione dal 17 dicembre al 7 gennaio, una sola richiesta per utente e due biglietti ai selezionati. Ecco come fare.",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il Signore degli Anelli, chi interpreta Anya Taylor-Joy in La caccia a Gollum?",
+          "url": "https://www.bestmovie.it/news/signore-degli-anelli-caccia-gollum-anya-taylor-jot-seren-personaggio/984499/",
+          "source": "Bestmovie",
+          "time": "2026-12-15T09:15:11.000Z"
+        },
+        {
+          "title": "Supernatural ha già trovato il modo perfetto per riportare in scena Sam e Dean",
+          "url": "https://www.bestmovie.it/news/supernatural-ritorno-sam-dean-winchester-possibile-revival/984495/",
+          "source": "Bestmovie",
+          "time": "2026-12-15T09:09:30.000Z"
+        },
+        {
+          "title": "Il Signore degli Anelli: Caccia a Gollum, quando è ambientato? La trilogia originale nasconde la risposta",
+          "url": "https://www.badtaste.it/articoli/il-signore-degli-anelli-caccia-a-gollum-quando-e-ambientato-la-trilogia-originale-nasconde-la-risposta",
+          "source": "BadTaste",
+          "time": "2026-12-15T09:00:42.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Monza: Juric, la vittoria sulla Juve ci dà una nuova consapevolezza",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/monza-juric-la-vittoria-sulla-juve-ci-da-una-nuova-consapevolezza_1433fb85-ecc8-4d23-b109-4ad96177da36.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-14T22:18:53.000Z",
+          "summary": "Il capitano del Monza Pessina commenta la vittoria sulla Juventus e infonde fiducia alla squadra in vista dei prossimi impegni in Serie A.",
+          "why": "Notizia ufficiale di dichiarazioni e risultati del Monza in Serie A."
+        },
+        {
+          "title": "Coppa Italia: Manganiello arbitra Napoli-Fiorentina, Bologna-Palermo ad Arena",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/coppa-italia-manganiello-arbitra-napoli-fiorentina-bologna-palermo-ad-arena_2a087cbd-c3a6-4a45-90de-92393677ed8c.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-14T17:47:22.000Z",
+          "summary": "Diramate le designazioni arbitrali per gli ottavi di finale di Coppa Italia della settimana, con Manganiello per Napoli-Fiorentina.",
+          "why": "Aggiornamento ufficiale e utile sulla Coppa Italia."
+        },
+        {
+          "title": "Serie A: Atalanta-Genoa 3-0",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-atalanta-genoa-3-0_4fa437d1-b85d-41d1-90dc-2b469b8b22ee.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-14T19:24:51.000Z",
+          "summary": "L'Atalanta batte il Genoa per 3-0 grazie ai gol di Elmas, Krstovic e Scamacca, agganciando così il Bologna in classifica.",
+          "why": "Risultato ufficiale e dettagli della partita di Serie A."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Coppa Italia, dagli ottavi alla finale: il tabellone dell’edizione 2026/27",
+          "url": "https://www.calcioefinanza.it/2026/12/15/tabellone-coppa-italia-ottavi-di-finale-2026-2027/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-15T08:47:02.000Z"
+        },
+        {
+          "title": "La Reggina viaggia con un pieno di fiducia",
+          "url": "https://reggio.gazzettadelsud.it/articoli/calcio/2026/12/15/la-reggina-viaggia-con-un-pieno-di-fiducia-9eab6737-b179-488b-a944-13a775c73f55/",
+          "source": "Gazzetta del Sud - Reggio Calabria",
+          "time": "2026-12-15T00:11:00.000Z"
+        },
+        {
+          "title": "Serie A: la Juventus cade di nuovo, impresa del Monza e lo Stadium fischia",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-la-juventus-cade-di-nuovo-impresa-del-monza-e-lo-stadium-fischia_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-14T22:04:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums",
+          "url": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-14T18:00:04.000Z",
+          "summary": "Andrea Stella loda il lavoro su se stesso compiuto da Oscar Piastri per raggiungere una costante competitività nei podi di fine stagione in Formula 1.",
+          "why": "Notizia ufficiale sullo stato di forma e sul team McLaren in F1."
+        },
+        {
+          "title": "McLaren sells 2027 F1 car for seven-figure sum before it has turned a wheel",
+          "url": "https://www.motorsport.com/culture/news/mclaren-sells-its-2027-f1-car-for-9m-before-it-has-turned-a-wheel-rm-sothebys/10882792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-14T17:07:07.000Z",
+          "summary": "Un collezionista ha acquistato la monoposto McLaren di F1 per il 2027 per una cifra multimilionaria prima ancora che scendesse in pista.",
+          "why": "Notizia di rilievo sul mercato e sul mondo della Formula 1."
+        },
+        {
+          "title": "Max Verstappen reveals F1 retirement mindset after Marc Marquez's shock MotoGP exit",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-14T16:59:12.000Z",
+          "summary": "Max Verstappen riflette sul proprio futuro e sul momento del ritiro dalla Formula 1 in seguito all'addio a sorpresa di Marc Marquez dalla MotoGP.",
+          "why": "Dichiarazioni ufficiali di un campione di Formula 1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Jorge Lorenzo hits back: 'I was better than Rossi in 2015 and deserved to win the title'",
+          "url": "https://www.motorsport.com/motogp/news/lorenzo-hits-back-at-rossi-i-was-better-than-him-in-2015-and-deserved-to-win-the-title/10882882/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-15T09:06:05.000Z"
+        },
+        {
+          "title": "Honda reveals expanded Super Formula roster for 2027",
+          "url": "https://www.motorsport.com/super-formula/news/honda-reveals-expanded-super-formula-driver-line-up-for-2027/10882880/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-15T08:31:05.000Z"
+        },
+        {
+          "title": "Risk, recovery, and a new Corvette: Ollie Millroy’s comeback takes shape with IMSA test at Daytona",
+          "url": "https://www.motorsport.com/imsa/news/risk-recovery-and-a-new-corvette-ollie-millroys-comeback-takes-shape-with-imsa-test-at-daytona/10882848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-14T20:59:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+          "source": "The Block",
+          "time": "2026-12-15T08:38:32.000Z",
+          "summary": "Il Bitcoin è sceso a quota 44.000 dollari, toccando i minimi da nove giorni durante una svendita generale dei mercati.",
+          "why": "Monitora l'andamento del proprio portafoglio crypto in un momento di correzione macroeconomica."
+        },
+        {
+          "title": "Borsa giapponese in calo: Nikkei arretra dello 0,83% tra timori sull’IA",
+          "url": "https://www.wallstreetitalia.com/news/borsa-giapponese-in-calo-nikkei-arretra-dello-083-tra-timori-sullia/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-15T08:47:46.000Z",
+          "summary": "La borsa giapponese e il Nikkei chiudono in calo dello 0,83% a causa dei timori sui costi legati all'intelligenza artificiale.",
+          "why": "Offre indicazioni sull'andamento dei mercati internazionali e della tecnologia. Nessuna azione immediata necessaria."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Stellantis risarcirà i guidatori per gli airbag Takata; titolo in calo",
+          "url": "https://it.investing.com/news/stock-market-news/stellantis-risarcira-i-guidatori-per-gli-airbag-takata-titolo-in-calo-3689046",
+          "source": "Investing.com Italia",
+          "time": "2026-12-15T08:39:34.000Z"
+        },
+        {
+          "title": "Warren Buffett, 3 milioni alla segretaria e 100mila dollari ai dipendenti: le disposizioni del testamento",
+          "url": "https://www.wallstreetitalia.com/warren-buffett-3-milioni-alla-segretaria-e-100mila-dollari-ai-dipendenti-le-disposizioni-del-testamento/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-15T08:29:37.000Z"
+        },
+        {
+          "title": "Le azioni europee cedono terreno sui timori legati all’IA dopo i conti Oracle",
+          "url": "https://it.investing.com/news/stock-market-news/le-azioni-europee-cedono-terreno-sui-timori-legati-allia-dopo-i-conti-oracle-3689010",
+          "source": "Investing.com Italia",
+          "time": "2026-12-15T08:12:59.000Z"
+        }
+      ]
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù del 4,66% in scia alle vendite sulle borse globali e alle operazioni di fine anno legate alla minimizzazione delle perdite fiscali (tax-loss harvesting).",
+    "etf": "In calo dello 0,64% a causa dei timori legati ai costi dell'intelligenza artificiale e al clima di avversione al rischio sui mercati azionari internazionali.",
+    "perSymbol": {
+      "BTC": "Giù del 4,66% in scia alle vendite sulle borse globali e alle operazioni di fine anno legate alla minimizzazione delle perdite fiscali (tax-loss harvesting).",
+      "SWDA": "In calo dello 0,64% a causa dei timori legati ai costi dell'intelligenza artificiale e al clima di avversione al rischio sui mercati azionari internazionali.",
+      "CSPX": "In flessione dello 0,65% penalizzato dal sell-off generale sull'azionario e dalle preoccupazioni geopolitiche e macroeconomiche.",
+      "CNDX": "In ribasso dell'1,15%, colpito direttamente dalle vendite e dai timori legati al settore tech e ai costi di finanziamento per le infrastrutture IA."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "1 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 61,
+    "sourcesOk": 60,
+    "sourcesFail": 1,
+    "fetched": 1073,
+    "assigned": 320,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
