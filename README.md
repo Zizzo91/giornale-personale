@@ -7,8 +7,8 @@ Tutto **gratis**: GitHub Actions per l'esecuzione, Gemini free tier (o Groq/Open
 ## Come funziona
 
 ```
-cron GitHub (ogni 12h)
-   └─ orologio di Roma: aspetta le 07:30 (i cron GitHub arrivano con ore di ritardo)
+cron GitHub (ogni 30 min)
+   └─ orologio di Roma: finestra 07:15–12:30? edizione già esiste?
       └─ scarica ~40 fonti (RSS + Bing News) + API (CoinGecko, Yahoo, OpenF1, Open-Meteo)
          └─ deduplica e assegna ogni notizia alla sezione giusta
             └─ l'IA sceglie, riassume e spiega "perché conta per te"
@@ -103,7 +103,7 @@ Dopo ogni modifica: `npm run build:dry`.
 - **Fonti senza RSS** (MonzaToday, Il Vibonese, Comingsoon, INPS, Regione Lombardia) sono coperte da Bing News RSS, che restituisce link diretti all'articolo.
 - **Finestre temporali**: i feed RSS usano 30 ore, le rassegne Bing 96 ore (alcune query locali 7 giorni), il feed del Comune di Lissone 30 giorni perché pubblica a intermittenza. Il file `data/seen.json` evita di ripetere per 7 giorni la stessa notizia.
 - **Canali TV**: ogni mattina `src/tvguide.js` legge il palinsesto pubblico di CampioneIT (`t.me/s/CampioneIT`) e l'articolo "Sport in TV oggi" di CronacaPop (`cpop.it`), che pubblica i canali prima delle 07:30. I due elenchi vengono uniti: CampioneIT ha la precedenza, CronacaPop completa gli eventi a cui manca l'emittente. Il canale trovato dalle notizie e i diritti TV della competizione (`sports.football.competitionChannels`, `sports.f1.defaultChannel`) restano come ultima riserva. La pagina mostra la fonte accanto al canale. CronacaPop risponde 403 al TLS di Node dai runner: in quel caso la stessa pagina viene letta con `curl`.
-- **Orario di consegna**: i cron di GitHub Actions (`schedule`) partono anche 12-16 ore dopo l'orario richiesto, quindi l'ora del cron non è affidabile. Il workflow parte ogni 12 ore (05:00 e 17:00 UTC) e `src/schedule.js` guarda l'ora reale di Roma: se è il momento pubblica; se manca poco aspetta lui (a blocchi, con log ogni 30'); se manca troppo tempo avvia un altro run (`workflow_dispatch` con `mode=chain`) e gli passa il turno. Ogni run del cron "semina" la catena; gli anelli si fermano se mancano più di 19 ore, così non girano a vuoto. La catena pubblica alle 07:25 di Roma e salta se `data/YYYY-MM-DD.json` esiste già. `workflow_dispatch` con `mode=manual` pubblica subito. Tutto su GitHub: non serve il computer acceso.
+- **Orario di consegna**: i cron di GitHub Actions (`schedule`) possono partire anche 12-16 ore dopo l'orario richiesto. Per questo il workflow gira ogni 30 minuti (`10,40 * * * *`) e `src/schedule.js` guarda l'ora reale di Roma: pubblica solo nella finestra **07:15–12:30** (Roma) e solo se `data/YYYY-MM-DD.json` non esiste ancora. Niente attese né catene: ogni run è veloce, se non è il momento esce. `workflow_dispatch` con `mode=manual` pubblica subito (salta se l'edizione c'è già). Tutto su GitHub: non serve il computer acceso.
 - **Yahoo Finance** è un endpoint non ufficiale: se cambia, i prezzi ETF mostrano `n/d` ma il resto funziona.
 
 ## Manutenzione

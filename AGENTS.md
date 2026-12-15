@@ -57,7 +57,7 @@ public/                output generato (gitignored)
 5. `notify.js`: digest Telegram (< 4096 caratteri)
 
 ## Deploy
-Workflow `.github/workflows/daily.yml`: cron ogni 12 ore (05:00 e 17:00 UTC) + `src/schedule.js`, che guarda l'ora reale di Roma perché i cron GitHub arrivano anche 12-16h in ritardo. Lo script decide: `run` (pubblica), `skip` (`data/YYYY-MM-DD.json` già presente), `wait` (dorme lui fino alle 07:25), `handoff` (avvia un altro run con `mode=chain` e gli passa il turno). Poi commit di `data/` e deploy artifact su Pages. `workflow_dispatch -f mode=manual` pubblica subito: è il pulsante "fallo adesso". Tutto su GitHub, nessun Mac richiesto.
+Workflow `.github/workflows/daily.yml`: cron ogni 30 minuti (`10,40 * * * *`) + `src/schedule.js`. GitHub Actions esegue i cron con ritardi imprevedibili (12-16h osservati), quindi niente attese/catene: ogni run controlla l'ora reale di Roma e pubblica solo nella finestra 07:15–12:30 (Roma) se `data/YYYY-MM-DD.json` non esiste. Il file `data/YYYY-MM-DD.json` è la guardia anti-doppione. `workflow_dispatch` con `mode=manual` pubblica subito (salta se l'edizione c'è già). Tutto su GitHub, nessun Mac richiesto.
 
 ## Sicurezza
 - Repo pubblico: nessun segreto, pagine con `noindex`.

@@ -1,17 +1,13 @@
 #!/usr/bin/env node
 // Orologio del giornale: fa uscire l'edizione alle 07:25 di Roma.
 //
-// GitHub esegue i cron `schedule` con molte ore di ritardo (sul nostro repo
-// 12-16h), quindi l'ora del cron non è affidabile. Questo script guarda l'ora
-// reale di Roma e:
-//   - se è il momento        -> plan=run      (il workflow pubblica)
-//   - se l'edizione esiste   -> plan=skip
-//   - se manca poco          -> aspetta lui (a blocchi, con log ogni 30')
-//   - se manca troppo tempo  -> plan=handoff  (il workflow avvia un altro run)
-//
-// Il job ha un tetto di 6 ore: lo script aspetta al massimo GIORNALE_BUDGET
-// minuti (default 330) e poi passa il turno, così la catena si riallinea da
-// sola all'orario giusto senza dipendere dalla puntualità dei cron.
+// GitHub esegue i cron `schedule` con ritardi imprevedibili (sul nostro repo
+// anche 12-16h). Per questo il workflow gira spesso (ogni 30 min): ogni run
+// controlla l'ora reale di Roma e decide.
+//   - dentro la finestra del mattino e nessuna edizione -> plan=run
+//   - altrimenti -> plan=skip
+// Niente attese, niente catene: un run veloce che esce subito. Il check su
+// data/YYYY-MM-DD.json evita doppi invii.
 //
 // Solo selettore: non tocca i dati. Testabile a freddo con GIORNALE_NOW.
 
@@ -31,16 +27,9 @@ function parseHHMM(value) {
 
 // Quando deve uscire l'edizione (override solo per i test).
 const TARGET = parseHHMM(process.env.GIORNALE_TARGET) ?? { h: 7, m: 25 };
-// Tolleranza attorno al target: 10' prima, 2h05 dopo.
-const WINDOW = { before: 10 * 60000, after: 125 * 60000 };
-const DEFAULT_BUDGET_MIN = 330; // sotto il tetto di 360' per job
-const DEFAULT_HORIZON_MIN = 1140; // 19h: oltre, un anello della catena si ferma
-const LOG_EVERY_MS = 30 * 60 * 1000;
-const RUN_TOLERANCE_MS = 60 * 1000;
-// Un run del cron "semina" la catena; gli anelli (workflow_dispatch mode=chain)
-// si fermano se manca più di questo tempo, per non girare a vuoto.
-const isSeed = (process.env.GIORNALE_EVENT ?? "schedule") === "schedule";
-const horizonMs = Number(process.env.GIORNALE_HORIZON ?? DEFAULT_HORIZON_MIN) * 60000;
+// Finestra di pubblicazione: 07:15–12:30 ora Roma.
+// Larga apposta: i cron GitHub possono arrivare in ritardo.
+const WINDOW = { before: 10 * 60000, after: 305 * 60000 };
 
 const formatter = new Intl.DateTimeFormat("en-CA", {
   timeZone: ROME,
@@ -83,11 +72,6 @@ function romeInstant(y, mo, d, h, mi) {
   return wall - offsetAt(wall - offsetAt(wall));
 }
 
-function addDays({ y, mo, d }, days) {
-  const dt = new Date(Date.UTC(y, mo - 1, d + days));
-  return { y: dt.getUTCFullYear(), mo: dt.getUTCMonth() + 1, d: dt.getUTCDate() };
-}
-
 const pad = (n) => String(n).padStart(2, "0");
 
 function clock(ms) {
@@ -95,122 +79,56 @@ function clock(ms) {
   return `${pad(p.h)}:${pad(p.mi)}`;
 }
 
-function human(ms) {
-  const h = Math.floor(ms / 3600000);
-  const m = Math.round((ms % 3600000) / 60000);
-  return h > 0 ? `${h}h${pad(m)}` : `${m}m`;
-}
-
-function decide(now, { budgetMs, isSeed }) {
+function decide(now) {
   const p = romeParts(now);
   const dateStr = `${p.y}-${pad(p.mo)}-${pad(p.d)}`;
   const today = { y: p.y, mo: p.mo, d: p.d };
   const dataDir = process.env.GIORNALE_DATA_DIR ?? "data";
-  const manual = (process.env.GIORNALE_MODE ?? "chain") === "manual";
+  const manual = process.env.GIORNALE_MODE === "manual";
   const at = `Roma ${clock(now)}`;
 
-  if (manual) return { plan: "run", dateStr, message: `${at}: avvio manuale, pubblico subito.` };
-
-  const existsToday = fs.existsSync(path.join(dataDir, `${dateStr}.json`));
   const targetToday = romeInstant(today.y, today.mo, today.d, TARGET.h, TARGET.m);
   const windowStart = targetToday - WINDOW.before;
   const windowEnd = targetToday + WINDOW.after;
+  const existsToday = fs.existsSync(path.join(dataDir, `${dateStr}.json`));
 
-  // Arrivo in ritardo ma ancora in mattinata: pubblico subito.
-  if (!existsToday && now >= windowStart && now <= windowEnd) {
+  if (manual) {
+    if (existsToday) return { plan: "skip", dateStr, message: `${at}: avvio manuale, ma ${dateStr} è già uscita; salto per non inviare doppioni.` };
+    return { plan: "run", dateStr, message: `${at}: avvio manuale, pubblico subito.` };
+  }
+
+  if (existsToday) {
+    return { plan: "skip", dateStr, message: `${at}: edizione ${dateStr} già presente, niente da fare.` };
+  }
+
+  if (now >= windowStart && now <= windowEnd) {
     return { plan: "run", dateStr, message: `${at}: sono nella finestra del mattino, pubblico.` };
   }
 
-  // Prossimo traguardo: oggi se non è ancora passato, altrimenti domani.
-  const useToday = !existsToday && now < windowStart;
-  const day = useToday ? today : addDays(today, 1);
-  const target = romeInstant(day.y, day.mo, day.d, TARGET.h, TARGET.m);
-  const remaining = target - now;
-  const when = `${pad(TARGET.h)}:${pad(TARGET.m)} del ${day.y}-${pad(day.mo)}-${pad(day.d)}`;
-
-  if (remaining <= RUN_TOLERANCE_MS) {
-    return { plan: "run", dateStr, message: `${at}: è l'ora (${when}), pubblico.` };
+  if (now < windowStart) {
+    return { plan: "skip", dateStr, message: `${at}: troppo presto (finestra dalle 07:15 Roma). Riprovo al prossimo cron.` };
   }
 
-  // Un run lanciato dal cron "semina" la catena: aspetta lui. Gli anelli
-  // successivi si fermano se manca troppo tempo, così la catena non gira a vuoto.
-  if (!isSeed && remaining > horizonMs) {
-    const why = existsToday ? `l'edizione di oggi (${dateStr}) è già uscita` : "è troppo presto";
-    return {
-      plan: "skip",
-      dateStr,
-      message: `${at}: ${why}, e per ${when} mancano ${human(remaining)}: mi fermo qui.`,
-    };
-  }
-
-  return {
-    plan: "wait",
-    dateStr,
-    waitMs: remaining,
-    message: `${at}: mancano ${human(remaining)} alle ${when}.`,
-  };
+  return { plan: "skip", dateStr, message: `${at}: finestra del mattino già passata per oggi. Riprovo domani.` };
 }
 
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-
-async function main() {
+function main() {
   const frozen = process.env.GIORNALE_NOW ? Date.parse(process.env.GIORNALE_NOW) : null;
   if (frozen !== null && Number.isNaN(frozen)) {
     throw new Error(`GIORNALE_NOW non valido: ${process.env.GIORNALE_NOW}`);
   }
-  const pseudo = frozen !== null; // test a freddo: non aspetta davvero
-  const budgetMs = Number(process.env.GIORNALE_BUDGET ?? DEFAULT_BUDGET_MIN) * 60000;
+  const now = frozen ?? Date.now();
+  const decision = decide(now);
 
-  let elapsed = 0;
-  const nowMs = () => (pseudo ? frozen + elapsed : Date.now());
-  const opts = { budgetMs, isSeed };
-
-  let decision = decide(nowMs(), opts);
-  let gaveUp = false; // tempo del job esaurito
-
-  while (decision.plan === "wait") {
-    const left = budgetMs - elapsed;
-    if (left <= 0) {
-      gaveUp = true;
-      break;
-    }
-    const chunk = Math.min(decision.waitMs, left);
-    console.log(`[orologio] ${decision.message} Dormo ${human(chunk)} (in blocchi).`);
-
-    let toSleep = chunk;
-    while (toSleep > 0) {
-      const step = Math.min(toSleep, LOG_EVERY_MS);
-      if (!pseudo) await sleep(step);
-      toSleep -= step;
-      elapsed += step;
-      if (toSleep > 0) {
-        console.log(`[orologio] sveglia: mancano ${human(toSleep)} al momento di pubblicare.`);
-      }
-    }
-    decision = decide(nowMs(), opts);
-  }
-
-  let plan = decision.plan;
-  let message = decision.message;
-  if (gaveUp) {
-    plan = "handoff";
-    message = `Roma ${clock(nowMs())}: usato tutto il tempo del job, passo il turno a un altro run.`;
-  }
-
-  const outputs = { plan, date: decision.dateStr, message };
+  const outputs = { plan: decision.plan, date: decision.dateStr, message: decision.message };
   for (const [k, v] of Object.entries(outputs)) console.log(`[orologio] ${k}: ${v}`);
-  if (plan === "run" || plan === "handoff" || plan === "skip") {
-    console.log(`::notice::${message}`);
-  }
+  console.log(`::notice::${decision.message}`);
   if (process.env.GITHUB_OUTPUT) {
     fs.appendFileSync(
       process.env.GITHUB_OUTPUT,
       Object.entries(outputs).map(([k, v]) => `${k}=${v}`).join("\n") + "\n",
     );
   }
-
-  // In handoff il workflow avvia un altro run: deve essere un esito "buono".
-  process.exitCode = 0;
 }
 
-await main();
+main();

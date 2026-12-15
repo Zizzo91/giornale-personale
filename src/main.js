@@ -239,33 +239,34 @@ async function main() {
     stats: news.stats,
   };
 
+  const count = sections.reduce((n, s) => n + s.items.length, 0);
+  console.log(`\n→ Edizione pronta: ${count} voci`);
+
+  // Manda Telegram PRIMA di scrivere i file: se l'invio fallisce il workflow
+  // esce con errore e il prossimo cron riprova (nessun data/YYYY-MM-DD.json =
+  // nessun "già fatto"). Se l'invio riesce ma la scrittura fallisce, al retry
+  // può arrivare un doppio messaggio: meglio un doppio che nessuna notifica.
+  if (!noNotify && process.env.TELEGRAM_TOKEN && process.env.TELEGRAM_CHAT_ID) {
+    const html = buildMessage(data, { siteUrl, userName });
+    await sendTelegram({
+      token: process.env.TELEGRAM_TOKEN,
+      chatId: process.env.TELEGRAM_CHAT_ID,
+      html,
+    });
+    console.log(`→ Telegram: inviato (${html.length} caratteri)`);
+  } else {
+    console.log("→ Telegram: saltato (token mancante o --no-notify)");
+  }
+
   fs.mkdirSync(DATA_DIR, { recursive: true });
   fs.writeFileSync(path.join(DATA_DIR, `${date}.json`), JSON.stringify(data, null, 2));
   saveSeen(loadSeen(), data, config.settings?.dedupeDays || 7);
 
   const editions = readEditions();
   writePublic(editions, siteUrl);
-
-  const count = sections.reduce((n, s) => n + s.items.length, 0);
-  console.log(`\n→ Edizione pronta: ${count} voci, archivio ${editions.length} giorni`);
+  console.log(`   Archivio: ${editions.length} giorni`);
   console.log(`   ${path.relative(ROOT, PUBLIC_DIR)}/index.html`);
   if (warnings.length) console.log(`   ⚠ ${warnings.join(" | ")}`);
-
-  if (!noNotify && process.env.TELEGRAM_TOKEN && process.env.TELEGRAM_CHAT_ID) {
-    const html = buildMessage(data, { siteUrl, userName });
-    try {
-      await sendTelegram({
-        token: process.env.TELEGRAM_TOKEN,
-        chatId: process.env.TELEGRAM_CHAT_ID,
-        html,
-      });
-      console.log(`→ Telegram: inviato (${html.length} caratteri)`);
-    } catch (err) {
-      console.log(`→ Telegram: ERRORE ${String(err.message || err)}`);
-    }
-  } else {
-    console.log("→ Telegram: saltato (token mancante o --no-notify)");
-  }
 
   console.log(`\n✓ Completato in ${((Date.now() - started) / 1000).toFixed(1)}s\n`);
 }
