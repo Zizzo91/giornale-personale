@@ -7,7 +7,8 @@
   "scripts": {
     "build": "node src/main.js",
     "build:dry": "node src/main.js --no-llm --no-notify",
-    "build:local": "node src/main.js --no-notify"
+    "build:local": "node src/main.js --no-notify",
+    "redraw": "node src/redraw.js"
   },
   "engines": {
     "node": ">=20"

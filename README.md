@@ -37,6 +37,8 @@ src/tvguide.js         palinsesto TV (CampioneIT + CronacaPop)
 src/weather.js         meteo (Open-Meteo)
 src/schedule.js        orologio di Roma: pubblica, aspetta o passa il turno
 src/render.js          HTML, archivio, PWA
+src/publish.js         lettura di data/ e scrittura di public/
+src/redraw.js          rigenera l'HTML senza IA e senza Telegram
 src/notify.js          messaggio e invio Telegram
 data/                  edizioni JSON + seen.json
 public/                output generato (non committato)

@@ -1,6 +1,5 @@
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import YAML from "yaml";
 
 import { collectNews } from "./collect.js";
@@ -8,22 +7,11 @@ import { getMarkets } from "./markets.js";
 import { getSports } from "./sports.js";
 import { getWeather } from "./weather.js";
 import { buildHighlights } from "./summarize.js";
-import {
-  renderEdition,
-  renderArchive,
-  MANIFEST,
-  SERVICE_WORKER,
-  ROBOTS,
-  ICON_SVG,
-} from "./render.js";
+import { DATA_DIR, PUBLIC_DIR, ROOT, readEditions, writePublic } from "./publish.js";
 import { buildMessage, sendTelegram } from "./notify.js";
 import { dateISOInRome, dateLongIt, dateShortIt, shortHash, norm } from "./lib/text.js";
 import { isLLMEnabled, providerInfo } from "./lib/llm.js";
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(__dirname, "..");
-const DATA_DIR = path.join(ROOT, "data");
-const PUBLIC_DIR = path.join(ROOT, "public");
 const SEEN_PATH = path.join(DATA_DIR, "seen.json");
 
 const args = new Set(process.argv.slice(2));
@@ -88,47 +76,6 @@ function saveSeen(seen, data, days) {
   }
   fs.mkdirSync(DATA_DIR, { recursive: true });
   fs.writeFileSync(SEEN_PATH, JSON.stringify(seen, null, 2));
-}
-
-function readEditions() {
-  if (!fs.existsSync(DATA_DIR)) return [];
-  return fs
-    .readdirSync(DATA_DIR)
-    .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
-    .map((f) => {
-      try {
-        return JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), "utf8"));
-      } catch {
-        return null;
-      }
-    })
-    .filter(Boolean)
-    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
-}
-
-function writePublic(editions, siteUrl, utilityLinks = []) {
-  fs.rmSync(PUBLIC_DIR, { recursive: true, force: true });
-  fs.mkdirSync(PUBLIC_DIR, { recursive: true });
-  const withLinks = (ed) => (ed.utilityLinks?.length ? ed : { ...ed, utilityLinks });
-  editions.forEach((ed, i) => {
-    const editionNumber = editions.length - i;
-    fs.writeFileSync(
-      path.join(PUBLIC_DIR, `${ed.date}.html`),
-      renderEdition(withLinks(ed), { siteUrl, editionNumber })
-    );
-  });
-  const latest = editions[0];
-  if (latest) {
-    fs.writeFileSync(
-      path.join(PUBLIC_DIR, "index.html"),
-      renderEdition(withLinks(latest), { siteUrl, editionNumber: editions.length })
-    );
-  }
-  fs.writeFileSync(path.join(PUBLIC_DIR, "archivio.html"), renderArchive(editions, { siteUrl }));
-  fs.writeFileSync(path.join(PUBLIC_DIR, "manifest.webmanifest"), MANIFEST);
-  fs.writeFileSync(path.join(PUBLIC_DIR, "sw.js"), SERVICE_WORKER);
-  fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), ROBOTS);
-  fs.writeFileSync(path.join(PUBLIC_DIR, "icon.svg"), ICON_SVG);
 }
 
 async function main() {

@@ -26,6 +26,8 @@ src/schedule.js        orologio di Roma: pubblica / aspetta / passa il turno
 src/weather.js         meteo Lissone (Open-Meteo)
 src/summarize.js       3 prompt (notizie / sport / mercati) + fallback
 src/render.js          HTML, archivio, PWA, CSS inline
+src/publish.js         lettura di data/ e scrittura di public/ (condivisa)
+src/redraw.js          rigenera l'HTML dalle edizioni esistenti (senza IA/Telegram)
 src/notify.js          digest Telegram
 data/                  JSON delle edizioni + seen.json
 public/                output generato (gitignored)
@@ -35,6 +37,7 @@ public/                output generato (gitignored)
 - `npm run build` — edizione completa (IA + Telegram se configurati)
 - `npm run build:dry` — senza IA e senza Telegram (test fonti)
 - `npm run build:local` — con IA, senza Telegram
+- `npm run redraw` — rigenera solo l'HTML da `data/` (nessuna IA, nessun Telegram); usato dopo modifiche al solo rendering
 - `GIORNALE_NOW=2026-12-15T02:00:00Z node src/schedule.js` — prova l'orologio a freddo (nessuna attesa reale); `GIORNALE_TARGET=HH:MM` per spostare l'orario, `GIORNALE_BUDGET=minuti` per accorciare l'attesa, `GIORNALE_MODE=manual` per simulare il pulsante manuale
 
 ## Regole di progetto
@@ -60,6 +63,8 @@ public/                output generato (gitignored)
 
 ## Deploy
 Workflow `.github/workflows/daily.yml`: cron ogni 30 minuti (`10,40 * * * *`) + `src/schedule.js`. GitHub Actions esegue i cron con ritardi imprevedibili (12-16h osservati), quindi niente attese/catene: ogni run controlla l'ora reale di Roma e pubblica solo nella finestra 07:15–12:30 (Roma) se `data/YYYY-MM-DD.json` non esiste. Il file `data/YYYY-MM-DD.json` è la guardia anti-doppione. `workflow_dispatch` con `mode=manual` pubblica subito (salta se l'edizione c'è già). Tutto su GitHub, nessun Mac richiesto.
+
+Workflow `.github/workflows/deploy.yml`: scatta su `push` a `main` (e `workflow_dispatch`) e rigenera solo l'HTML da `data/` tramite `npm run redraw`, poi pubblica su Pages. Serve a applicare modifiche di impaginazione senza creare una nuova edizione né inviare un secondo messaggio Telegram. Condivide il gruppo di concorrenza `giornale-personale` con `daily.yml`, quindi i due workflow non sovrappongono mai il deploy.
 
 ## Sicurezza
 - Repo pubblico: nessun segreto, pagine con `noindex`.
