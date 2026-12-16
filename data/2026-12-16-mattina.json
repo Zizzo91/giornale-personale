@@ -1,0 +1,686 @@
+{
+  "editionId": "2026-12-16-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-16",
+  "dateLong": "Mercoledì 16 dicembre",
+  "dateShort": "mer 16 dic",
+  "generatedAt": "2026-12-16T11:08:29.511Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 8,
+    "feels": 5.8,
+    "min": -1.2,
+    "max": 10.3,
+    "rain": 0,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 40822,
+        "change": -3.4049173824047205,
+        "currency": "EUR",
+        "spark": "M2.0,2.2 L6.6,2.0 L11.1,2.7 L15.7,3.5 L20.3,2.5 L24.9,2.7 L29.4,2.4 L34.0,3.3 L38.6,11.7 L43.1,22.7 L47.7,26.0 L52.3,21.1 L56.9,20.0 L61.4,20.1 L66.0,15.8 L70.6,20.0 L75.1,20.1 L79.7,19.1 L84.3,19.2 L88.9,21.6 L93.4,23.9 L98.0,24.6"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 124.13,
+        "change": -0.32,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-16"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 699.34,
+        "change": -0.16,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-16"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1393.2,
+        "change": -0.07,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-16"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "06:00",
+        "event": "Serie A Women Athora",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "11:05",
+        "event": "Calcio: Mondiali Under 17",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "17:00",
+        "event": "PSG – Mamelodi Sundowns",
+        "league": "Coppa Intercontinentale",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Castellón - Albacete",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Reus FC Reddis - Real Sociedad",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Girona - Alavés",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:25",
+        "event": "Pro Recco - Radnicki LEN",
+        "league": "Champions League",
+        "channel": "Sky Sport Arena",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "2026-12-16T21:00:00+01:00",
+        "event": "Roma W – Real Madrid W",
+        "league": "UEFA Champions League Women",
+        "channel": "Sky Sport / Amazon Prime Video / TV8",
+        "certainty": "media",
+        "channelSource": "diritti TV"
+      },
+      {
+        "time": "2026-12-16T21:00:00+01:00",
+        "event": "Inter Milano W – Arsenal W",
+        "league": "UEFA Champions League Women",
+        "channel": "Sky Sport / Amazon Prime Video / TV8",
+        "certainty": "media",
+        "channelSource": "diritti TV"
+      },
+      {
+        "time": "2026-12-16T21:00:00+01:00",
+        "event": "Paris Saint Germain W – Juventus W",
+        "league": "UEFA Champions League Women",
+        "channel": "Sky Sport / Amazon Prime Video / TV8",
+        "certainty": "media",
+        "channelSource": "diritti TV"
+      },
+      {
+        "time": "21:00",
+        "event": "Napoli – Fiorentina",
+        "league": "Coppa Italia",
+        "channel": "Italia 1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Sedicesimi: Mirandés - Deportivo A Coruña",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "20:30",
+        "event": "Bartoccini +energia Perugia - Cosedil F3 Motors Akademia Messina",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "6d8a0277",
+    "title": "Oggi a Monza arriva la Uefa Women's Champions League: tutte le strade chiuse",
+    "url": "https://www.monzatoday.it/attualita/strade-chiuse-16-dicembre-uefa-womens-champions-league.html",
+    "source": "MonzaToday",
+    "time": "2026-12-15T23:15:00.000Z",
+    "summary": "Oggi allo stadio Brianteo si disputa la Uefa Women's Champions League tra Inter e Arsenal. Previste modifiche e chiusure stradali.",
+    "why": "Riguarda direttamente la viabilità cittadina a Monza. Controlla le strade chiuse per pianificare gli spostamenti in zona.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Oggi allo stadio Brianteo si gioca Inter-Arsenal di Women's Champions League con modifiche alla viabilità.",
+    "La provincia di Monza e Brianza si piazza all'ottavo posto in Italia per qualità della vita e retribuzione.",
+    "Regione Lombardia stanzia oltre 20 milioni di euro per la sostituzione delle caldaie inquinanti.",
+    "Dal 17 dicembre torna il bonus patente fino a 2.500 euro per l'autotrasporto.",
+    "STMicroelectronics vola a Borsa Milano grazie al nuovo accordo strategico con Amazon AWS."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Il Lesmo cala un poker. Lissone regola la Casati",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-lesmo-cala-un-poker-251eff46",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-15T07:39:10.000Z",
+          "summary": "Il girone D del campionato vede il Lesmo imporsi con un poker e il Lissone superare la Casati nella penultima di andata.",
+          "why": "Interessa la squadra di Lissone: verifica i risultati e la classifica del girone per seguire il campionato locale."
+        },
+        {
+          "title": "Galvi all’inseguimento. Brilla contro Manerbio",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/galvi-allinseguimento-brilla-contro-manerbio-60874f75",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-16T07:39:17.000Z",
+          "summary": "LISSONE Continua la stagione sulle montagne russe della Galvi Lissone che, dopo aver perso nella tana dell’ultima della classe, batte una...",
+          "why": ""
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Oggi a Monza arriva la Uefa Women's Champions League: tutte le strade chiuse",
+          "url": "https://www.monzatoday.it/attualita/strade-chiuse-16-dicembre-uefa-womens-champions-league.html",
+          "source": "MonzaToday",
+          "time": "2026-12-15T23:15:00.000Z",
+          "summary": "Oggi allo stadio Brianteo si disputa la Uefa Women's Champions League tra Inter e Arsenal. Previste modifiche e chiusure stradali.",
+          "why": "Riguarda direttamente la viabilità cittadina a Monza. Controlla le strade chiuse per pianificare gli spostamenti in zona."
+        },
+        {
+          "title": "Qualità della vita, scalata alla classifica. La provincia di Monza e Brianza nella top ten dei luoghi dove abitare",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/qualita-della-vita-scalata-alla-014c4f62",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-16T05:51:02.000Z",
+          "summary": "La provincia di Monza e Brianza conquista l'ottavo posto nella classifica della qualità della vita del Sole 24 Ore, trainata da lavoro e stipendi.",
+          "why": "Offre un quadro concreto sul benessere economico e occupazionale del territorio in cui vivi."
+        },
+        {
+          "title": "“Siamo delle Forze dell’Ordine, dobbiamo fare dei controlli”: la nuova truffa che mette nel mirino i negozianti brianzoli",
+          "url": "https://www.mbnews.it/2026/12/siamo-delle-forze-dellordine-dobbiamo-fare-dei-controlli-la-nuova-truffa-che-mette-nel-mirino-i-negozianti-brianzoli/",
+          "source": "MBNews",
+          "time": "2026-12-16T00:35:00.000Z",
+          "summary": "Segnalate telefonate sospette a negozianti di Monza e provincia da parte di truffatori che si spacciano per forze dell'ordine.",
+          "why": "Un'allerta utile per riconoscere tentativi di truffa sul territorio e prestare attenzione."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "LA RINASCITA DEI BIANCOROSSI. L’impresa del Monza carica Juric: \"Conterà più battere il Venezia»",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/la-rinascita-dei-biancorossi-limpresa-68025368",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-16T07:37:38.000Z"
+        },
+        {
+          "title": "Farma.Co.M, Vito Potenza riconfermato in Assofarm: Monza resta ai vertici delle farmacie comunali",
+          "url": "https://www.mbnews.it/2026/12/farma-co-m-vito-potenza-riconfermato-in-assofarm/",
+          "source": "MBNews",
+          "time": "2026-12-16T02:32:00.000Z"
+        },
+        {
+          "title": "Quiet Luxury: il nuovo volto dell'immobiliare a Monza",
+          "url": "https://www.monzatoday.it/speciale/nuovo-showroom-ws-group-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-16T02:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Lombardia, oltre 20 milioni per sostituire le vecchie caldaie",
+          "url": "https://www.ilgazzettinometropolitano.it/2026/12/15/lombardia-caldaie/",
+          "source": "ilgazzettinometropolitano",
+          "time": "2026-12-15T12:03:00.000Z",
+          "summary": "Regione Lombardia ha stanziato oltre 20 milioni di euro per incentivare la sostituzione degli impianti di riscaldamento obsoleti.",
+          "why": "Verifica i contributi regionali disponibili per capire se puoi accedere agli incentivi sul riscaldamento."
+        },
+        {
+          "title": "Oltre 20 milioni per sostituire le caldaie inquinanti in Lombardia: contributi fino a 20mila euro",
+          "url": "https://www.varesenews.it/2026/12/oltre-20-milioni-per-sostituire-le-caldaie-inquinanti-in-lombardia-contributi-fino-a-20mila-euro/2768923/",
+          "source": "VareseNews",
+          "time": "2026-12-14T07:02:00.000Z",
+          "summary": "Nuovo provvedimento in Lombardia per la sostituzione delle caldaie inquinanti con contributi che arrivano fino a 20mila euro.",
+          "why": "Fornisce dettagli sui fondi e l'inserimento delle pompe di calore: utile per valutare eventuali interventi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Bonus edilizi, 6 indagati e sequestri per 4,2 milioni di euro",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/16/bonus-edilizi-nel-bresciano-6-indagati-e-sequestri-per-42-milioni-di-euro_d1b602fc-7fe7-48e4-8441-6795f6e21f21.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-16T09:20:59.000Z"
+        },
+        {
+          "title": "Dall'arcivescovo di Milano 500mila euro al fondo Schuster per il problema casa",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/15/dallarcivescovo-di-milano-500mila-euro-al-fondo-schuster-per-il-problema-casa_34b210ac-a7d8-417f-a99f-cdbadcdaf06f.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-15T12:53:39.000Z"
+        },
+        {
+          "title": "Asilo nido, rette da 75 a 327 euro al mese: perché il Comune punta sul bonus INPS",
+          "url": "https://www.giornalelavoce.it/news/attualita/767062/asilo-nido-rette-da-75-a-327-euro-al-mese-perche-il-comune-punta-sul-bonus-inps.html",
+          "source": "Giornale La Voce",
+          "time": "2026-12-15T08:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Autotrasporto, dal 17 dicembre torna il bonus patente fino a 2.500 euro",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/autotrasporto-dal-17-dicembre-torna-il-bonus-patente-fino-a-2.500-euro_20766421-b985-47af-9c6e-fdb8346e9035.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-15T17:55:53.000Z",
+          "summary": "Il Ministero delle Infrastrutture e dei Trasporti conferma che dal 17 dicembre torna il bonus patente fino a 2.500 euro.",
+          "why": "Interessa il settore dei trasporti e chi cerca incentivi professionali legati alla patente."
+        },
+        {
+          "title": "Occupazione femminile su, ma il divario resta: cosa dicono i dati Inapp",
+          "url": "https://www.soldionline.it/notizie/macroeconomia/occupazione-femminile-su-ma-il-divario-resta-cosa-dicono-i-dati-inapp",
+          "source": "SoldiOnline",
+          "time": "2026-12-15T02:46:00.000Z",
+          "summary": "I dati Inapp mostrano un incremento dell'occupazione femminile tra il 2019 e il 2025, sebbene persista un divario di genere.",
+          "why": "Aggiorna sul mercato del lavoro e sulle dinamiche occupazionali italiane."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Inps chiede 700 milioni a Deliveroo, contributi fattorini omessi",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/inps-chiede-700-milioni-a-deliveroo-contributi-fattorini-omessi_44bd0315-ebac-4c80-8e7a-97190695a008.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T10:28:04.000Z"
+        },
+        {
+          "title": "L'Inps chiede 700 milioni a Deliveroo per l'omissione di contributi ai fattorini",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/linps-chiede-700-milioni-a-deliveroo-per-lomissione-di-contributi-ai-fattorini_b2c05a3d-6fff-46da-9f8b-43064773990b.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T09:53:49.000Z"
+        },
+        {
+          "title": "Inps, nei primi 10 mesi del 2026 erogati 16,7 miliardi per assegno unico",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/inps-nei-primi-10-mesi-del-2026-erogati-167-miliardi-per_60f2ba07-0bd1-40a4-8848-cc55509b3ec0.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T09:51:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Sorpresi mentre tentano di entrare in casa, bloccati due sospetti in Calabria",
+          "url": "https://www.zoom24.it/news/165444226566/sorpresi-mentre-tentano-entrare-casa-bloccati-calabria",
+          "source": "Zoom24",
+          "time": "2026-12-16T11:04:30.000Z",
+          "summary": "Due persone sono state bloccate dai carabinieri in Calabria mentre tentavano di introdursi in un'abitazione.",
+          "why": "Notizia di cronaca locale utile per monitorare la sicurezza nell'area di origine."
+        },
+        {
+          "title": "Casa gratis per dieci anni nel Vibonese: progetto della Regione",
+          "url": "https://www.zoom24.it/news/174034161158/casa-gratis-dieci-anni-vibonese-progetto-regione",
+          "source": "Zoom24",
+          "time": "2026-12-16T09:24:57.000Z",
+          "summary": "Il progetto regionale Ripopola Calabria mette a disposizione cento abitazioni, di cui undici in provincia di Vibo Valentia.",
+          "why": "Fornisce informazioni sulle iniziative abitative e di ripopolamento nel territorio vibonese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Scontro tra due auto in Calabria, una si ribalta sulla carreggiata",
+          "url": "https://www.zoom24.it/news/440322133510/scontro-tra-due-auto-calabria-ribalta-carreggiata",
+          "source": "Zoom24",
+          "time": "2026-12-16T10:45:39.000Z"
+        },
+        {
+          "title": "Follia in Calabria: due infermieri del pronto soccorso presi a schiaffi",
+          "url": "https://www.zoom24.it/news/28005273094/follia-in-calabria-due-infermieri-del-pronto-soccorso-presi-a-schiaffi",
+          "source": "Zoom24",
+          "time": "2026-12-16T10:36:36.000Z"
+        },
+        {
+          "title": "Minacce e lesioni a due infermieri al Pronto soccorso di Catanzaro, un arresto",
+          "url": "https://www.corrieredellacalabria.it/2026/12/16/minacce-e-lesioni-a-due-infermieri-al-pronto-soccorso-di-catanzaro-un-arresto/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-16T10:25:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "“Dune – Parte Tre”, l’epica conclusione della trilogia",
+          "url": "https://www.sorrisi.com/cinema/film-in-uscita/dune-parte-tre/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-16T10:36:00.000Z",
+          "summary": "Annunciata l'uscita di 'Dune – Parte Tre', capitolo conclusivo della saga cinematografica con Timothée Chalamet e Zendaya.",
+          "why": "Segnala l'arrivo in sala di un grande titolo cinematografico di rilievo internazionale."
+        },
+        {
+          "title": "Da “KnockOut” a “Ray Gunn”, i nuovi film e serie tv da vedere questa settimana",
+          "url": "https://www.sorrisi.com/tv/da-knockout-a-ray-gunn-i-nuovi-film-e-serie-tv-da-vedere-questa-settimana/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-16T10:25:00.000Z",
+          "summary": "Disponibile la panoramica dei nuovi film e delle serie tv in uscita dal 16 al 22 dicembre sulle principali piattaforme streaming.",
+          "why": "Una guida pratica per orientarsi tra le novità settimanali in streaming."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Quando esce? Le date di inizio delle serie tv e delle fiction più attese",
+          "url": "https://www.sorrisi.com/tv/serie-tv/quando-esce-le-date-di-inizio-delle-serie-tv-e-delle-fiction-piu-attese/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-16T11:08:00.000Z"
+        },
+        {
+          "title": "Oscar 2027, svelate le shortlist di 12 categorie. A dominare è Odissea di Christopher Nolan",
+          "url": "https://www.bestmovie.it/news/oscar-2027-svelate-le-shortlist-di-12-categorie-a-dominare-e-odissea-di-christopher-nolan/984618/",
+          "source": "Bestmovie",
+          "time": "2026-12-16T10:48:52.000Z"
+        },
+        {
+          "title": "Film e serie tv a tema: le playlist video",
+          "url": "https://www.sorrisi.com/tv/film-e-serie-tv-a-tema-le-playlist-video/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-16T10:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Partite in TV oggi, mercoledì 16 dicembre: PSG in finale di Coppa Intercontinentale, due coppe",
+          "url": "https://www.msn.com/it-it/notizie/other/partite-in-tv-oggi-mercoled%C3%AC-16-dicembre-psg-in-finale-di-coppa-intercontinentale-due-coppe/ar-AA2jETyK",
+          "source": "Milan News",
+          "time": "2026-12-16T00:00:02.000Z",
+          "summary": "Il programma delle partite di calcio in TV oggi, mercoledì 16 dicembre: spazio alla Coppa Italia con Napoli-Fiorentina, la Coppa Intercontinentale con il PSG e la Copa del Rey su DAZN.",
+          "why": "Riporta la programmazione calcistica televisiva della giornata."
+        },
+        {
+          "title": "Coppa Italia: Skorupski para quattro rigori, il Bologna supera il Palermo",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-16T09:16:45.000Z",
+          "summary": "Il Bologna supera il Palermo in Coppa Italia grazie a un super Skorupski che para quattro rigori. I rossoblù si qualificano così per i quarti di finale dove affronteranno l'Inter.",
+          "why": "Risultato e aggiornamenti ufficiali di Coppa Italia."
+        },
+        {
+          "title": "Agli americani l'intero capitale del Cagliari Calcio, Phrasant Gupta presidente",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/agli-americani-intero-capitale-cagliari-calcio-phrasant-gupta-presidente_c119c3f4-bc44-4073-a73e-916d61c78b48.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-16T09:06:50.000Z",
+          "summary": "Il Cagliari Calcio passa interamente nelle mani di una proprietà americana, con Phrasant Gupta nuovo presidente. Giulini resta nel cda come consigliere e la gestione operativa rimane sarda.",
+          "why": "Ufficialità del cambio di proprietà di un club di Serie A."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Serie A sempre più straniera con la cessione del Cagliari: la mappa delle proprietà dei club",
+          "url": "https://www.calcioefinanza.it/2026/12/16/quante-proprieta-straniere-in-serie-a/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-16T11:06:48.000Z"
+        },
+        {
+          "title": "Calcio: Conte, 'Juve la mia squadra del cuore, mi ha cambiato la vita'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/calcio-conte-juve-la-mia-squadra-del-cuore-mi-ha-cambiato-la-vita_028ec760-d4ce-442e-8715-92ceddf74d24.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-16T10:59:51.000Z"
+        },
+        {
+          "title": "Dove vedere Napoli-Fiorentina tv streaming: la sfida di Coppa Italia in diretta",
+          "url": "https://www.calcioefinanza.it/2026/12/16/dove-vedere-napoli-fiorentina-tv-streaming-coppa-italiai/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-16T10:49:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Cadillac F1 overhaul continues as Hynes and Symonds leave",
+          "url": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-16T08:13:10.000Z",
+          "summary": "Continuano i cambiamenti in casa Cadillac Formula 1 con l'uscita dei dirigenti Marc Hynes e Pat Symonds, mentre il team boss Marcin Budkowski prosegue la ristrutturazione della squadra.",
+          "why": "Importanti aggiornamenti manageriali nel paddock di F1."
+        },
+        {
+          "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+          "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-16T00:40:18.000Z",
+          "summary": "Secondo Jacques Villeneuve, l'ex team principal della Ferrari Fred Vasseur non aveva il pieno controllo sulle dinamiche e sugli scontri in pista tra Lewis Hamilton e Charles Leclerc.",
+          "why": "Commento e retroscena sull'assetto di leadership in Ferrari."
+        },
+        {
+          "title": "Max Verstappen tests Class 1 DTM Mercedes: What is going on in Portimao?",
+          "url": "https://www.motorsport.com/dtm/news/max-verstappen-tests-class-1-mercedes-dtm-car-at-portimao/10883045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-15T18:18:06.000Z",
+          "summary": "Test a sorpresa a Portimao per Max Verstappen, avvistato alla guida di un prototipo DTM Mercedes sul circuito portoghese poco prima delle ore 10:00 del mattino.",
+          "why": "Notizia di pista che coinvolge il campione di F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Toto Wolff doesn’t like team orders: “That shines a shadow onto a championship”",
+          "url": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-16T11:04:03.000Z"
+        },
+        {
+          "title": "McLaren treating Stephane Ratel’s concerns over GT3 future “very seriously”",
+          "url": "https://www.motorsport.com/wec/news/mclaren-treating-stephane-ratels-concerns-over-gt3-future-very-seriously/10883115/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-16T10:15:02.000Z"
+        },
+        {
+          "title": "Top five roles on Motorsport Jobs this week",
+          "url": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10883151/10883151/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-16T10:09:26.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Borsa Milano, STM balza su nuovo accordo con Amazon AWS, analisti vedono rialzo target ricavi",
+          "url": "https://it.investing.com/news/stock-market-news/borsa-milano-stm-balza-su-nuovo-accordo-con-amazon-aws-analisti-vedono-rialzo-target-ricavi-3690859",
+          "source": "Investing.com Italia",
+          "time": "2026-12-16T10:00:22.000Z",
+          "summary": "A Borsa Milano il titolo STM registra un forte rialzo in seguito a un nuovo accordo commerciale siglato con Amazon AWS.",
+          "why": "Aggiornamento finanziario diretto sull'andamento di un titolo di rilievo sui mercati."
+        },
+        {
+          "title": "STM amplia intesa strategica con Amazon Web Services. I dettagli",
+          "url": "https://www.wallstreetitalia.com/news/stm-amplia-intesa-strategica-con-amazon-web-services-i-dettagli/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-16T08:29:53.000Z",
+          "summary": "STMicroelectronics espande la propria intesa strategica con Amazon Web Services per lo sviluppo di laser dedicati ai data center AI.",
+          "why": "Dettagli operativi sulla partnership industriale e tecnologica di STM."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "BNL BNP Paribas accelera: 12 nuovi banker nella rete Wealth Advisory Partner",
+          "url": "https://www.wallstreetitalia.com/bnl-bnp-paribas-accelera-12-nuovi-banker-nella-rete-wealth-advisory-partner/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-16T10:22:53.000Z"
+        },
+        {
+          "title": "Borsa Milano, Cucinelli sospesa in asta di volatilità dopo calo 6,8%",
+          "url": "https://it.investing.com/news/stock-market-news/borsa-milano-cucinelli-sospesa-in-asta-di-volatilita-dopo-calo-68-3690826",
+          "source": "Investing.com Italia",
+          "time": "2026-12-16T09:40:21.000Z"
+        },
+        {
+          "title": "Satispay raggiunge i 7 milioni di utenti e chiude il 2026 come piattaforma finanziaria completa",
+          "url": "https://www.wallstreetitalia.com/news/satispay-raggiunge-i-7-milioni-di-utenti-e-chiude-il-2026-come-piattaforma-finanziaria-completa/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-16T09:36:22.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù del 3,40% nelle 24 ore. Il movimento al ribasso si inserisce in una fase in cui i mercati registrano pressioni e cali nel comparto tecnologico e delle infrastrutture.",
+    "etf": "In calo dello 0,32% nella seduta. Il listino globale risente della cautela sui mercati internazionali e dei timori legati alla sostenibilità degli investimenti nell'intelligenza artificiale.",
+    "perSymbol": {
+      "BTC": "Giù del 3,40% nelle 24 ore. Il movimento al ribasso si inserisce in una fase in cui i mercati registrano pressioni e cali nel comparto tecnologico e delle infrastrutture.",
+      "SWDA": "In calo dello 0,32% nella seduta. Il listino globale risente della cautela sui mercati internazionali e dei timori legati alla sostenibilità degli investimenti nell'intelligenza artificiale.",
+      "CSPX": "In ribasso dello 0,16% nella seduta. L'indice azionario statunitense si muove in un contesto di attesa e prudenza che pesa sui listini globali.",
+      "CNDX": "In lieve calo dello 0,07% nella seduta. Il comparto tecnologico sconta il clima di cautela globale e i dubbi legati ai costi e alla sostenibilità delle infrastrutture per l'intelligenza artificiale."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1146,
+    "assigned": 327,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
