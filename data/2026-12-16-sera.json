@@ -1,0 +1,669 @@
+{
+  "editionId": "2026-12-16-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-16",
+  "dateLong": "Mercoledì 16 dicembre",
+  "dateShort": "mer 16 dic",
+  "generatedAt": "2026-12-16T22:46:24.965Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 6.9,
+    "feels": 5.5,
+    "min": -1.2,
+    "max": 10.1,
+    "rain": 0,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 41289,
+        "change": -1.0013985751560393,
+        "currency": "EUR",
+        "spark": "M2.0,2.2 L6.6,2.0 L11.1,2.7 L15.7,3.5 L20.3,2.5 L24.9,2.7 L29.4,2.4 L34.0,3.3 L38.6,11.7 L43.1,22.7 L47.7,26.0 L52.3,21.1 L56.9,20.0 L61.4,20.1 L66.0,15.8 L70.6,20.0 L75.1,20.1 L79.7,19.1 L84.3,19.2 L88.9,21.6 L93.4,23.9 L98.0,24.1"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 123.91,
+        "change": -0.5,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-16"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 698.04,
+        "change": -0.35,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-16"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1391,
+        "change": -0.23,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-16"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "06:00",
+        "event": "Serie A Women Athora",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "11:05",
+        "event": "Calcio: Mondiali Under 17",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "17:00",
+        "event": "PSG – Mamelodi Sundowns",
+        "league": "Coppa Intercontinentale",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Castellón - Albacete",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Reus FC Reddis - Real Sociedad",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Girona - Alavés",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:25",
+        "event": "Pro Recco - Radnicki LEN",
+        "league": "Champions League",
+        "channel": "Sky Sport Arena",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "2026-12-16T21:00:00+01:00",
+        "event": "Roma W – Real Madrid W",
+        "league": "UEFA Champions League Women",
+        "channel": "Sky Sport / Amazon Prime Video / TV8",
+        "certainty": "media",
+        "channelSource": "diritti TV"
+      },
+      {
+        "time": "2026-12-16T21:00:00+01:00",
+        "event": "Inter Milano W – Arsenal W",
+        "league": "UEFA Champions League Women",
+        "channel": "Sky Sport / Amazon Prime Video / TV8",
+        "certainty": "media",
+        "channelSource": "diritti TV"
+      },
+      {
+        "time": "2026-12-16T21:00:00+01:00",
+        "event": "Paris Saint Germain W – Juventus W",
+        "league": "UEFA Champions League Women",
+        "channel": "Sky Sport / Amazon Prime Video / TV8",
+        "certainty": "media",
+        "channelSource": "diritti TV"
+      },
+      {
+        "time": "21:00",
+        "event": "Napoli – Fiorentina",
+        "league": "Coppa Italia",
+        "channel": "Italia 1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Sedicesimi: Mirandés - Deportivo A Coruña",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "20:30",
+        "event": "Bartoccini +energia Perugia - Cosedil F3 Motors Akademia Messina",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "1d406be5",
+    "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+    "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+    "source": "The Block",
+    "time": "2026-12-16T15:15:50.000Z",
+    "summary": "Il Bitcoin ristagna sotto la soglia dei 44.000 dollari a causa dei deflussi registrati dagli ETF spot nelle ultime sedute.",
+    "why": "Interessa direttamente i tuoi investimenti in criptovalute e l'andamento del mercato.",
+    "section": "Mercati e Bitcoin",
+    "sectionId": "mercati"
+  },
+  "tl_dr": [
+    "Bitcoin ristagna sotto i 44.000 dollari a causa dei deflussi dagli ETF spot che frenano la domanda.",
+    "Inchiesta per frode sui bonus edilizi con sei indagati e sequestri per 4,2 milioni di euro.",
+    "Il mercato immobiliare a Vibo Valentia registra una crescita delle compravendite del 19% nel primo semestre 2026.",
+    "Accordo triennale tra AISCAT e ANMIC per migliorare l'accessibilità e i servizi sulla rete autostradale.",
+    "Arrivano alla biblioteca comunale di Lissone i laboratori per i più piccoli dedicati ai talenti e agli stereotipi."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "In Brianza arrivano i laboratori per scoprire i talenti dei più piccoli ed abbattere gli stereotipi di genere",
+          "url": "https://www.monzatoday.it/attualita/laboratori-bambini-contro-stereotipi-lissone.html",
+          "source": "MonzaToday",
+          "time": "2026-12-16T06:32:00.000Z",
+          "summary": "Arrivano alla biblioteca comunale di Lissone laboratori per i più piccoli dedicati alla scoperta dei talenti e al superamento degli stereotipi di genere.",
+          "why": "Interessa la vita cittadina e culturale di Lissone. Puoi verificare il calendario degli incontri in biblioteca per i tuoi figli."
+        },
+        {
+          "title": "Lissone, scambio sospetto in strada: Carabiniere fuori servizio interviene e fa arrestare un 21enne",
+          "url": "https://www.mbnews.it/2026/12/lissone-scambio-sospetto-in-strada-carabiniere-fuori-servizio-interviene-e-fa-arrestare-un-21enne/",
+          "source": "MBNews",
+          "time": "2026-12-16T04:53:00.000Z",
+          "summary": "Un Carabiniere fuori servizio ha fatto arrestare un 21enne in via Segantini a Lissone dopo uno scambio di hashish; sequestrati 70 grammi di droga e denaro.",
+          "why": "Riguarda la sicurezza urbana nel tuo comune di residenza."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "LA MAGIA DI STARE INSIEME: IL NATALE DEL SETTORE GIOVANILE ALL’UCI CINEMAS LISSONE",
+          "url": "https://www.acmonza.com/it/news/acmonza-settoregiovanile-natale-storiebiancorosse-20261216/",
+          "source": "Associazione Calcio Monza",
+          "time": "2026-12-15T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Cocaina, i rifornimenti passavano anche dalla Brianza: tre misure nell’inchiesta di Verbania",
+          "url": "https://www.mbnews.it/2026/12/cocaina-i-rifornimenti-passavano-anche-dalla-brianza-tre-misure-nellinchiesta-di-verbania/",
+          "source": "MBNews",
+          "time": "2026-12-16T05:37:00.000Z",
+          "summary": "Un'inchiesta della Squadra Mobile di Verbania sui rifornimenti di cocaina ha portato a tre misure cautelari con collegamenti anche in Brianza.",
+          "why": "Fornisce aggiornamenti sulla cronaca e sulla sicurezza nel territorio di Monza e Brianza."
+        },
+        {
+          "title": "Quiet Luxury: il nuovo volto dell'immobiliare a Monza",
+          "url": "https://www.monzatoday.it/speciale/nuovo-showroom-ws-group-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-16T02:01:00.000Z",
+          "summary": "Il rinnovamento dello Showroom di WS Group a Monza punta sul design, sulla competenza e sul concetto di Quiet Luxury immobiliare.",
+          "why": "Segnala le evoluzioni del mercato immobiliare e del design nella zona di Monza."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Due milioni di litri di gasolio ‘spillato’ dalla raffineria: 19 indagati dalla Liguria alla Lombardia",
+          "url": "https://www.ilgiorno.it/milano/cronaca/traffico-gasolio-indagati-lombardia-liguria-xu1x87mq",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-16T11:41:16.000Z"
+        },
+        {
+          "title": "Aggregazione BrianzAcque-BEA, al via il 29 gennaio il confronto con il territorio guidato dalla Bocconi",
+          "url": "https://www.mbnews.it/2026/12/aggregazione-brianzacque-bea-consultazione-bocconi/",
+          "source": "MBNews",
+          "time": "2026-12-16T07:58:00.000Z"
+        },
+        {
+          "title": "LA RINASCITA DEI BIANCOROSSI. L’impresa del Monza carica Juric: \"Conterà più battere il Venezia»",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/la-rinascita-dei-biancorossi-limpresa-68025368",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-16T07:37:38.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Bonus edilizi, 6 indagati e sequestri per 4,2 milioni di euro",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/16/bonus-edilizi-nel-bresciano-6-indagati-e-sequestri-per-42-milioni-di-euro_d1b602fc-7fe7-48e4-8441-6795f6e21f21.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-16T09:20:59.000Z",
+          "summary": "La Guardia di Finanza ha eseguito sei indagati e sequestri per 4,2 milioni di euro legati a crediti d'imposta fittizi sui bonus edilizi.",
+          "why": "Segnala frodi fiscali sui bonus edilizi. Verifica la regolarità delle tue pratiche di detrazione."
+        },
+        {
+          "title": "Modello 730/2026, in arrivo il rimborso dall'Agenzia delle Entrate",
+          "url": "https://www.msn.com/it-it/notizie/other/modello-730-2026-in-arrivo-il-rimborso-dall-agenzia-delle-entrate/ar-AA2jGBXX",
+          "source": "Informazione Fiscale",
+          "time": "2026-12-16T03:06:56.000Z",
+          "summary": "Dicembre è il mese dei rimborsi IRPEF per chi ha presentato il modello 730/2026 senza sostituto d'imposta, erogati direttamente dall'Agenzia delle Entrate.",
+          "why": "Ti interessa per capire quando riceverai eventuali somme a credito spettanti."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Asili nido, aumentano i posti a Ravenna ma si alzano le rette: “L’obiettivo è azzerare le liste d’attesa”",
+          "url": "https://www.ilrestodelcarlino.it/ravenna/cronaca/asili-nido-ravenna-apre-rette-3f94b924",
+          "source": "Il Resto del Carlino",
+          "time": "2026-12-16T08:54:00.000Z"
+        },
+        {
+          "title": "Bonus, fino a 3.600 euro: quanto spetta in base all’ISEE",
+          "url": "https://www.okvaldisieve.it/articolo/bonus-asilo-nido-2026-isee-valdisieve_251960/",
+          "source": "okvaldisieve",
+          "time": "2026-12-16T00:30:00.000Z"
+        },
+        {
+          "title": "Asilo nido, rette da 75 a 327 euro al mese: perché il Comune punta sul bonus INPS",
+          "url": "https://www.giornalelavoce.it/news/attualita/767062/asilo-nido-rette-da-75-a-327-euro-al-mese-perche-il-comune-punta-sul-bonus-inps.html",
+          "source": "Giornale La Voce",
+          "time": "2026-12-15T08:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "AISCAT E ANMIC: INSIEME PER RAFFORZARE ACCESSIBILITÀ E MOBILITÀ DELLE PERSONE CON DISABILITÀ SULLA RETE AUTOSTRADALE",
+          "url": "https://www.aiscat.it/2026/12/16/aiscat-e-anmic-insieme-per-rafforzare-accessibilita-e-mobilita-delle-persone-con-disabilita-sulla-rete-autostradale/",
+          "source": "AISCAT",
+          "time": "2026-12-16T13:59:06.000Z",
+          "summary": "Firmato un protocollo d'intesa tra AISCAT e ANMIC per promuovere infrastrutture e servizi autostradali sempre più accessibili alle persone con disabilità.",
+          "why": "Riguarda il settore autostradale e la mobilità inclusiva. Utile per monitorare gli standard di servizio."
+        },
+        {
+          "title": "Autostrade, la qualità del servizio passa anche dall’accessibilità",
+          "url": "https://www.uominietrasporti.it/professione/ufficio-traffico/autostrade-la-qualita-del-servizio-passa-anche-dallaccessibilita/",
+          "source": "Uomini e Trasporti",
+          "time": "2026-12-16T07:45:00.000Z",
+          "summary": "Accordo triennale tra AISCAT e ANMIC per ripensare infrastrutture, servizi e modalità di assistenza lungo la rete autostradale con tavoli tecnici e formazione.",
+          "why": "Coinvolge il settore delle concessionarie autostradali. Segna aggiornamenti rilevanti per la qualità dei servizi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "L'Inps chiede 700 milioni a Deliveroo per l'omissione di contributi ai fattorini",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/linps-chiede-700-milioni-a-deliveroo-per-lomissione-di-contributi-ai-fattorini_b2c05a3d-6fff-46da-9f8b-43064773990b.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T16:49:45.000Z"
+        },
+        {
+          "title": "L'Ue estende alla siderurgia le norme su aiuti di Stato per i salvataggi",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lue-estende-alla-siderurgia-le-norme-su-aiuti-di-stato-per-i-salvataggi_80e4f7fd-e582-4678-88dd-b9709c734622.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T14:04:00.000Z"
+        },
+        {
+          "title": "Autostrade dello Stato, droni e sensori Ia per più sicurezza in strade e cantieri",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/autostrade-dello-stato-droni-e-sensori-ia-per-piu-sicurezza-in-strade-e-cantieri_297498c4-d22a-4929-a5ad-23cc34be9ab3.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T13:16:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Mattone in ripresa a Vibo: compravendite a +19% nel primo semestre 2026",
+          "url": "https://www.zoom24.it/news/337242918406/mattone-in-ripresa-a-vibo-compravendite-a-19-nel-primo-semestre-2026",
+          "source": "Zoom24",
+          "time": "2026-12-16T19:43:00.000Z",
+          "summary": "Il mercato immobiliare a Vibo Valentia registra una vivacità superiore alla media nazionale con un aumento delle compravendite del 19% nel primo semestre 2026.",
+          "why": "Ti aggiorna sull'andamento economico e immobiliare delle tue zone d'origine."
+        },
+        {
+          "title": "Vibo, Tridico attacca la Regione sull'emodinamica: «Prevista con Limardo e cancellata con Romeo»",
+          "url": "https://www.zoom24.it/news/62365011462/vibo-tridico-attacca-la-regione-sullemodinamica-prevista-con-limardo-e-cancellata-con-romeo",
+          "source": "Zoom24",
+          "time": "2026-12-16T19:23:00.000Z",
+          "summary": "Critiche sulla sanità locale a Vibo Valentia riguardo alla mancata realizzazione del reparto di emodinamica nella regione.",
+          "why": "Ti informa sulla situazione dei servizi sanitari e amministrativi nel Vibonese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Calabria Orchestra pubblica il nuovo album “Istmo – Lingue di terra”",
+          "url": "https://www.quotidianodelsud.it/calabria/spettacoli/musica/2026/12/16/calabria-orchestra-pubblica-il-nuovo-album-istmo-lingue-di-terra",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-16T20:30:28.000Z"
+        },
+        {
+          "title": "Vibo, un \"Albero della Sicurezza\" fatto di caschi da cantiere per ricordare le vittime sul lavoro",
+          "url": "https://www.zoom24.it/news/371602656774/vibo-un-albero-della-sicurezza-fatto-di-caschi-da-cantiere-per-ricordare-le-vittime-sul-lavoro",
+          "source": "Zoom24",
+          "time": "2026-12-16T20:18:00.000Z"
+        },
+        {
+          "title": "SuperEnalotto, in Calabria sfiorato il \"6\"",
+          "url": "https://www.zoom24.it/news/199803964934/superenalotto-in-calabria-sfiorato-il-6",
+          "source": "Zoom24",
+          "time": "2026-12-16T20:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Knockout - Botte da comici, da oggi su Paramount+ c'è lo show condotto da Diletta Leotta e Costantino",
+          "url": "https://movieplayer.it/news/knockout-botte-da-comici-oggi-paramount-diletta-leotta-costantino_172497/",
+          "source": "Movieplayer",
+          "time": "2026-12-16T17:00:46.000Z",
+          "summary": "Debutta su Paramount+ 'Knockout - Botte da comici', il nuovo show condotto da Diletta Leotta e Costantino con dodici comici in gara.",
+          "why": "Segnala una nuova uscita sulle piattaforme di streaming da poter guardare nel tempo libero."
+        },
+        {
+          "title": "Dune - Parte 3, la recensione: l’estasi del re folle",
+          "url": "https://www.badtaste.it/recensioni/dune-parte-3-la-recensione-lestasi-del-re-folle",
+          "source": "BadTaste",
+          "time": "2026-12-16T17:22:39.000Z",
+          "summary": "Recensione di 'Dune - Parte 3', il capitolo conclusivo della trilogia cinematografica diretta da Denis Villeneuve.",
+          "why": "Ti offre un approfondimento critico sulle principali novità in uscita nelle sale cinematografiche."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Zendaya svela la più grande battaglia con Tom Holland: «Vinco sempre io»",
+          "url": "https://www.bestmovie.it/news/zendaya-svela-la-piu-grande-battaglia-con-tom-holland-vinco-sempre-io/984656/",
+          "source": "Bestmovie",
+          "time": "2026-12-16T21:59:36.000Z"
+        },
+        {
+          "title": "X Factor, Irama verso l’addio dopo una sola edizione? Cosa è successo dietro il bancone dei giudici",
+          "url": "https://www.badtaste.it/articoli/x-factor-irama-verso-laddio-dopo-una-sola-edizione-cosa-e-successo-dietro-il-bancone-dei-giudici",
+          "source": "BadTaste",
+          "time": "2026-12-16T20:04:36.000Z"
+        },
+        {
+          "title": "Meryl Streep ruggisce da leone nel film di Greta Gerwig ispirato a Narnia",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/meryl-streep-ruggisce-da-leone-nel-film-di-greta-gerwig-ispirato-a-narnia_c8d4dc7d-2da7-4563-a2b3-024c9c89b583.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-16T19:02:24.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Coppa Italia: la Fiorentina batte il Napoli ai rigori e va ai quarti",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_3e29cbbe-5be8-4e24-aa3c-6b0e85049f8e.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-16T22:16:23.000Z",
+          "summary": "La Fiorentina supera il Napoli ai calci di rigore conquistando l'accesso ai quarti di finale di Coppa Italia dopo l'1-1 maturato al novantesimo.",
+          "why": "Risultato ufficiale di Coppa Italia."
+        },
+        {
+          "title": "Inter-Arsenal oggi, Champions League calcio femminile: orario, tv, programma, streaming",
+          "url": "https://www.oasport.it/2026/12/inter-arsenal-oggi-champions-league-calcio-femminile-orario-tv-programma-streaming/",
+          "source": "OA Sport",
+          "time": "2026-12-16T13:00:00.000Z",
+          "summary": "Tutto pronto per la sfida di Champions League femminile tra Inter e Arsenal, match decisivo in programma oggi alle ore 21:00.",
+          "why": "Partita di Champions League femminile."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La Fiorentina passa ai rigori, in Coppa Italia altra delusione per il Napoli",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_d437b511-02cd-4f26-aaa1-c42c14db94a5.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-16T22:32:13.000Z"
+        },
+        {
+          "title": "Pandev nominato ct della Macedonia del Nord",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/pandev-nominato-ct-della-macedonia-del-nord_022ddf1e-4137-44aa-bc2d-0b4c687e6236.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-16T21:38:54.000Z"
+        },
+        {
+          "title": "Dalla Liga 1,3 miliardi ai club per i diritti tv 25/26: Real e Barça al top. Il confronto con la Serie A",
+          "url": "https://www.calcioefinanza.it/2026/12/16/ripartizione-diritti-tv-liga-confronto-serie-a/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-16T17:02:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Ferrari reveals name and launch date for 2027 F1 car",
+          "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-16T17:01:03.000Z",
+          "summary": "La Ferrari ha annunciato il nome della monoposto per il campionato di Formula 1 del 2027, che si chiamerà SF-27 e verrà presentata il 17 febbraio a Maranello.",
+          "why": "Ufficialità sulla monoposto Ferrari F1 2027."
+        },
+        {
+          "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
+          "url": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-16T17:24:23.000Z",
+          "summary": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His resignation on Monday, however, followed by…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
+          "url": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-16T17:07:40.000Z"
+        },
+        {
+          "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
+          "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-16T17:03:19.000Z"
+        },
+        {
+          "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+          "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-16T16:53:58.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+          "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+          "source": "The Block",
+          "time": "2026-12-16T15:15:50.000Z",
+          "summary": "Il Bitcoin ristagna sotto la soglia dei 44.000 dollari a causa dei deflussi registrati dagli ETF spot nelle ultime sedute.",
+          "why": "Interessa direttamente i tuoi investimenti in criptovalute e l'andamento del mercato."
+        },
+        {
+          "title": "Borse oggi | Wall Street | Chip e IA spingono il Nasdaq, Dow in calo",
+          "url": "https://it.investing.com/news/stock-market-news/borse-oggi--wall-street--chip-e-ia-spingono-il-nasdaq-dow-in-calo-3691761",
+          "source": "Investing.com Italia",
+          "time": "2026-12-16T15:18:55.000Z",
+          "summary": "Chiusura di Wall Street con il Nasdaq spinto dai titoli dei chip e dell'intelligenza artificiale, mentre il Dow Jones registra un calo.",
+          "why": "Ti offre una panoramica sull'andamento dei mercati azionari internazionali e dei principali indici."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+          "source": "The Block",
+          "time": "2026-12-16T22:35:09.000Z"
+        },
+        {
+          "title": "SpaceX collabora con Broadcom per sviluppare un chip AI personalizzato",
+          "url": "https://it.investing.com/news/stock-market-news/spacex-e-broadcom-collaborano-per-sviluppare-un-chip-ai-personalizzato-3692116",
+          "source": "Investing.com Italia",
+          "time": "2026-12-16T22:03:11.000Z"
+        },
+        {
+          "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+          "source": "The Block",
+          "time": "2026-12-16T19:21:42.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin giù dell'1,00% a 41.289 euro, frenato dai deflussi dagli ETF spot che mettono in dubbio la sostenibilità della domanda, nonostante le mosse sugli indirizzi per ridurre il rischio quantistico.",
+    "etf": "MSCI World in calo dello 0,50% a 123,91 euro, condizionato dal clima di cautela generale sui mercati globali e dalle tensioni specifiche sui listini azionari.",
+    "perSymbol": {
+      "BTC": "Bitcoin giù dell'1,00% a 41.289 euro, frenato dai deflussi dagli ETF spot che mettono in dubbio la sostenibilità della domanda, nonostante le mosse sugli indirizzi per ridurre il rischio quantistico.",
+      "SWDA": "MSCI World in calo dello 0,50% a 123,91 euro, condizionato dal clima di cautela generale sui mercati globali e dalle tensioni specifiche sui listini azionari.",
+      "CSPX": "S&P 500 in flessione dello 0,35% a 698,04 euro nella seduta odierna, risentendo del clima di debolezza di Wall Street.",
+      "CNDX": "Nasdaq 100 giù dello 0,23% a 1.391 euro nella seduta, frenato dalla volatilità e dall'andamento contrastato dei titoli legati a chip e intelligenza artificiale."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1134,
+    "assigned": 322,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
