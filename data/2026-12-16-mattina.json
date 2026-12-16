@@ -5,11 +5,11 @@
   "date": "2026-12-16",
   "dateLong": "Mercoledì 16 dicembre",
   "dateShort": "mer 16 dic",
-  "generatedAt": "2026-12-16T11:08:29.511Z",
+  "generatedAt": "2026-12-16T11:16:36.975Z",
   "weather": {
     "place": "Lissone",
-    "temp": 8,
-    "feels": 5.8,
+    "temp": 8.5,
+    "feels": 6.2,
     "min": -1.2,
     "max": 10.3,
     "rain": 0,
@@ -22,8 +22,8 @@
         "code": "BTC",
         "label": "Bitcoin",
         "symbol": "₿",
-        "price": 40822,
-        "change": -3.4049173824047205,
+        "price": 40899,
+        "change": -3.2166628513375817,
         "currency": "EUR",
         "spark": "M2.0,2.2 L6.6,2.0 L11.1,2.7 L15.7,3.5 L20.3,2.5 L24.9,2.7 L29.4,2.4 L34.0,3.3 L38.6,11.7 L43.1,22.7 L47.7,26.0 L52.3,21.1 L56.9,20.0 L61.4,20.1 L66.0,15.8 L70.6,20.0 L75.1,20.1 L79.7,19.1 L84.3,19.2 L88.9,21.6 L93.4,23.9 L98.0,24.6"
       }
@@ -34,8 +34,8 @@
         "symbol": "SWDA",
         "label": "Mondo (MSCI World)",
         "short": "SWDA",
-        "price": 124.13,
-        "change": -0.32,
+        "price": 124.11,
+        "change": -0.34,
         "currency": "EUR",
         "spark": "",
         "asOf": "2026-12-16"
@@ -45,8 +45,8 @@
         "symbol": "CSPX",
         "label": "S&P 500",
         "short": "CSPX",
-        "price": 699.34,
-        "change": -0.16,
+        "price": 699.14,
+        "change": -0.19,
         "currency": "EUR",
         "spark": "",
         "asOf": "2026-12-16"
@@ -56,8 +56,8 @@
         "symbol": "CNDX",
         "label": "Nasdaq 100",
         "short": "CNDX",
-        "price": 1393.2,
-        "change": -0.07,
+        "price": 1392.8,
+        "change": -0.1,
         "currency": "EUR",
         "spark": "",
         "asOf": "2026-12-16"
@@ -186,17 +186,17 @@
     "url": "https://www.monzatoday.it/attualita/strade-chiuse-16-dicembre-uefa-womens-champions-league.html",
     "source": "MonzaToday",
     "time": "2026-12-15T23:15:00.000Z",
-    "summary": "Oggi allo stadio Brianteo si disputa la Uefa Women's Champions League tra Inter e Arsenal. Previste modifiche e chiusure stradali.",
-    "why": "Riguarda direttamente la viabilità cittadina a Monza. Controlla le strade chiuse per pianificare gli spostamenti in zona.",
+    "summary": "Oggi alle 21 lo stadio Brianteo ospita Inter Women-Arsenal Women di Champions League con conseguenti chiusure di strade.",
+    "why": "Interessa la viabilità cittadina a Monza. Controlla le strade chiuse prima di spostarti in zona.",
     "section": "Monza",
     "sectionId": "monza"
   },
   "tl_dr": [
-    "Oggi allo stadio Brianteo si gioca Inter-Arsenal di Women's Champions League con modifiche alla viabilità.",
-    "La provincia di Monza e Brianza si piazza all'ottavo posto in Italia per qualità della vita e retribuzione.",
-    "Regione Lombardia stanzia oltre 20 milioni di euro per la sostituzione delle caldaie inquinanti.",
-    "Dal 17 dicembre torna il bonus patente fino a 2.500 euro per l'autotrasporto.",
-    "STMicroelectronics vola a Borsa Milano grazie al nuovo accordo strategico con Amazon AWS."
+    "Oggi alle 21 allo stadio Brianteo si gioca Inter Women-Arsenal Women per la Champions League: modifiche alla viabilità a Monza.",
+    "Monza sale all'ottavo posto nella classifica del Sole 24 Ore sulla qualità della vita, trainata da occupazione e retribuzioni.",
+    "Dal 17 dicembre torna il bonus patente fino a 2.500 euro per chi cerca lavoro nel settore dell'autotrasporto.",
+    "Regione Lombardia stanzia oltre 20 milioni di euro con contributi fino a 20.000 euro per sostituire le vecchie caldaie.",
+    "Borsa di Milano in evidenza con il balzo di STM dopo il nuovo accordo strategico con Amazon AWS."
   ],
   "sections": [
     {
@@ -209,8 +209,8 @@
           "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-lesmo-cala-un-poker-251eff46",
           "source": "Il Giorno — Monza e Brianza",
           "time": "2026-12-15T07:39:10.000Z",
-          "summary": "Il girone D del campionato vede il Lesmo imporsi con un poker e il Lissone superare la Casati nella penultima di andata.",
-          "why": "Interessa la squadra di Lissone: verifica i risultati e la classifica del girone per seguire il campionato locale."
+          "summary": "Nel girone D il Lesmo vince e il Lissone regola la Casati, mentre la classifica resta invariata nelle prime posizioni.",
+          "why": "Segui i risultati calcistici locali a Lissone. Nessuna azione richiesta."
         },
         {
           "title": "Galvi all’inseguimento. Brilla contro Manerbio",
@@ -233,24 +233,16 @@
           "url": "https://www.monzatoday.it/attualita/strade-chiuse-16-dicembre-uefa-womens-champions-league.html",
           "source": "MonzaToday",
           "time": "2026-12-15T23:15:00.000Z",
-          "summary": "Oggi allo stadio Brianteo si disputa la Uefa Women's Champions League tra Inter e Arsenal. Previste modifiche e chiusure stradali.",
-          "why": "Riguarda direttamente la viabilità cittadina a Monza. Controlla le strade chiuse per pianificare gli spostamenti in zona."
+          "summary": "Oggi alle 21 lo stadio Brianteo ospita Inter Women-Arsenal Women di Champions League con conseguenti chiusure di strade.",
+          "why": "Interessa la viabilità cittadina a Monza. Controlla le strade chiuse prima di spostarti in zona."
         },
         {
           "title": "Qualità della vita, scalata alla classifica. La provincia di Monza e Brianza nella top ten dei luoghi dove abitare",
           "url": "https://www.ilgiorno.it/monza-brianza/cronaca/qualita-della-vita-scalata-alla-014c4f62",
           "source": "Il Giorno — Monza e Brianza",
           "time": "2026-12-16T05:51:02.000Z",
-          "summary": "La provincia di Monza e Brianza conquista l'ottavo posto nella classifica della qualità della vita del Sole 24 Ore, trainata da lavoro e stipendi.",
-          "why": "Offre un quadro concreto sul benessere economico e occupazionale del territorio in cui vivi."
-        },
-        {
-          "title": "“Siamo delle Forze dell’Ordine, dobbiamo fare dei controlli”: la nuova truffa che mette nel mirino i negozianti brianzoli",
-          "url": "https://www.mbnews.it/2026/12/siamo-delle-forze-dellordine-dobbiamo-fare-dei-controlli-la-nuova-truffa-che-mette-nel-mirino-i-negozianti-brianzoli/",
-          "source": "MBNews",
-          "time": "2026-12-16T00:35:00.000Z",
-          "summary": "Segnalate telefonate sospette a negozianti di Monza e provincia da parte di truffatori che si spacciano per forze dell'ordine.",
-          "why": "Un'allerta utile per riconoscere tentativi di truffa sul territorio e prestare attenzione."
+          "summary": "La provincia di Monza e Brianza si piazza ottava nella classifica della qualità della vita del Sole 24 Ore per lavoro e stipendi.",
+          "why": "Fotografa il benessere economico e occupazionale del tuo territorio."
         }
       ],
       "briefs": [
@@ -284,16 +276,16 @@
           "url": "https://www.ilgazzettinometropolitano.it/2026/12/15/lombardia-caldaie/",
           "source": "ilgazzettinometropolitano",
           "time": "2026-12-15T12:03:00.000Z",
-          "summary": "Regione Lombardia ha stanziato oltre 20 milioni di euro per incentivare la sostituzione degli impianti di riscaldamento obsoleti.",
-          "why": "Verifica i contributi regionali disponibili per capire se puoi accedere agli incentivi sul riscaldamento."
+          "summary": "Regione Lombardia stanzia oltre 20 milioni di euro per incentivare la sostituzione degli impianti di riscaldamento inquinanti.",
+          "why": "Offre contributi regionali per la casa. Verifica i requisiti per accedere al bando."
         },
         {
           "title": "Oltre 20 milioni per sostituire le caldaie inquinanti in Lombardia: contributi fino a 20mila euro",
           "url": "https://www.varesenews.it/2026/12/oltre-20-milioni-per-sostituire-le-caldaie-inquinanti-in-lombardia-contributi-fino-a-20mila-euro/2768923/",
           "source": "VareseNews",
           "time": "2026-12-14T07:02:00.000Z",
-          "summary": "Nuovo provvedimento in Lombardia per la sostituzione delle caldaie inquinanti con contributi che arrivano fino a 20mila euro.",
-          "why": "Fornisce dettagli sui fondi e l'inserimento delle pompe di calore: utile per valutare eventuali interventi."
+          "summary": "Il nuovo provvedimento della Lombardia prevede contributi fino a 20mila euro e finanzia per la prima volta le pompe di calore.",
+          "why": "Utile per capire le agerazioni sulla sostituzione delle caldaie. Controlla le modalità di domanda."
         }
       ],
       "briefs": [
@@ -327,16 +319,16 @@
           "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/autotrasporto-dal-17-dicembre-torna-il-bonus-patente-fino-a-2.500-euro_20766421-b985-47af-9c6e-fdb8346e9035.html",
           "source": "ANSA Economia",
           "time": "2026-12-15T17:55:53.000Z",
-          "summary": "Il Ministero delle Infrastrutture e dei Trasporti conferma che dal 17 dicembre torna il bonus patente fino a 2.500 euro.",
-          "why": "Interessa il settore dei trasporti e chi cerca incentivi professionali legati alla patente."
+          "summary": "Dal 17 dicembre torna disponibile il bonus patente fino a 2.500 euro promosso dal Mit per i giovani e le imprese.",
+          "why": "Incentivo economico per la formazione nell'autotrasporto. Verifica i requisiti per fare richiesta."
         },
         {
           "title": "Occupazione femminile su, ma il divario resta: cosa dicono i dati Inapp",
           "url": "https://www.soldionline.it/notizie/macroeconomia/occupazione-femminile-su-ma-il-divario-resta-cosa-dicono-i-dati-inapp",
           "source": "SoldiOnline",
           "time": "2026-12-15T02:46:00.000Z",
-          "summary": "I dati Inapp mostrano un incremento dell'occupazione femminile tra il 2019 e il 2025, sebbene persista un divario di genere.",
-          "why": "Aggiorna sul mercato del lavoro e sulle dinamiche occupazionali italiane."
+          "summary": "I dati Inapp indicano una crescita delle donne occupate tra il 2019 e il 2025, pur restando un gap di 17,4 punti.",
+          "why": "Aggiornamento sull'andamento del mercato del lavoro italiano."
         }
       ],
       "briefs": [
@@ -366,40 +358,40 @@
       "icon": "🌊",
       "items": [
         {
-          "title": "Sorpresi mentre tentano di entrare in casa, bloccati due sospetti in Calabria",
-          "url": "https://www.zoom24.it/news/165444226566/sorpresi-mentre-tentano-entrare-casa-bloccati-calabria",
-          "source": "Zoom24",
-          "time": "2026-12-16T11:04:30.000Z",
-          "summary": "Due persone sono state bloccate dai carabinieri in Calabria mentre tentavano di introdursi in un'abitazione.",
-          "why": "Notizia di cronaca locale utile per monitorare la sicurezza nell'area di origine."
-        },
-        {
           "title": "Casa gratis per dieci anni nel Vibonese: progetto della Regione",
           "url": "https://www.zoom24.it/news/174034161158/casa-gratis-dieci-anni-vibonese-progetto-regione",
           "source": "Zoom24",
           "time": "2026-12-16T09:24:57.000Z",
-          "summary": "Il progetto regionale Ripopola Calabria mette a disposizione cento abitazioni, di cui undici in provincia di Vibo Valentia.",
-          "why": "Fornisce informazioni sulle iniziative abitative e di ripopolamento nel territorio vibonese."
+          "summary": "Il progetto Ripopola Calabria della Regione assegna undici case gratis per dieci anni nel Vibonese, di cui nove a Fabrizia.",
+          "why": "Interessa la tua zona d'origine in Calabria. Verifica i dettagli del bando."
+        },
+        {
+          "title": "Vibo, Palazzo Gagliardi-De Riso rischia di andare in rovina: «Che fine hanno fatto i 20 milioni?»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/16/vibo-palazzo-gagliardi-de-riso-rischia-di-andare-in-rovina-che-fine-hanno-fatto-i-20-milioni/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-16T09:29:16.000Z",
+          "summary": "Le consigliere M5S interrogano la Regione sul progetto del centro di alta formazione turistica a Palazzo Gagliardi-De Riso a Vibo.",
+          "why": "Monitora lo stato dei progetti turistici e di recupero nel Vibonese."
         }
       ],
       "briefs": [
+        {
+          "title": "No all’assorbimento nel Progetto Scordovillo, il Consiglio di Stato conferma l’assegnazione dell’alloggio popolare di Platania",
+          "url": "https://www.corrieredellacalabria.it/2026/12/16/no-allassorbimento-nel-progetto-scordovillo-il-consiglio-di-stato-conferma-lassegnazione-dellalloggio-popolare-di-platania/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-16T11:14:57.000Z"
+        },
+        {
+          "title": "Sorpresi mentre tentano di entrare in casa, bloccati due sospetti in Calabria",
+          "url": "https://www.zoom24.it/news/165444226566/sorpresi-mentre-tentano-entrare-casa-bloccati-calabria",
+          "source": "Zoom24",
+          "time": "2026-12-16T11:04:30.000Z"
+        },
         {
           "title": "Scontro tra due auto in Calabria, una si ribalta sulla carreggiata",
           "url": "https://www.zoom24.it/news/440322133510/scontro-tra-due-auto-calabria-ribalta-carreggiata",
           "source": "Zoom24",
           "time": "2026-12-16T10:45:39.000Z"
-        },
-        {
-          "title": "Follia in Calabria: due infermieri del pronto soccorso presi a schiaffi",
-          "url": "https://www.zoom24.it/news/28005273094/follia-in-calabria-due-infermieri-del-pronto-soccorso-presi-a-schiaffi",
-          "source": "Zoom24",
-          "time": "2026-12-16T10:36:36.000Z"
-        },
-        {
-          "title": "Minacce e lesioni a due infermieri al Pronto soccorso di Catanzaro, un arresto",
-          "url": "https://www.corrieredellacalabria.it/2026/12/16/minacce-e-lesioni-a-due-infermieri-al-pronto-soccorso-di-catanzaro-un-arresto/",
-          "source": "Corriere della Calabria",
-          "time": "2026-12-16T10:25:47.000Z"
         }
       ]
     },
@@ -409,40 +401,40 @@
       "icon": "🎬",
       "items": [
         {
-          "title": "“Dune – Parte Tre”, l’epica conclusione della trilogia",
-          "url": "https://www.sorrisi.com/cinema/film-in-uscita/dune-parte-tre/",
-          "source": "TV Sorrisi e Canzoni",
-          "time": "2026-12-16T10:36:00.000Z",
-          "summary": "Annunciata l'uscita di 'Dune – Parte Tre', capitolo conclusivo della saga cinematografica con Timothée Chalamet e Zendaya.",
-          "why": "Segnala l'arrivo in sala di un grande titolo cinematografico di rilievo internazionale."
+          "title": "Oscar 2027, svelate le shortlist di 12 categorie. A dominare è Odissea di Christopher Nolan",
+          "url": "https://www.bestmovie.it/news/oscar-2027-svelate-le-shortlist-di-12-categorie-a-dominare-e-odissea-di-christopher-nolan/984618/",
+          "source": "Bestmovie",
+          "time": "2026-12-16T10:48:52.000Z",
+          "summary": "Svelate le shortlist delle 12 categorie dei premi Oscar 2027 con il dominio di Odissea di Christopher Nolan.",
+          "why": "Segnala le principali produzioni cinematografiche internazionali in corsa per i premi."
         },
         {
-          "title": "Da “KnockOut” a “Ray Gunn”, i nuovi film e serie tv da vedere questa settimana",
-          "url": "https://www.sorrisi.com/tv/da-knockout-a-ray-gunn-i-nuovi-film-e-serie-tv-da-vedere-questa-settimana/",
-          "source": "TV Sorrisi e Canzoni",
-          "time": "2026-12-16T10:25:00.000Z",
-          "summary": "Disponibile la panoramica dei nuovi film e delle serie tv in uscita dal 16 al 22 dicembre sulle principali piattaforme streaming.",
-          "why": "Una guida pratica per orientarsi tra le novità settimanali in streaming."
+          "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_9e5e1eb8-b4b8-4d04-8054-afb943596462.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-16T08:57:48.000Z",
+          "summary": "Arriva al cinema Avengers: Doomsday, diretto dai fratelli Russo e interpretato da un ampio cast di supereroi.",
+          "why": "Segnala le nuove uscite cinematografiche di rilievo."
         }
       ],
       "briefs": [
         {
-          "title": "Quando esce? Le date di inizio delle serie tv e delle fiction più attese",
-          "url": "https://www.sorrisi.com/tv/serie-tv/quando-esce-le-date-di-inizio-delle-serie-tv-e-delle-fiction-piu-attese/",
-          "source": "TV Sorrisi e Canzoni",
-          "time": "2026-12-16T11:08:00.000Z"
+          "title": "One Piece, usava il nome Luffy per organizzare rapine: condannato a morte il boss della banda",
+          "url": "https://movieplayer.it/news/one-piece-nome-luffy-organizzare-rapine-condannato-morte-boss-banda_172482/",
+          "source": "Movieplayer",
+          "time": "2026-12-16T10:30:11.000Z"
         },
         {
-          "title": "Oscar 2027, svelate le shortlist di 12 categorie. A dominare è Odissea di Christopher Nolan",
-          "url": "https://www.bestmovie.it/news/oscar-2027-svelate-le-shortlist-di-12-categorie-a-dominare-e-odissea-di-christopher-nolan/984618/",
+          "title": "Il romanzo è cinema per le orecchie: da Dracula a Il nome della rosa, il successo delle serie audio",
+          "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/16/news/serie_audio_dracula_il_nome_della_rosa_successo_numeri-425799462/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-16T10:28:52.000Z"
+        },
+        {
+          "title": "Gli Avengers si riuniscono per celebrare Robert Downey Jr. e la sua stella sulla Walk of Fame [FOTO]",
+          "url": "https://www.bestmovie.it/news/gli-avengers-si-riuniscono-per-celebrare-robert-downey-jr-e-la-sua-stella-sulla-walk-of-fame-foto/984611/",
           "source": "Bestmovie",
-          "time": "2026-12-16T10:48:52.000Z"
-        },
-        {
-          "title": "Film e serie tv a tema: le playlist video",
-          "url": "https://www.sorrisi.com/tv/film-e-serie-tv-a-tema-le-playlist-video/",
-          "source": "TV Sorrisi e Canzoni",
-          "time": "2026-12-16T10:46:00.000Z"
+          "time": "2026-12-16T10:14:33.000Z"
         }
       ]
     },
@@ -456,24 +448,24 @@
           "url": "https://www.msn.com/it-it/notizie/other/partite-in-tv-oggi-mercoled%C3%AC-16-dicembre-psg-in-finale-di-coppa-intercontinentale-due-coppe/ar-AA2jETyK",
           "source": "Milan News",
           "time": "2026-12-16T00:00:02.000Z",
-          "summary": "Il programma delle partite di calcio in TV oggi, mercoledì 16 dicembre: spazio alla Coppa Italia con Napoli-Fiorentina, la Coppa Intercontinentale con il PSG e la Copa del Rey su DAZN.",
-          "why": "Riporta la programmazione calcistica televisiva della giornata."
+          "summary": "Tutte le partite di calcio in TV e streaming oggi mercoledì 16 dicembre: Napoli-Fiorentina in Coppa Italia, PSG in finale di Coppa Intercontinentale e la Copa del Rey su DAZN.",
+          "why": "Elenca le partite in TV della giornata."
         },
         {
           "title": "Coppa Italia: Skorupski para quattro rigori, il Bologna supera il Palermo",
           "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html",
           "source": "ANSA Sport Calcio",
           "time": "2026-12-16T09:16:45.000Z",
-          "summary": "Il Bologna supera il Palermo in Coppa Italia grazie a un super Skorupski che para quattro rigori. I rossoblù si qualificano così per i quarti di finale dove affronteranno l'Inter.",
-          "why": "Risultato e aggiornamenti ufficiali di Coppa Italia."
+          "summary": "Il Bologna supera il Palermo in Coppa Italia grazie ai tiri di rigore con Skorupski protagonista, raggiungendo l'Inter ai quarti di finale.",
+          "why": "Risultato di Coppa Italia."
         },
         {
           "title": "Agli americani l'intero capitale del Cagliari Calcio, Phrasant Gupta presidente",
           "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/agli-americani-intero-capitale-cagliari-calcio-phrasant-gupta-presidente_c119c3f4-bc44-4073-a73e-916d61c78b48.html",
           "source": "ANSA Sport Calcio",
           "time": "2026-12-16T09:06:50.000Z",
-          "summary": "Il Cagliari Calcio passa interamente nelle mani di una proprietà americana, con Phrasant Gupta nuovo presidente. Giulini resta nel cda come consigliere e la gestione operativa rimane sarda.",
-          "why": "Ufficialità del cambio di proprietà di un club di Serie A."
+          "summary": "Il Cagliari Calcio passa ufficialmente interamente agli americani, con Phrasant Gupta nuovo presidente e Giulini che rimane come consigliere nel cda.",
+          "why": "Ufficialità societaria importante."
         }
       ],
       "briefs": [
@@ -507,24 +499,24 @@
           "url": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
           "source": "Autosport",
           "time": "2026-12-16T08:13:10.000Z",
-          "summary": "Continuano i cambiamenti in casa Cadillac Formula 1 con l'uscita dei dirigenti Marc Hynes e Pat Symonds, mentre il team boss Marcin Budkowski prosegue la ristrutturazione della squadra.",
-          "why": "Importanti aggiornamenti manageriali nel paddock di F1."
+          "summary": "Continuano i cambiamenti in casa Cadillac F1 con l'addio dei dirigenti Marc Hynes e Pat Symonds nell'ambito della ristrutturazione guidata da Marcin Budkowski.",
+          "why": "Rinnovi e cambiamenti dirigenziali in F1."
         },
         {
           "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
           "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
           "source": "Motorsport.com",
           "time": "2026-12-16T00:40:18.000Z",
-          "summary": "Secondo Jacques Villeneuve, l'ex team principal della Ferrari Fred Vasseur non aveva il pieno controllo sulle dinamiche e sugli scontri in pista tra Lewis Hamilton e Charles Leclerc.",
-          "why": "Commento e retroscena sull'assetto di leadership in Ferrari."
+          "summary": "Jacques Villeneuve analizza la situazione in Ferrari e le dimissioni del team principal Fred Vasseur avvenute con effetto immediato.",
+          "why": "Notizia chiave sulla Ferrari e Vasseur."
         },
         {
-          "title": "Max Verstappen tests Class 1 DTM Mercedes: What is going on in Portimao?",
-          "url": "https://www.motorsport.com/dtm/news/max-verstappen-tests-class-1-mercedes-dtm-car-at-portimao/10883045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+          "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
           "source": "Motorsport.com",
-          "time": "2026-12-15T18:18:06.000Z",
-          "summary": "Test a sorpresa a Portimao per Max Verstappen, avvistato alla guida di un prototipo DTM Mercedes sul circuito portoghese poco prima delle ore 10:00 del mattino.",
-          "why": "Notizia di pista che coinvolge il campione di F1."
+          "time": "2026-12-16T00:30:16.000Z",
+          "summary": "Nonostante le dimissioni di Fred Vasseur, Lewis Hamilton mantiene comunque un'opzione unilaterale per il 2028 con la scuderia di Maranello.",
+          "why": "Aggiornamento contrattuale su Lewis Hamilton."
         }
       ],
       "briefs": [
@@ -558,19 +550,25 @@
           "url": "https://it.investing.com/news/stock-market-news/borsa-milano-stm-balza-su-nuovo-accordo-con-amazon-aws-analisti-vedono-rialzo-target-ricavi-3690859",
           "source": "Investing.com Italia",
           "time": "2026-12-16T10:00:22.000Z",
-          "summary": "A Borsa Milano il titolo STM registra un forte rialzo in seguito a un nuovo accordo commerciale siglato con Amazon AWS.",
-          "why": "Aggiornamento finanziario diretto sull'andamento di un titolo di rilievo sui mercati."
+          "summary": "La Borsa di Milano registra un forte rialzo per STM grazie al nuovo accordo di cooperazione con Amazon AWS.",
+          "why": "Monitora l'andamento dei titoli industriali e tecnologici di riferimento sui mercati."
         },
         {
           "title": "STM amplia intesa strategica con Amazon Web Services. I dettagli",
           "url": "https://www.wallstreetitalia.com/news/stm-amplia-intesa-strategica-con-amazon-web-services-i-dettagli/",
           "source": "Wall Street Italia",
           "time": "2026-12-16T08:29:53.000Z",
-          "summary": "STMicroelectronics espande la propria intesa strategica con Amazon Web Services per lo sviluppo di laser dedicati ai data center AI.",
-          "why": "Dettagli operativi sulla partnership industriale e tecnologica di STM."
+          "summary": "STMicroelectronics amplia l'intesa con Amazon Web Services per fornire laser destinati ai data center per l'intelligenza artificiale.",
+          "why": "Fornisce informazioni sulle strategie industriali nel settore dei semiconduttori."
         }
       ],
       "briefs": [
+        {
+          "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+          "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+          "source": "The Block",
+          "time": "2026-12-16T11:00:00.000Z"
+        },
         {
           "title": "BNL BNP Paribas accelera: 12 nuovi banker nella rete Wealth Advisory Partner",
           "url": "https://www.wallstreetitalia.com/bnl-bnp-paribas-accelera-12-nuovi-banker-nella-rete-wealth-advisory-partner/",
@@ -582,12 +580,6 @@
           "url": "https://it.investing.com/news/stock-market-news/borsa-milano-cucinelli-sospesa-in-asta-di-volatilita-dopo-calo-68-3690826",
           "source": "Investing.com Italia",
           "time": "2026-12-16T09:40:21.000Z"
-        },
-        {
-          "title": "Satispay raggiunge i 7 milioni di utenti e chiude il 2026 come piattaforma finanziaria completa",
-          "url": "https://www.wallstreetitalia.com/news/satispay-raggiunge-i-7-milioni-di-utenti-e-chiude-il-2026-come-piattaforma-finanziaria-completa/",
-          "source": "Wall Street Italia",
-          "time": "2026-12-16T09:36:22.000Z"
         }
       ]
     }
@@ -640,13 +632,13 @@
     }
   ],
   "drivers": {
-    "crypto": "Giù del 3,40% nelle 24 ore. Il movimento al ribasso si inserisce in una fase in cui i mercati registrano pressioni e cali nel comparto tecnologico e delle infrastrutture.",
-    "etf": "In calo dello 0,32% nella seduta. Il listino globale risente della cautela sui mercati internazionali e dei timori legati alla sostenibilità degli investimenti nell'intelligenza artificiale.",
+    "crypto": "Giù del 3,22%, il Bitcoin cala in una seduta in cui i mercati registrano pressioni ribassiste sui tech e cautela globale, nonostante le notizie di settore su Curve Finance e Chainlink.",
+    "etf": "Giù dello 0,34%, il listino globale riflette la prudenza internazionale e i timori sulla sostenibilità degli investimenti nell'intelligenza artificiale che pesano anche sulle Borse asiatiche.",
     "perSymbol": {
-      "BTC": "Giù del 3,40% nelle 24 ore. Il movimento al ribasso si inserisce in una fase in cui i mercati registrano pressioni e cali nel comparto tecnologico e delle infrastrutture.",
-      "SWDA": "In calo dello 0,32% nella seduta. Il listino globale risente della cautela sui mercati internazionali e dei timori legati alla sostenibilità degli investimenti nell'intelligenza artificiale.",
-      "CSPX": "In ribasso dello 0,16% nella seduta. L'indice azionario statunitense si muove in un contesto di attesa e prudenza che pesa sui listini globali.",
-      "CNDX": "In lieve calo dello 0,07% nella seduta. Il comparto tecnologico sconta il clima di cautela globale e i dubbi legati ai costi e alla sostenibilità delle infrastrutture per l'intelligenza artificiale."
+      "BTC": "Giù del 3,22%, il Bitcoin cala in una seduta in cui i mercati registrano pressioni ribassiste sui tech e cautela globale, nonostante le notizie di settore su Curve Finance e Chainlink.",
+      "SWDA": "Giù dello 0,34%, il listino globale riflette la prudenza internazionale e i timori sulla sostenibilità degli investimenti nell'intelligenza artificiale che pesano anche sulle Borse asiatiche.",
+      "CSPX": "In calo dello 0,19% nella seduta, l'indice S&P 500 risente del clima di cautela generale legato ai costi delle infrastrutture tecnologiche e ai dubbi sul ciclo economico.",
+      "CNDX": "In ribasso dello 0,10%, il Nasdaq 100 si muove in territorio negativo condizionato dai timori sulla sostenibilità degli investimenti nell'intelligenza artificiale e dalla prudenza sul comparto tech."
     }
   },
   "llm": {
@@ -663,7 +655,7 @@
     "sourcesOk": 63,
     "sourcesFail": 4,
     "fetched": 1146,
-    "assigned": 327,
+    "assigned": 323,
     "errors": [
       {
         "source": "Comune di Lissone",
