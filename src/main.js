@@ -29,6 +29,17 @@ function loadEnv() {
   }
 }
 
+function resolveSlot(now) {
+  const envSlot = (process.env.GIORNALE_SLOT || "").toLowerCase().trim();
+  if (envSlot === "mattina" || envSlot === "sera") return envSlot;
+  const hourStr = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Rome",
+    hour: "2-digit",
+    hour12: false,
+  }).format(now);
+  return Number(hourStr) >= 19 ? "sera" : "mattina";
+}
+
 function resolveSiteUrl(config) {
   const raw = process.env.SITE_URL || config.settings?.siteUrl || "";
   if (raw) return raw.endsWith("/") ? raw : `${raw}/`;
@@ -47,12 +58,18 @@ function loadSeen() {
   }
 }
 
-function seenFromPreviousDays(seen, date, days) {
+function seenDateKey(key) {
+  const m = /^(\d{4}-\d{2}-\d{2})/.exec(key);
+  return m ? m[1] : key;
+}
+
+function seenFromPreviousEditions(seen, currentKey, date, days) {
   const set = new Set();
   const cutoff = new Date(`${date}T00:00:00Z`);
   cutoff.setUTCDate(cutoff.getUTCDate() - days);
-  for (const [d, hashes] of Object.entries(seen)) {
-    if (d === date) continue;
+  for (const [k, hashes] of Object.entries(seen)) {
+    if (k === currentKey) continue;
+    const d = seenDateKey(k);
     if (new Date(`${d}T00:00:00Z`) < cutoff) continue;
     for (const h of hashes || []) set.add(h);
   }
@@ -66,13 +83,15 @@ function removeSeen(sections, seenSet) {
 }
 
 function saveSeen(seen, data, days) {
-  seen[data.date] = [
+  const key = data.editionId || data.date;
+  seen[key] = [
     ...new Set(data.sections.flatMap((s) => s.items.map((it) => shortHash(norm(it.title))))),
   ];
   const cutoff = new Date(`${data.date}T00:00:00Z`);
   cutoff.setUTCDate(cutoff.getUTCDate() - Math.max(days * 2, 30));
-  for (const d of Object.keys(seen)) {
-    if (new Date(`${d}T00:00:00Z`) < cutoff) delete seen[d];
+  for (const k of Object.keys(seen)) {
+    const d = seenDateKey(k);
+    if (new Date(`${d}T00:00:00Z`) < cutoff) delete seen[k];
   }
   fs.mkdirSync(DATA_DIR, { recursive: true });
   fs.writeFileSync(SEEN_PATH, JSON.stringify(seen, null, 2));
@@ -82,6 +101,9 @@ async function main() {
   loadEnv();
   const now = new Date();
   const date = dateISOInRome(now);
+  const slot = resolveSlot(now);
+  const editionId = `${date}-${slot}`;
+  const slotLabel = slot === "sera" ? "Edizione della Sera" : "Edizione del Mattino";
   const dateLong = dateLongIt(now);
   const started = Date.now();
 
@@ -92,7 +114,7 @@ async function main() {
   const userName = config.settings?.userName || "Simone";
 
   const llm = isLLMEnabled() ? providerInfo() : null;
-  console.log(`\n🗞  Giornale personale — ${dateLong} (${date})`);
+  console.log(`\n🗞  Giornale personale — ${dateLong} · ${slotLabel} (${editionId})`);
   console.log(`   IA: ${llm && !noLLM ? `${llm.name}/${llm.model}` : "disattivata"}`);
   console.log(`   Fonti: ${(config.sources || []).length}\n`);
 
@@ -122,7 +144,7 @@ async function main() {
     console.log(`   ✗ Palinsesto TV: ${sports.guideError}`);
   }
 
-  const seenSet = seenFromPreviousDays(loadSeen(), date, config.settings?.dedupeDays || 7);
+  const seenSet = seenFromPreviousEditions(loadSeen(), editionId, date, config.settings?.dedupeDays || 7);
   removeSeen(news.sections, seenSet);
   for (const sec of news.sections) {
     sec.items = sec.items.slice(0, sec.pool || config.settings?.poolPerSection || 10);
@@ -172,6 +194,9 @@ async function main() {
   if (!news.stats.assigned) warnings.push("Nessuna notizia raccolta: controlla la connessione o le fonti.");
 
   const data = {
+    editionId,
+    slot,
+    slotLabel,
     date,
     dateLong,
     dateShort: dateShortIt(now),
@@ -192,10 +217,6 @@ async function main() {
   const count = sections.reduce((n, s) => n + s.items.length, 0);
   console.log(`\n→ Edizione pronta: ${count} voci`);
 
-  // Manda Telegram PRIMA di scrivere i file: se l'invio fallisce il workflow
-  // esce con errore e il prossimo cron riprova (nessun data/YYYY-MM-DD.json =
-  // nessun "già fatto"). Se l'invio riesce ma la scrittura fallisce, al retry
-  // può arrivare un doppio messaggio: meglio un doppio che nessuna notifica.
   if (!noNotify && process.env.TELEGRAM_TOKEN && process.env.TELEGRAM_CHAT_ID) {
     const html = buildMessage(data, { siteUrl, userName });
     await sendTelegram({
@@ -209,12 +230,12 @@ async function main() {
   }
 
   fs.mkdirSync(DATA_DIR, { recursive: true });
-  fs.writeFileSync(path.join(DATA_DIR, `${date}.json`), JSON.stringify(data, null, 2));
+  fs.writeFileSync(path.join(DATA_DIR, `${editionId}.json`), JSON.stringify(data, null, 2));
   saveSeen(loadSeen(), data, config.settings?.dedupeDays || 7);
 
   const editions = readEditions();
   writePublic(editions, siteUrl, config.utilityLinks || []);
-  console.log(`   Archivio: ${editions.length} giorni`);
+  console.log(`   Archivio: ${editions.length} edizioni`);
   console.log(`   ${path.relative(ROOT, PUBLIC_DIR)}/index.html`);
   if (warnings.length) console.log(`   ⚠ ${warnings.join(" | ")}`);
 

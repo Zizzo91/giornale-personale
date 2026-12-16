@@ -1,35 +1,15 @@
 #!/usr/bin/env node
-// Orologio del giornale: fa uscire l'edizione alle 07:25 di Roma.
+// Orologio del giornale: due edizioni al giorno in ora di Roma.
+//   - Mattina: target 07:30 (finestra 07:15–18:59) -> data/YYYY-MM-DD-mattina.json
+//   - Sera:    target 19:30 (finestra 19:15–23:59) -> data/YYYY-MM-DD-sera.json
 //
-// GitHub esegue i cron `schedule` con ritardi imprevedibili (sul nostro repo
-// anche 12-16h). Per questo il workflow gira spesso (ogni 30 min): ogni run
-// controlla l'ora reale di Roma e decide.
-//   - dentro la finestra del mattino e nessuna edizione -> plan=run
-//   - altrimenti -> plan=skip
-// Niente attese, niente catene: un run veloce che esce subito. Il check su
-// data/YYYY-MM-DD.json evita doppi invii.
-//
-// Solo selettore: non tocca i dati. Testabile a freddo con GIORNALE_NOW.
+// Finestre ampie per assorbire eventuali ritardi del cron di GitHub Actions.
+// In modalità manuale (`workflow_dispatch`) pubblica sempre lo slot corrente.
 
 import fs from "node:fs";
 import path from "node:path";
 
 const ROME = "Europe/Rome";
-
-function parseHHMM(value) {
-  const m = /^(\d{1,2}):(\d{2})$/.exec(String(value ?? "").trim());
-  if (!m) return null;
-  const h = Number(m[1]);
-  const mi = Number(m[2]);
-  if (h > 23 || mi > 59) return null;
-  return { h, m: mi };
-}
-
-// Quando deve uscire l'edizione (override solo per i test).
-const TARGET = parseHHMM(process.env.GIORNALE_TARGET) ?? { h: 7, m: 25 };
-// Finestra di pubblicazione: 07:15–12:30 ora Roma.
-// Larga apposta: i cron GitHub possono arrivare in ritardo.
-const WINDOW = { before: 10 * 60000, after: 305 * 60000 };
 
 const formatter = new Intl.DateTimeFormat("en-CA", {
   timeZone: ROME,
@@ -56,60 +36,82 @@ function romeParts(ms) {
   };
 }
 
-// Ora di Roma "letta" come se fosse UTC: serve per ricavare l'offset reale.
-function romeWallMs(ms) {
-  const p = romeParts(ms);
-  return Date.UTC(p.y, p.mo - 1, p.d, p.h, p.mi, p.s);
-}
-
-function offsetAt(ms) {
-  return romeWallMs(ms) - ms;
-}
-
-// Istante (epoch) di una certa ora di Roma, ora legale inclusa.
-function romeInstant(y, mo, d, h, mi) {
-  const wall = Date.UTC(y, mo - 1, d, h, mi, 0, 0);
-  return wall - offsetAt(wall - offsetAt(wall));
-}
-
 const pad = (n) => String(n).padStart(2, "0");
 
-function clock(ms) {
-  const p = romeParts(ms);
-  return `${pad(p.h)}:${pad(p.mi)}`;
+function editionExists(dataDir, dateStr, slot) {
+  if (fs.existsSync(path.join(dataDir, `${dateStr}-${slot}.json`))) return true;
+  if (slot === "mattina" && fs.existsSync(path.join(dataDir, `${dateStr}.json`))) return true;
+  return false;
 }
 
 function decide(now) {
   const p = romeParts(now);
   const dateStr = `${p.y}-${pad(p.mo)}-${pad(p.d)}`;
-  const today = { y: p.y, mo: p.mo, d: p.d };
+  const mins = p.h * 60 + p.mi;
   const dataDir = process.env.GIORNALE_DATA_DIR ?? "data";
   const manual = process.env.GIORNALE_MODE === "manual";
-  const at = `Roma ${clock(now)}`;
+  const at = `Roma ${pad(p.h)}:${pad(p.mi)}`;
 
-  const targetToday = romeInstant(today.y, today.mo, today.d, TARGET.h, TARGET.m);
-  const windowStart = targetToday - WINDOW.before;
-  const windowEnd = targetToday + WINDOW.after;
-  const existsToday = fs.existsSync(path.join(dataDir, `${dateStr}.json`));
+  const currentSlot = mins >= 19 * 60 ? "sera" : "mattina";
+  const currentEditionId = `${dateStr}-${currentSlot}`;
 
   if (manual) {
-    if (existsToday) return { plan: "skip", dateStr, message: `${at}: avvio manuale, ma ${dateStr} è già uscita; salto per non inviare doppioni.` };
-    return { plan: "run", dateStr, message: `${at}: avvio manuale, pubblico subito.` };
+    return {
+      plan: "run",
+      dateStr,
+      slot: currentSlot,
+      editionId: currentEditionId,
+      message: `${at}: avvio manuale, genero l'edizione ${currentEditionId}.`,
+    };
   }
 
-  if (existsToday) {
-    return { plan: "skip", dateStr, message: `${at}: edizione ${dateStr} già presente, niente da fare.` };
+  // Finestra mattina: 07:15 (435) – 18:59 (1139)
+  if (mins >= 7 * 60 + 15 && mins < 19 * 60) {
+    if (editionExists(dataDir, dateStr, "mattina")) {
+      return {
+        plan: "skip",
+        dateStr,
+        slot: "mattina",
+        editionId: `${dateStr}-mattina`,
+        message: `${at}: edizione del mattino (${dateStr}) già pubblicata.`,
+      };
+    }
+    return {
+      plan: "run",
+      dateStr,
+      slot: "mattina",
+      editionId: `${dateStr}-mattina`,
+      message: `${at}: finestra del mattino (07:30), pubblico l'edizione.`,
+    };
   }
 
-  if (now >= windowStart && now <= windowEnd) {
-    return { plan: "run", dateStr, message: `${at}: sono nella finestra del mattino, pubblico.` };
+  // Finestra sera: 19:15 (1155) – 23:59 (1439)
+  if (mins >= 19 * 60 + 15) {
+    if (editionExists(dataDir, dateStr, "sera")) {
+      return {
+        plan: "skip",
+        dateStr,
+        slot: "sera",
+        editionId: `${dateStr}-sera`,
+        message: `${at}: edizione della sera (${dateStr}) già pubblicata.`,
+      };
+    }
+    return {
+      plan: "run",
+      dateStr,
+      slot: "sera",
+      editionId: `${dateStr}-sera`,
+      message: `${at}: finestra della sera (19:30), pubblico l'edizione.`,
+    };
   }
 
-  if (now < windowStart) {
-    return { plan: "skip", dateStr, message: `${at}: troppo presto (finestra dalle 07:15 Roma). Riprovo al prossimo cron.` };
-  }
-
-  return { plan: "skip", dateStr, message: `${at}: finestra del mattino già passata per oggi. Riprovo domani.` };
+  return {
+    plan: "skip",
+    dateStr,
+    slot: currentSlot,
+    editionId: currentEditionId,
+    message: `${at}: fuori dalle finestre di pubblicazione (07:15 e 19:15 Roma).`,
+  };
 }
 
 function main() {
@@ -120,7 +122,13 @@ function main() {
   const now = frozen ?? Date.now();
   const decision = decide(now);
 
-  const outputs = { plan: decision.plan, date: decision.dateStr, message: decision.message };
+  const outputs = {
+    plan: decision.plan,
+    date: decision.dateStr,
+    slot: decision.slot,
+    edition_id: decision.editionId,
+    message: decision.message,
+  };
   for (const [k, v] of Object.entries(outputs)) console.log(`[orologio] ${k}: ${v}`);
   console.log(`::notice::${decision.message}`);
   if (process.env.GITHUB_OUTPUT) {

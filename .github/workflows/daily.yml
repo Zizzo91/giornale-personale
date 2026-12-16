@@ -1,11 +1,9 @@
 name: Giornale personale
 
 on:
-  # GitHub esegue i cron `schedule` con ritardi imprevedibili (sul nostro repo
-  # anche 12-16h). Per questo il cron è frequente (ogni 30 min): ogni run
-  # controlla l'ora reale di Roma. `src/schedule.js` pubblica solo nella
-  # finestra del mattino (07:15–12:30 Roma) e solo se l'edizione del giorno
-  # non esiste ancora (data/YYYY-MM-DD.json). Niente attese, niente catene.
+  # Cron ogni 30 min: `src/schedule.js` controlla l'ora reale di Roma e pubblica
+  # due edizioni al giorno: Mattina (dalle 07:15, target 07:30) e Sera (dalle 19:15,
+  # target 19:30), controllando data/YYYY-MM-DD-mattina.json e -sera.json.
   schedule:
     - cron: "10,40 * * * *"
   workflow_dispatch:
@@ -35,7 +33,7 @@ jobs:
           node-version: "20"
           cache: "npm"
 
-      - name: Orologio di Roma (07:25)
+      - name: Orologio di Roma (07:30 e 19:30)
         id: clock
         run: node src/schedule.js
 
@@ -46,6 +44,7 @@ jobs:
       - name: Genera l'edizione
         if: steps.clock.outputs.plan == 'run'
         env:
+          GIORNALE_SLOT: ${{ steps.clock.outputs.slot }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
@@ -63,7 +62,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           if ! git diff --cached --quiet; then
-            git commit -m "edizione $(TZ=Europe/Rome date +%F)"
+            git commit -m "edizione ${{ steps.clock.outputs.edition_id }}"
             git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
             git push
           else

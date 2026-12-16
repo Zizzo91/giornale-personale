@@ -36,11 +36,12 @@ function cap(s = "") {
 }
 
 export function buildMessage(data, { siteUrl = "", userName = "Simone" } = {}) {
+  const isEvening = data.slot === "sera";
+  const greeting = isEvening ? `🌙 <b>Buonasera ${escapeHtml(userName)}</b>` : `☕ <b>Buongiorno ${escapeHtml(userName)}</b>`;
+  const slotTag = isEvening ? "Edizione della Sera" : "Edizione del Mattino";
   const lines = [];
   lines.push(
-    `☕ <b>Buongiorno ${escapeHtml(userName)}</b> — ${escapeHtml(
-      cap(data.dateShort || data.dateLong)
-    )}`
+    `${greeting} — ${escapeHtml(cap(data.dateShort || data.dateLong))} (${slotTag})`
   );
 
   const w = data.weather;
@@ -72,10 +73,11 @@ export function buildMessage(data, { siteUrl = "", userName = "Simone" } = {}) {
     lines.push(data.tl_dr.slice(0, 5).map((t, i) => `${i + 1}. ${escapeHtml(t)}`).join("\n"));
   }
 
-  const link = siteUrl ? `${siteUrl}${data.date}.html` : "";
+  const slug = data.editionId || data.date;
+  const link = siteUrl ? `${siteUrl}${slug}.html` : "";
   if (link) {
     lines.push("");
-    lines.push(`👉 <a href="${escapeHtml(link)}">Edizione completa</a>`);
+    lines.push(`👉 <a href="${escapeHtml(link)}">Sfoglia l'edizione completa</a>`);
   }
 
   let msg = lines.join("\n");
