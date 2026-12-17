@@ -1,0 +1,635 @@
+{
+  "editionId": "2026-12-17-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-17",
+  "dateLong": "Giovedì 17 dicembre",
+  "dateShort": "gio 17 dic",
+  "generatedAt": "2026-12-17T10:29:57.944Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 6.5,
+    "feels": 4.9,
+    "min": 5.6,
+    "max": 7.8,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 42237,
+        "change": 3.467912162180679,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,2.7 L11.1,3.5 L15.7,2.5 L20.3,2.7 L24.9,2.4 L29.4,3.3 L34.0,11.7 L38.6,22.7 L43.1,26.0 L47.7,21.1 L52.3,20.0 L56.9,20.1 L61.4,15.8 L66.0,20.0 L70.6,20.1 L75.1,19.1 L79.7,19.2 L84.3,21.6 L88.9,23.9 L93.4,23.7 L98.0,21.9"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 126.34,
+        "change": 1.96,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-17"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 713.14,
+        "change": 2.16,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-17"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1437,
+        "change": 3.31,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-17"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: Cadice - Sporting Gijón",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:00",
+        "event": "Sedicesimi: FC Andorra - Tenerife",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "2026-12-17T21:00:00+01:00",
+        "event": "Atalanta – Mjallby AIF",
+        "league": "UEFA Europa Conference League",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "2026-12-17T21:00:00+01:00",
+        "event": "Inter Club d'Escaldes – Aarhus",
+        "league": "UEFA Europa Conference League",
+        "channel": "Sky Sport",
+        "certainty": "media",
+        "channelSource": "diritti TV"
+      },
+      {
+        "time": "21:00",
+        "event": "Panathinaikos – Brighton",
+        "league": "Conference League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Sedicesimi: Real Avila - Real Madrid",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Sedicesimi: Granada - Athletic Bilbao",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "20:00",
+        "event": "Nanterre 92 vs. Le Mans",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "2c953105",
+    "title": "A Monza e Brianza salgono gli stipendi ma (unica provincia in Lombardia) cala il potere d'acquisto",
+    "url": "https://www.monzatoday.it/economia/calo-potere-acquisto-monza-brianza.html",
+    "source": "MonzaToday",
+    "time": "2026-12-16T22:47:00.000Z",
+    "summary": "Monza e Brianza risulta l'unica provincia lombarda a registrare una perdita del potere d'acquisto nonostante la crescita delle retribuzioni.",
+    "why": "Impatto diretto sul costo della vita e sui redditi personali in provincia.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Monza e Brianza registra una crescita degli stipendi medi ma cala il potere d'acquisto nel 2025.",
+    "A Lissone il settore giovanile festeggia il Natale con un evento speciale all'UCI Cinemas.",
+    "Borsa di Milano positiva nel giorno della Bce, con forte spinta del settore tecnologico.",
+    "Bando STEP Lombardia 2: fino a 5 milioni di euro per le imprese su tecnologie avanzate.",
+    "L'occupazione in Italia cresce dello 0,9% con segnali positivi nel Nord Est."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Pro campione d’inverno. A Lissone adesso si sogna. La Promozione nel mirino",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/pro-campione-dinverno-a-lissone-484d6de9",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-17T07:12:38.000Z",
+          "summary": "La squadra di calcio di Lissone chiude il girone d'andata al primo posto in Promozione, puntando al salto di categoria.",
+          "why": "Segna l'andamento della squadra locale. Nessuna azione immediata richiesta se non seguire il campionato."
+        },
+        {
+          "title": "LA MAGIA DI STARE INSIEME: IL NATALE DEL SETTORE GIOVANILE ALL’UCI CINEMAS LISSONE",
+          "url": "https://www.acmonza.com/it/news/acmonza-settoregiovanile-natale-storiebiancorosse-20261216/",
+          "source": "Associazione Calcio Monza",
+          "time": "2026-12-15T16:00:00.000Z",
+          "summary": "Il settore giovanile di Lissone celebra la festa di Natale presso l'UCI Cinemas cittadino.",
+          "why": "Riguarda gli eventi della comunità locale a Lissone."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lissone, scambio sospetto davanti a un carabiniere, scatta l’arresto",
+          "url": "https://www.ilnotiziario.net/lissone-scambio-sospetto-davanti-a-un-carabiniere-scatta-larresto/",
+          "source": "Il Notiziario",
+          "time": "2026-12-16T23:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "A Monza e Brianza salgono gli stipendi ma (unica provincia in Lombardia) cala il potere d'acquisto",
+          "url": "https://www.monzatoday.it/economia/calo-potere-acquisto-monza-brianza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-16T22:47:00.000Z",
+          "summary": "Monza e Brianza risulta l'unica provincia lombarda a registrare una perdita del potere d'acquisto nonostante la crescita delle retribuzioni.",
+          "why": "Impatto diretto sul costo della vita e sui redditi personali in provincia."
+        },
+        {
+          "title": "\"Il tuo Comune chiede un immediato contatto per questioni amministrative\", il falso sms truffa che sta imperversando a Monza",
+          "url": "https://www.monzatoday.it/attualita/nuova-truffa-sms-comune-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-16T22:20:00.000Z",
+          "summary": "Circola un falso SMS truffa che invita i cittadini di Monza a contattare urgentemente il Comune per questioni amministrative.",
+          "why": "Allerta sicurezza contro i tentativi di phishing locale: non chiamare i numeri indicati nel messaggio."
+        },
+        {
+          "title": "Monza, spray al peperoncino a scuola: panico tra gli studenti dell’International School",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/spray-peperoncino-scuola-d6eadd23",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-17T10:22:41.000Z",
+          "summary": "Momenti di panico all'International School di Monza per l'uso di spray al peperoncino in classe, con conseguenze lievi.",
+          "why": "Cronaca scolastica cittadina."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Corsa all’ultimo coperto. Natale con i tuoi... anche al ristorante",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/corsa-allultimo-coperto-natale-con-d340fa92",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-17T06:02:33.000Z"
+        },
+        {
+          "title": "Monza ai vertici di Assofarm. Potenza nella giunta nazionale",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/monza-ai-vertici-di-assofarm-79876690",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-17T05:30:30.000Z"
+        },
+        {
+          "title": "\"Io non ho paura\". BumBum Rossi parte a caccia del Mediterraneo. Monza lo spinge",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/io-non-ho-paura-bumbum-6c367cf7",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-17T04:36:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Bando STEP Lombardia 2: fino a 5 milioni tra fondo perduto e prestito a tasso zero per le imprese su tecnologie strategiche",
+          "url": "https://www.money.it/bando-step-lombardia-2-fino-a-5-milioni-tra-fondo-perduto-e-prestito-a-tasso-zero-per-i-partenariati-di-imprese",
+          "source": "Money.it",
+          "time": "2026-12-16T04:38:00.000Z",
+          "summary": "Regione Lombardia prepara la seconda edizione del bando STEP per partenariati di imprese su tecnologie digitali avanzate e biotecnologie: dotazione da 25,4 milioni, agevolazione mista fino a 5 milioni ...",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Bonus, fino a 3.600 euro: quanto spetta in base all’ISEE",
+          "url": "https://www.okvaldisieve.it/articolo/bonus-asilo-nido-2026-isee-valdisieve_251960/",
+          "source": "okvaldisieve",
+          "time": "2026-12-16T00:30:00.000Z"
+        },
+        {
+          "title": "Asilo nido, rette da 75 a 327 euro al mese: perché il Comune punta sul bonus INPS",
+          "url": "https://www.giornalelavoce.it/news/attualita/767062/asilo-nido-rette-da-75-a-327-euro-al-mese-perche-il-comune-punta-sul-bonus-inps.html",
+          "source": "Giornale La Voce",
+          "time": "2026-12-15T08:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Occupazione, +0,9% Italia con +0,4% in UE. Traina (+2,0%) Nord Est, maggiore dinamismo di donne e stranieri",
+          "url": "https://www.confartigianato.it/2026/12/occupazione-09-italia-con-04-in-ue-traina-20-nord-est-maggiore-dinamismo-di-donne-e-stranieri/",
+          "source": "confartigianato",
+          "time": "2026-12-16T03:14:00.000Z",
+          "summary": "L'occupazione in Italia segna un incremento dello 0,9% trainata dal Nord Est e da una maggiore dinamicità di donne e stranieri.",
+          "why": "Offre una panoramica concreta sull'andamento del mercato del lavoro nella propria area geografica."
+        },
+        {
+          "title": "Barbo (Amazon), audit superato su equilibrio vita-lavoro riconosce gli sforzi fatti",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/barbo-amazon-audit-superato-su-equilibrio-vita-lavoro-riconosce-gli-sforzi_bc660674-fe51-4669-81ed-105c8441242d.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-17T08:33:56.000Z",
+          "summary": "L'ad, 'un percorso strutturato, che vogliamo continuare ad arricchire nel tempo'",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "L'Ue estende alla siderurgia le norme su aiuti di Stato per i salvataggi",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lue-estende-alla-siderurgia-le-norme-su-aiuti-di-stato-per-i-salvataggi_80e4f7fd-e582-4678-88dd-b9709c734622.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T14:04:00.000Z"
+        },
+        {
+          "title": "Autostrade dello Stato, droni e sensori Ia per più sicurezza in strade e cantieri",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/autostrade-dello-stato-droni-e-sensori-ia-per-piu-sicurezza-in-strade-e-cantieri_297498c4-d22a-4929-a5ad-23cc34be9ab3.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T13:16:27.000Z"
+        },
+        {
+          "title": "Imprese e sindacati firmano l'accordo su rappresentanza e contratti",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/imprese-e-sindacati-firmano-laccordo-su-rappresentanza-e-contratti_723eeca7-532b-41f8-8a44-81e74a01df22.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-16T11:47:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Ciclone sulla Calabria, attese piogge intense, vento forte e neve in montagna",
+          "url": "https://www.zoom24.it/news/169739193862/calabria-attese-piogge-intense-vento-forte-neve-montagna",
+          "source": "Zoom24",
+          "time": "2026-12-17T10:13:05.000Z",
+          "summary": "Le previsioni meteo segnalano l'arrivo di un ciclone in Calabria con piogge intense, forti venti e neve in montagna per le festività.",
+          "why": "Utile per chi ha legami o previsioni di viaggio a Pizzo e in Calabria."
+        },
+        {
+          "title": "Dal Vibonese ai test di Formula 4: a 15 anni è già tra i più veloci d'Italia",
+          "url": "https://www.zoom24.it/news/178329128454/vibonese-test-formula-15-anni-veloci-italia",
+          "source": "Zoom24",
+          "time": "2026-12-17T08:24:20.000Z",
+          "summary": "Il quindicenne originario del Vibonese Antonio Cocchianella è già tra i piloti più veloci d'Italia nei test di Formula 4.",
+          "why": "Notizia sportiva di interesse locale legata al territorio di origine."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Codeway Expo a Lamezia Terme: «Una Calabria protagonista. Basta piangersi addosso»",
+          "url": "https://www.quotidianodelsud.it/calabria/catanzaro/cronache/regionale/2026/12/17/codeway-expo-a-lamezia-terme-una-calabria-protagonista-basta-piangersi-addosso",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-17T10:00:07.000Z"
+        },
+        {
+          "title": "Una croce pettorale per Papa Leone XIV realizzata da Michele Affidato – VIDEO",
+          "url": "https://www.corrieredellacalabria.it/2026/12/17/una-croce-pettorale-per-papa-leone-xiv-realizzata-da-michele-affidato-video/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-17T09:49:30.000Z"
+        },
+        {
+          "title": "Conte incalza Schlein, il campo largo cerca un’intesa",
+          "url": "https://www.corrieredellacalabria.it/2026/12/17/conte-incalza-schlein-il-campo-largo-cerca-unintesa/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-17T09:17:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Questa miniserie thriller di Netflix dura appena 6 episodi e ha uno dei finali più sconvolgenti di sempre",
+          "url": "https://www.bestmovie.it/news/questa-miniserie-thriller-di-netflix-dura-appena-6-episodi-e-ha-uno-dei-finali-piu-sconvolgenti-di-sempre/984702/",
+          "source": "Bestmovie",
+          "time": "2026-12-17T10:22:19.000Z",
+          "summary": "Una nuova miniserie thriller di sei episodi debutta su Netflix con un finale particolarmente inatteso.",
+          "why": "Segnalazione di una nuova uscita streaming per il tempo libero."
+        },
+        {
+          "title": "Il Dunesday è iniziato! E Avengers: Doomsday ha già fatto travolto il botteghino",
+          "url": "https://www.bestmovie.it/news/il-dunesday-e-iniziato-e-avengers-doomsday-ha-gia-fatto-travolto-il-botteghino/984672/",
+          "source": "Bestmovie",
+          "time": "2026-12-17T08:03:36.000Z",
+          "summary": "Ottimo esordio al botteghino italiano per il kolossal Avengers: Doomsday nella prima giornata di programmazione.",
+          "why": "Aggiornamento sulle principali uscite cinematografiche in sala."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "No, Avengers: Doomsday non è affatto un film rassicurante",
+          "url": "https://movieplayer.it/articoli/avengers-doomsday-film-spiegazione-presente-ispirazioni_38344/",
+          "source": "Movieplayer",
+          "time": "2026-12-17T09:40:00.000Z"
+        },
+        {
+          "title": "Samira Lui presenterà un grande evento tv, ma senza Gerry Scotti: orari, ospiti e cosa sappiamo",
+          "url": "https://www.badtaste.it/articoli/samira-lui-presentera-un-grande-evento-tv-ma-senza-gerry-scotti-orari-ospiti-e-cosa-sappiamo",
+          "source": "BadTaste",
+          "time": "2026-12-17T09:27:54.000Z"
+        },
+        {
+          "title": "Dune – Parte tre, Anya Taylor-Joy ci racconta la sua Alia: «È regale e selvatica, terrificante e potente»",
+          "url": "https://www.bestmovie.it/news/dune-parte-tre-anya-taylor-joy-ci-racconta-la-sua-alia-e-regale-e-selvatica-terrificante-e-potente/984675/",
+          "source": "Bestmovie",
+          "time": "2026-12-17T09:05:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Atalanta-Mjallby, oggi in Conference League: orario, probabili formazioni e dove vederla in tv",
+          "url": "https://www.msn.com/it-it/notizie/other/atalanta-mjallby-oggi-in-conference-league-orario-probabili-formazioni-e-dove-vederla-in-tv/ar-AA2jK93f",
+          "source": "LaPresse",
+          "time": "2026-12-16T23:45:00.000Z",
+          "summary": "L'Atalanta affronta il Mjallby in Conference League: l'articolo analizza l'orario, le probabili formazioni e dove vederla in tv.",
+          "why": "Tratta la partita dell'Atalanta in Europa."
+        },
+        {
+          "title": "Reggina: chiudere il 2026 con un bel regalo. Corti in difesa, nuove soluzioni in attacco",
+          "url": "https://www.citynow.it/reggina-gela-regalo-tifosi-formazione/",
+          "source": "CityNow",
+          "time": "2026-12-17T01:57:00.000Z",
+          "summary": "La Reggina si prepara all'ultimo impegno del 2026 e del girone di andata, in programma domenica 20 dicembre alle 14:30.",
+          "why": "Notizia ufficiale sulla Reggina."
+        },
+        {
+          "title": "La Fiorentina passa ai rigori, in Coppa Italia altra delusione per il Napoli",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_d437b511-02cd-4f26-aaa1-c42c14db94a5.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-17T07:01:23.000Z",
+          "summary": "La Fiorentina passa ai rigori in Coppa Italia, mentre per il Napoli arriva un'altra delusione dopo l'1-1 dei tempi regolamentari.",
+          "why": "Risultati ufficiali della Coppa Italia."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Abodi 'il calcio un motore, dobbiamo lavorare meglio e di più'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/abodi-il-calcio-un-motore-dobbiamo-lavorare-meglio-e-di-piu_35f6a8c0-9392-45f7-9a64-59c6bae77ed1.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-17T10:00:49.000Z"
+        },
+        {
+          "title": "McTominay si scusa per la rissa con Viery, \"poco professionale\"",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/mctominay-si-scusa-per-la-rissa-con-viery-poco-professionale_b8b6f158-a217-4383-8625-964af055c4e1.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-17T09:55:54.000Z"
+        },
+        {
+          "title": "Non solo il derby di Roma: su DAZN un’altra partita di Serie A in chiaro nel weekend",
+          "url": "https://www.calcioefinanza.it/2026/12/17/milan-como-in-chiaro-serie-a-dazn/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-17T09:45:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Autosport magazine: F1 season review and Top 50 drivers of 2026",
+          "url": "https://www.autosport.com/general/news/autosport-magazine-f1-season-review-and-top-50-drivers-of-2026/10883416/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-17T09:53:11.000Z",
+          "summary": "Autosport pubblica la consueta rassegna della stagione di Formula 1 e la classifica dei Top 50 driver del 2026.",
+          "why": "Approfondimento ufficiale sulla stagione F1 2026."
+        },
+        {
+          "title": "AMG unveils 2027 driver line-up as two DTM drivers extend deals",
+          "url": "https://www.motorsport.com/dtm/news/amg-unveils-2027-driver-line-up-as-two-dtm-drivers-extend-deals/10883412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-17T09:49:02.000Z",
+          "summary": "Mercedes-AMG has presented its driver line-up for the 2027 season: the roster comprises the same 13 drivers from nine different nations that Mercedes-AMG already made available to the teams the previous year. But that…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "The story behind a Red Bull junior's eye-catching test in Japan",
+          "url": "https://www.motorsport.com/super-formula/news/the-story-behind-a-red-bull-juniors-eye-catching-test-in-japan/10883366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-17T09:16:29.000Z"
+        },
+        {
+          "title": "How we decide Autosport’s Top 50 drivers of the year",
+          "url": "https://www.autosport.com/general/news/how-we-decide-autosports-top-50-drivers-of-the-year/10558698/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-17T09:05:31.000Z"
+        },
+        {
+          "title": "\"Never take this for granted,\" says Heinrich after standout season",
+          "url": "https://www.motorsport.com/imsa/news/never-take-this-for-granted-says-heinrich-after-standout-season/10883356/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-17T08:40:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Borse, Europa positiva nel giorno della Bce. A Milano scatta il tech",
+          "url": "https://www.ilsole24ore.com/art/borse-asia-positiva-il-rally-tech-wall-street-petrolio-rialzo-AJiQqfoC",
+          "source": "Il Sole 24 Ore — Finanza",
+          "time": "2026-12-17T06:36:00.000Z",
+          "summary": "Le borse europee chiudono in territorio positivo nel giorno della Bce, sostenute dai titoli tecnologici e dai chip.",
+          "why": "Offre una panoramica immediata sull'andamento dei mercati finanziari."
+        },
+        {
+          "title": "L’ottimismo sull’AI rilancia i titoli; Micron in rapporto - cosa muove i mercati",
+          "url": "https://it.investing.com/news/economy-news/lottimismo-sullia-spinge-i-mercati-micron-in-attesa-di-risultati-3692451",
+          "source": "Investing.com Italia",
+          "time": "2026-12-17T09:09:40.000Z",
+          "summary": "L'ottimismo legato all'intelligenza artificiale spinge al rialzo i titoli tecnologici e i semiconduttori.",
+          "why": "Fornisce indicazioni sui settori chiave che muovono i mercati globali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+          "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+          "source": "The Block",
+          "time": "2026-12-17T09:56:37.000Z"
+        },
+        {
+          "title": "SOLO per poco PREZZO SHOCK! InvestingPro a 1,83€ a settimana (anche da APP)",
+          "url": "https://it.investing.com/news/most-popular-news/mai-piu-cosi-basso---investingpro-a-183-settimana-prima-che-scada-anche-app-3689154",
+          "source": "Investing.com Italia",
+          "time": "2026-12-17T08:44:23.000Z"
+        },
+        {
+          "title": "Sei pronto per il 2027? InvestingPro a 1,83€ a settimana, scade oggi",
+          "url": "https://it.investing.com/news/general-news/sblocca-i-profitti-del-2027-investingpro-a-183-eurosettimana-in-scadenza-3689951",
+          "source": "Investing.com Italia",
+          "time": "2026-12-17T08:40:50.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo del 3,47%. I dati mostrano che i possessori di Bitcoin stanno riducendo l'esposizione quantistica, con una flessione dell'offerta esposta di 919.000 BTC.",
+    "etf": "In rialzo dell'1,96% nella seduta. L'Europa chiude positiva nel giorno della BCE, spinta dai guadagni dei produttori di chip e dall'ottimismo sull'intelligenza artificiale.",
+    "perSymbol": {
+      "BTC": "In rialzo del 3,47%. I dati mostrano che i possessori di Bitcoin stanno riducendo l'esposizione quantistica, con una flessione dell'offerta esposta di 919.000 BTC.",
+      "SWDA": "In rialzo dell'1,96% nella seduta. L'Europa chiude positiva nel giorno della BCE, spinta dai guadagni dei produttori di chip e dall'ottimismo sull'intelligenza artificiale.",
+      "CSPX": "In rialzo del 2,16% nella seduta. I mercati beneficiano dell'ottimismo diffuso sui titoli legati all'intelligenza artificiale e del clima positivo globale.",
+      "CNDX": "In rialzo del 3,31% nella seduta. Il comparto tecnologico accelera grazie all'ottimismo sull'IA, trainato dalle performance dei produttori di chip e dai forti investimenti del settore."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "5 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 62,
+    "sourcesFail": 5,
+    "fetched": 1170,
+    "assigned": 325,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Wall Street Italia",
+        "error": "This operation was aborted"
+      }
+    ]
+  }
+}
