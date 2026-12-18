@@ -1,0 +1,621 @@
+{
+  "editionId": "2026-12-18-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-18",
+  "dateLong": "Venerdì 18 dicembre",
+  "dateShort": "ven 18 dic",
+  "generatedAt": "2026-12-18T18:22:45.243Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 6.3,
+    "feels": 4.7,
+    "min": 6,
+    "max": 7.3,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "rovesci"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 42886,
+        "change": -0.7439304540232172,
+        "currency": "EUR",
+        "spark": "M2.0,2.3 L6.6,3.1 L11.1,2.1 L15.7,2.3 L20.3,2.0 L24.9,3.0 L29.4,11.5 L34.0,22.6 L38.6,26.0 L43.1,21.0 L47.7,19.9 L52.3,20.0 L56.9,15.6 L61.4,19.9 L66.0,20.0 L70.6,19.0 L75.1,19.1 L79.7,21.6 L84.3,23.8 L88.9,23.7 L93.4,22.9 L98.0,21.3"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.12,
+        "change": 1.94,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 738.47,
+        "change": 2.19,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1490.1,
+        "change": 1.98,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "12:15",
+        "event": "Serie A Women Athora",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:25",
+        "event": "Frosinone - Lazio",
+        "league": "Serie A",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:30",
+        "event": "Eintracht Francoforte - Friburgo",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:20",
+        "event": "Team Altamura Salernitana",
+        "league": "Serie C",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:20",
+        "event": "Serie C",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Sky Friday Night…",
+        "league": "",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Hellas Verona - Cremonese",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "981aa28b",
+    "title": "Flowais dal 1° gennaio 2027: come cambia il rimborso pedaggi",
+    "url": "https://www.sbircialanotizia.it/articoli/2026/12/18/flowais-rimborsi-pedaggi-autostrade-2027-cantieri-soglie-d9m4p/",
+    "source": "Sbircia la Notizia Magazine",
+    "time": "2026-12-18T09:33:00.000Z",
+    "summary": "Dal 1° gennaio 2027 debutta la piattaforma Flowais per la gestione centralizzata delle informazioni e dei rimborsi autostradali.",
+    "why": "Direttamente collegato al settore concessionarie autostradali. Segna la nuova procedura ufficiale per i rimborsi.",
+    "section": "Lavoro e CCNL",
+    "sectionId": "lavoro"
+  },
+  "tl_dr": [
+    "Dal 1° gennaio 2027 debutta Flowais, la nuova piattaforma per gestire i rimborsi dei pedaggi autostradali.",
+    "A Lissone e Monza traffico in tilt per il test sul nuovo autovelox nei pressi dell'ospedale San Gerardo.",
+    "Fino a fine anno è possibile richiedere il bonus asilo nido INPS e altri contributi in scadenza.",
+    "Wall Street apre contrastata dopo la guidance di Micron che mette sotto pressione il settore tech.",
+    "A Natale arrivano in sala le nuove commedie italiane tra cui il nuovo capitolo della saga di Siani e Bisio."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Test sul nuovo autovelox: mattina di passione nella zona del San Gerardo",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/test-sul-nuovo-autovelox-una-fd98c710",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-18T05:41:21.000Z",
+          "summary": "Mattinata di disagi al traffico tra Monza e Lissone per un test sul nuovo autovelox vicino all'ospedale San Gerardo.",
+          "why": "Interessa la viabilità quotidiana tra Lissone e Monza. Controlla eventuali deviazioni sul percorso."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Dalle telecamere alle sale operative: così Monza vuole mettere in rete cinque Polizie Locali",
+          "url": "https://www.mbnews.it/2026/12/sicurezza-brianza-monza-collega-le-centrali-di-polizia-locale-il-progetto/",
+          "source": "MBNews",
+          "time": "2026-12-18T05:14:00.000Z",
+          "summary": "Un progetto finanziato dal ministero unisce cinque Polizie Locali in Brianza tramite sale operative e telecamere.",
+          "why": "Riguarda la sicurezza e il controllo del territorio in cui vivi. Utile sapere come cambia la gestione locale."
+        },
+        {
+          "title": "A Monza la palestra della scuola Leonardo da Vinci a Monza ha cambiato faccia",
+          "url": "https://www.mbnews.it/2026/12/a-monza-la-palestra-della-scuola-leonardo-da-vinci-a-monza-ha-cambiato-faccia/",
+          "source": "MBNews",
+          "time": "2026-12-18T01:58:00.000Z",
+          "summary": "Investiti oltre un milione di euro per ristrutturare e rendere più efficiente la palestra della scuola Leonardo da Vinci.",
+          "why": "Interessa le strutture pubbliche cittadine e le società sportive del territorio monzese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Monza, Juric: \"Varela? Tanti fanno sei mesi e poi vanno via, ma con lui non accadrà\"",
+          "url": "https://www.msn.com/it-it/sport/calcio/monza-juric-varela-tanti-fanno-sei-mesi-e-poi-vanno-via-ma-con-lui-non-accadr%C3%A0/ar-AA2jSaAt",
+          "source": "Calciomercato",
+          "time": "2026-12-18T07:53:14.000Z"
+        },
+        {
+          "title": "\"Fuori dalle palle\": a Monza la festa di Natale diventa anticapitalista",
+          "url": "https://www.monzatoday.it/attualita/festa-natale-anticapitalista-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-18T07:33:00.000Z"
+        },
+        {
+          "title": "Palladino (ex allenatore del Monza) e Rocio Munoz Morales (ex di Raul Bova) e quella \"fuga romantica\" a Dubai",
+          "url": "https://www.monzatoday.it/social/storia-amore-roberto-palladino-rocio-munoz-morales.html",
+          "source": "MonzaToday",
+          "time": "2026-12-18T05:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Bonus in scadenza a dicembre 2026: cosa richiedere entro fine anno e cosa cambia dal 2027",
+          "url": "https://www.scuolainforma.news/bonus-in-scadenza-a-dicembre-2026-cosa-richiedere-entro-fine-anno-e-cosa-cambia-dal-2027/",
+          "source": "scuolainforma",
+          "time": "2026-12-18T07:31:00.000Z",
+          "summary": "Ricognizione sui bonus in scadenza a dicembre 2026, dal supporto per le mamme all'asilo nido, in vista delle novità 2027.",
+          "why": "Verifica le scadenze imminenti per non perdere i sussidi spettanti e preparati alle regole del prossimo anno."
+        },
+        {
+          "title": "Bonus asilo nido: ancora pochi giorni per richiedere il contributo INPS fino a 3.600 euro",
+          "url": "https://www.msn.com/it-it/notizie/other/bonus-asilo-nido-ancora-pochi-giorni-per-richiedere-il-contributo-inps-fino-a-3600-euro/ar-AA2jQHuN",
+          "source": "LaPresse",
+          "time": "2026-12-18T03:12:00.000Z",
+          "summary": "Ultimi giorni a disposizione per presentare la domanda per il bonus asilo nido INPS che offre contributi fino a 3.600 euro.",
+          "why": "È un'agegvolazione economica importante: controlla i requisiti e invia subito la richiesta se hai figli idonei."
+        },
+        {
+          "title": "Rimborso 730/2026 senza sostituto d'imposta in arrivo, controlli e assegno",
+          "url": "https://www.msn.com/it-it/notizie/other/rimborso-730-2026-senza-sostituto-d-imposta-in-arrivo-controlli-e-assegno/ar-AA2jLPVB",
+          "source": "Money.it",
+          "time": "2026-12-17T02:47:14.000Z",
+          "summary": "Partiti i pagamenti dei rimborsi IRPEF del 730/2026 senza sostituto, con possibili slittamenti a marzo per le cifre più alte.",
+          "why": "Permette di capire quando e come arriveranno i soldi sul conto o tramite assegno postale."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Rimborso 730 senza sostituto, a dicembre gli accrediti del Fisco",
+          "url": "https://www.msn.com/it-it/notizie/other/rimborso-730-senza-sostituto-a-dicembre-gli-accrediti-del-fisco/ar-AA2jSpqh",
+          "source": "PMI.it",
+          "time": "2026-12-18T07:03:20.000Z"
+        },
+        {
+          "title": "Rimborso 730 senza sostituto d’imposta: chi riceve i soldi ora e chi deve aspettare marzo 2027",
+          "url": "https://quifinanza.it/fisco-tasse/rimborso-730-2026-senza-sostituto-imposta-calendario/1028468/",
+          "source": "QuiFinanza",
+          "time": "2026-12-18T05:42:00.000Z"
+        },
+        {
+          "title": "Rimborso 730 2026 senza sostituto, quando arriva dall'Agenzia delle Entrate e a chi spetta",
+          "url": "https://tg24.sky.it/economia/2026/12/18/rimborso-730-2026-agenzia-entrate-quando",
+          "source": "Sky TG24",
+          "time": "2026-12-17T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Flowais dal 1° gennaio 2027: come cambia il rimborso pedaggi",
+          "url": "https://www.sbircialanotizia.it/articoli/2026/12/18/flowais-rimborsi-pedaggi-autostrade-2027-cantieri-soglie-d9m4p/",
+          "source": "Sbircia la Notizia Magazine",
+          "time": "2026-12-18T09:33:00.000Z",
+          "summary": "Dal 1° gennaio 2027 debutta la piattaforma Flowais per la gestione centralizzata delle informazioni e dei rimborsi autostradali.",
+          "why": "Direttamente collegato al settore concessionarie autostradali. Segna la nuova procedura ufficiale per i rimborsi."
+        },
+        {
+          "title": "Autostrade, arriva lo sportello digitale unico per informazioni e rimborsi",
+          "url": "https://www.quotidiano.net/economia/autostrade-arriva-lo-sportello-digitale-unico-per-informazioni-e-rimborsi-odfge95y",
+          "source": "Quotidiano Nazionale",
+          "time": "2026-12-18T09:46:00.000Z",
+          "summary": "Varato da Aiscat e concessionarie lo sportello digitale unico Flowais per richieste e informazioni agli automobilisti.",
+          "why": "Rappresenta il nuovo punto di riferimento per i servizi al viaggiatore e la gestione delle pratiche autostradali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-18T17:47:31.000Z"
+        },
+        {
+          "title": "AISCAT: NASCE FLOWAIS, LA PIATTAFORMA UNICA DELLE CONCESSIONARIE AUTOSTRADALI RICHIESTA DALL’AUTORITA’ DI REGOLAZIONE DEI TRASPORTI PER INFORMAZIONI E RIMBORSI AGLI AUTOMOBILISTI",
+          "url": "https://www.aiscat.it/2026/12/18/aiscat-nasce-flowais-la-piattaforma-unica-delle-concessionarie-autostradali-richiesta-dallautorita-di-regolazione-dei-trasporti-per-informazioni-e-rimborsi-agli-automobilisti/",
+          "source": "AISCAT",
+          "time": "2026-12-18T15:49:00.000Z"
+        },
+        {
+          "title": "A Fincantieri contratto da 1,2 miliardi per 4 navi della Us Navy",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/a-fincantieri-contratto-da-12-miliardi-per-4-navi-della-us-navy_6a178812-2526-4ac9-b0b0-72b346dbd9ed.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-18T12:16:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Olivia Trummer chiude l’anno in concerto a Reggio Calabria",
+          "url": "https://www.quotidianodelsud.it/calabria/reggio-calabria/spettacoli/concerti/2026/12/18/olivia-trummer-chiude-lanno-in-concerto-a-reggio-calabria",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-18T18:06:06.000Z",
+          "summary": "Il Quotidiano del Sud Olivia Trummer chiude l’anno in concerto a Reggio Calabria La pianista e cantante tedesca sarà in concerto al Museo archeologico di Reggio Calabria con il suo ultimo album “Like Water”, in questa…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Comunali di Catanzaro, il “messaggio” di Fiorita al centrosinistra. «Io ci sono, il campo largo deve muoversi rapidamente»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/18/comunali-di-catanzaro-il-messaggio-di-fiorita-al-centrosinistra-io-ci-sono-il-campo-largo-deve-muoversi-rapidamentcomunali-di-catanzaro-il-messaggio-di-fiorita-al-centrosinistra/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-18T18:06:03.000Z"
+        },
+        {
+          "title": "Mobilità sanitaria in Calabria, ecco quanto pesano le cure fuori regione",
+          "url": "https://www.zoom24.it/news/451059551750/mobilita-sanitaria-in-calabria-ecco-quanto-pesano-le-cure-fuori-regione",
+          "source": "Zoom24",
+          "time": "2026-12-18T18:03:33.000Z"
+        },
+        {
+          "title": "Mobilità passiva in sanità, la Regione: «Il saldo negativo del 2026 è inferiore a quello dello scorso anno»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/18/mobilita-passiva-in-sanita-la-regione-il-saldo-negativo-del-2026-e-inferiore-a-quello-dello-scorso-anno/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-18T17:44:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Bisio e Siani, 'siamo Bentornati al Sud senza luoghi comuni'",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/bisio-e-siani-siamo-bentornati-al-sud-senza-luoghi-comuni_ced5c686-24e1-4c3e-a2fd-eddb82ec68fd.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-18T17:55:30.000Z",
+          "summary": "Arriva nelle sale cinematografiche a Natale la nuova commedia interpretata da Claudio Bisio e Alessandro Siani.",
+          "why": "Segnalazione dell'uscita cinematografica principale per le festività natalizie in sala."
+        },
+        {
+          "title": "Dwayne Johnson, 'in Jumanji: Open World abbraccio il mio lato femminile'",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/dwayne-johnson-in-jumanji-open-world-abbraccio-il-mio-lato-femminile_8747fccd-ba6f-49ac-9829-0b378520aa46.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-18T17:56:36.000Z",
+          "summary": "Esce il 25 dicembre il capitolo finale della trilogia di Jumanji, intitolato Open World con Dwayne Johnson.",
+          "why": "Nuova uscita cinematografica di rilievo per il periodo di Natale."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il primo Natale, dove è stato girato il film con Ficarra e Picone: il borgo che si finge siciliano",
+          "url": "https://www.badtaste.it/articoli/il-primo-natale-dove-e-stato-girato-il-film-con-ficarra-e-picone-il-borgo-che-si-finge-siciliano",
+          "source": "BadTaste",
+          "time": "2026-12-18T18:00:57.000Z"
+        },
+        {
+          "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-18T17:57:08.000Z"
+        },
+        {
+          "title": "Godzilla e Kong – Supernova potrebbe riportare in scena un potere che Kong non usa da 64 anni",
+          "url": "https://www.badtaste.it/articoli/godzilla-e-kong-supernova-potrebbe-riportare-in-scena-un-potere-che-kong-non-usa-da-64-anni",
+          "source": "BadTaste",
+          "time": "2026-12-18T17:53:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Roma-Juventus in campo sabato alle 20.45 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-roma-juventus-in-campo-sabato-alle-20.45-diretta_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T17:31:38.000Z",
+          "summary": "La Roma affronterà la Juventus in campionato sabato alle 20.45 in diretta, con i giallorossi che si affidano a Paulo Dybala per essere più competitivi.",
+          "why": "Partita di cartello della Serie A con copertura televisiva diretta."
+        },
+        {
+          "title": "Serie A: Atalanta-Napoli in campo domenica alle 20.45 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-atalanta-napoli-in-campo-domenica-alle-20.45-diretta_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T16:50:49.000Z",
+          "summary": "L'Atalanta ospita il Napoli domenica alle 20.45 in diretta; la panchina di Allegri potrebbe essere a rischio in caso di sconfitta contro la sua ex squadra allenata da Sarri.",
+          "why": "Match di cartello della Serie A."
+        },
+        {
+          "title": "Champions donne: Juve pesca Paris Fc ai play-off, 'avversario di valore'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/champions-donne-juve-pesca-paris-fc-ai-play-off-avversario-di-valore_ca2566a5-35d2-444f-a3fb-ef668e5dbf05.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T17:07:43.000Z",
+          "summary": "La Juventus femminile pesca il Paris FC ai play-off di Champions League, con la dirigenza determinata a confermarsi protagonista in Europa.",
+          "why": "Notizia ufficiale sulle coppe europee femminili."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La Serie A triplica i ricavi del Pisa, ma il bilancio 2026 chiude in rosso",
+          "url": "https://www.calcioefinanza.it/2026/12/18/pisa-bilancio-2026-ricavi-costi-risultato-netto/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-18T18:13:31.000Z"
+        },
+        {
+          "title": "Serie A: Torino-Cagliari in campo domenica alle 15 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-torino-cagliari-in-campo-domenica-alle-15-diretta_a391c17f-edc3-409c-8b05-20ba85d7c932.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T16:41:50.000Z"
+        },
+        {
+          "title": "Serie A: Milan-Como in campo sabato alle 18 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-milan-como-in-campo-sabato-alle-18-diretta-_08b61a46-105f-4a1a-9368-77eb08d1bbb8.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T16:38:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Red Bull adds another Dutch talent to its F1 junior programme",
+          "url": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T17:07:59.000Z",
+          "summary": "Il vincitore del titolo spagnolo di Formula 4, Kasper Schormans, entra ufficialmente nel programma junior della Red Bull per aspirare alla Formula 1.",
+          "why": "Ufficialità legata al vivaio dei piloti di F1."
+        },
+        {
+          "title": "F1 Academy's youngest driver Kaylee Countryman steps away to study space",
+          "url": "https://www.motorsport.com/f1-academy/news/f1-academys-youngest-driver-kaylee-countryman-steps-away-to-study-space/10883725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T13:30:02.000Z",
+          "summary": "La giovane pilota della F1 Academy Kaylee Countryman lascia le corse all'età di 16 anni per dedicarsi ai suoi studi legati allo spazio.",
+          "why": "Aggiornamento ufficiale sulla line-up della F1 Academy."
+        },
+        {
+          "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
+          "url": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T14:54:34.000Z",
+          "summary": "Secondo l'ex team principal Fred Vasseur, la Ferrari avrebbe potuto fare a meno del quinto e ultimo aggiornamento introdotto durante la stagione 2026 di Formula 1.",
+          "why": "Analisi tecnica ufficiale sugli sviluppi Ferrari in F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Era Motorsport adds Rasmussen and Milesi to Rolex 24 at Daytona driver lineup",
+          "url": "https://www.motorsport.com/imsa/news/era-motorsport-announces-rasmussen-keating-dalziel-and-milesi-for-rolex-24-lineup/10883800/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T17:14:55.000Z"
+        },
+        {
+          "title": "The moment Marc Marquez changed his approach to MotoGP in 2026",
+          "url": "https://www.motorsport.com/motogp/news/the-moment-marc-marquez-changed-his-approach-to-motogp-in-2026/10883623/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T16:24:36.000Z"
+        },
+        {
+          "title": "Remembering Greg Biffle's greatest triumphs as a NASCAR driver",
+          "url": "https://www.motorsport.com/nascar-cup/news/remembering-greg-biffles-greatest-moments-as-a-nascar-driver/10883601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T16:14:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Wall Street apre contrastata: Micron pesa sui titoli tech dopo la guidance",
+          "url": "https://www.wallstreetitalia.com/news/wall-street-apre-contrastata-micron-pesa-sui-titoli-tech-dopo-la-guidance/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-18T15:23:41.000Z",
+          "summary": "Apertura incerta per Wall Street, condizionata dai dati negativi sulla guidance diffusi da Micron Technology nel settore tech.",
+          "why": "Fornisce il quadro dell'andamento dei mercati azionari internazionali e dei titoli tecnologici."
+        },
+        {
+          "title": "Nike manca il rilancio: vendite e titolo in ribasso",
+          "url": "https://www.ilsole24ore.com/art/nike-manca-rilancio-vendite-e-titolo-ribasso-AJ4BdJqC",
+          "source": "Il Sole 24 Ore — Finanza",
+          "time": "2026-12-18T17:07:47.000Z",
+          "summary": "Nike registra un calo dell'11% dei ricavi nel terzo trimestre, deludendo le attese del mercato azionario.",
+          "why": "Aggiornamento sull'andamento economico di un grande marchio globale quotato nei mercati finanziari."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+          "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+          "source": "The Block",
+          "time": "2026-12-18T18:06:12.000Z"
+        },
+        {
+          "title": "Technoprobe avvia programma buyback il 21 dicembre",
+          "url": "https://it.investing.com/news/stock-market-news/technoprobe-avvia-programma-buyback-il-21-dicembre-3694633",
+          "source": "Investing.com Italia",
+          "time": "2026-12-18T17:56:39.000Z"
+        },
+        {
+          "title": "Microsoft adotterà la crittografia post-quantistica entro il 2025",
+          "url": "https://it.investing.com/news/assorted/microsoft-adottera-la-crittografia-postquantistica-entro-il-2025-432SI-3694615",
+          "source": "Investing.com Italia",
+          "time": "2026-12-18T17:05:02.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in calo dello 0,74%. Pesano le tensioni sulla stablecoin USD1 e il crollo del 51% dell'offerta in due mesi, aggravate dallo scontro verbale tra Sun e Witkoff.",
+    "etf": "MSCI World in rialzo dell'1,94%. Nessuna causa specifica menzionata negli articoli di oggi per questo indice globale.",
+    "perSymbol": {
+      "BTC": "Bitcoin in calo dello 0,74%. Pesano le tensioni sulla stablecoin USD1 e il crollo del 51% dell'offerta in due mesi, aggravate dallo scontro verbale tra Sun e Witkoff.",
+      "SWDA": "MSCI World in rialzo dell'1,94%. Nessuna causa specifica menzionata negli articoli di oggi per questo indice globale.",
+      "CSPX": "S&P 500 in rialzo del 2,19%, nonostante i dati negativi sulle vendite di Nike e la cautela a Wall Street legata alla guidance inferiore alle attese di Micron.",
+      "CNDX": "Nasdaq 100 in crescita dell'1,98%, muovendosi in linea con i principali listini azionari nonostante le pressioni sul settore tech derivanti dalla guidance di Micron."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1118,
+    "assigned": 333,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
