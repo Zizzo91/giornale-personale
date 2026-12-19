@@ -1,0 +1,706 @@
+{
+  "editionId": "2026-12-19-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-19",
+  "dateLong": "Sabato 19 dicembre",
+  "dateShort": "sab 19 dic",
+  "generatedAt": "2026-12-19T20:31:25.275Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 7.3,
+    "feels": 6.2,
+    "min": 5.9,
+    "max": 8.6,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 44034,
+        "change": 3.0780185342874464,
+        "currency": "EUR",
+        "spark": "M2.0,3.1 L6.6,2.1 L11.1,2.3 L15.7,2.0 L20.3,3.0 L24.9,11.5 L29.4,22.6 L34.0,26.0 L38.6,21.0 L43.1,19.9 L47.7,20.0 L52.3,15.6 L56.9,19.9 L61.4,20.0 L66.0,19.0 L70.6,19.1 L75.1,21.6 L79.7,23.8 L84.3,23.7 L88.9,22.9 L93.4,21.1 L98.0,19.3"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.12,
+        "change": 1.94,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 738.47,
+        "change": 2.19,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1490.1,
+        "change": 1.98,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "07:33",
+        "event": "Engelberg: HS140 uomini: Qualificazioni",
+        "league": "",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:00",
+        "event": "Discesa libera maschile",
+        "league": "Val Gardena",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:00",
+        "event": "Colonia - Stoccarda",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Brentford – Newcastle",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:00",
+        "event": "Siviglia - Racing Santander",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:20",
+        "event": "Sorrento - Potenza",
+        "league": "Serie C",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:30",
+        "event": "Zebre – Benetton",
+        "league": "United Rugby Championship",
+        "channel": "Sky Sport Arena",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Sassuolo – Parma",
+        "league": "Serie A",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Carrarese - Avellino",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Juve Stabia - Mantova",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Padova - Cesena",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Benevento - Pisa",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:05",
+        "event": "GP Miami: Gara Sprint F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "07:05",
+        "event": "Road to Sharjah GP of Sharjah: Qualifying",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "11:30",
+        "event": "Road to Sharjah GP of Sharjah - Sprint Races",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Kimi Antonelli - From…",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:45",
+        "event": "Kimi Antonelli - From…",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": [
+      {
+        "time": "06:00",
+        "event": "GP Malesia: Gara",
+        "league": "Moto3",
+        "channel": "Sky Sport MotoGP",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ]
+  },
+  "lead": {
+    "id": "d9591796",
+    "title": "Rimborso del pedaggio per code e cantieri, debutta Flowais: le domande solo da febbraio, cosa conservare durante l’esodo",
+    "url": "https://www.blogsicilia.it/oltrelostretto/rimborso-pedaggio-autostrade-flowais-cantieri-blocco-traffico/1347309/",
+    "source": "BlogSicilia",
+    "time": "2026-12-18T11:00:00.000Z",
+    "summary": "Debutta lo sportello unico autostradale Flowais per la gestione dei rimborsi del pedaggio legati a code e cantieri.",
+    "why": "Consente di recuperare soldi dai pedaggi autostradali seguendo le indicazioni operative.",
+    "section": "Lavoro e CCNL",
+    "sectionId": "lavoro"
+  },
+  "tl_dr": [
+    "Debutta Flowais, la piattaforma unica delle concessionarie autostradali per informazioni e rimborsi.",
+    "Il Monza affronta domani in trasferta il Venezia in uno scontro diretto per la salvezza.",
+    "Partiti i rimborsi del 730 senza sostituto d'imposta con tempi di attesa fino a marzo 2027.",
+    "A Vibo Valentia e provincia si discute della gestione dei permessi della Legge 104 all'Asp.",
+    "Wall Street registra un rimbalzo dopo il recente sell-off monitorato dagli investitori in ETF."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza, vietati cali di attenzione: a Venezia uno scontro diretto per confermarsi",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/venezia-scontro-diretto-per-confermarsi-obs1mvwf",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-19T15:53:05.000Z",
+          "summary": "Il Monza affronta domani in trasferta il Venezia in uno scontro diretto per confermare i progressi in classifica.",
+          "why": "Interessa la squadra di calcio di riferimento per Lissone e Monza. Guarda la partita."
+        },
+        {
+          "title": "Monza, Juric: \"Felice di Zeballos, può spezzare le partite\"",
+          "url": "https://www.msn.com/it-it/notizie/other/monza-juric-felice-di-zeballos-pu%C3%B2-spezzare-le-partite/ar-AA2jWyNj",
+          "source": "CalcioNapoli24",
+          "time": "2026-12-19T09:45:00.000Z",
+          "summary": "L'allenatore del Monza Ivan Juric ha speso parole di elogio per l'esterno argentino Zeballos alla vigilia del match.",
+          "why": "Aggiornamento sulle scelte della squadra di calcio locale."
+        },
+        {
+          "title": "Monza, superalcolici serviti a due ragazzine under 16: saracinesche abbassate",
+          "url": "https://www.mbnews.it/2026/12/monza-superalcolici-serviti-a-due-ragazzine-under-16-saracinesche-abbassate/",
+          "source": "MBNews",
+          "time": "2026-12-19T01:48:00.000Z",
+          "summary": "A Monza un locale è stato chiuso temporaneamente e il titolare è stato denunciato per aver servito superalcolici a minorenni.",
+          "why": "Cronaca locale e sicurezza sul territorio cittadino."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La presidente del Monza Crampsie: “Il mio derby con Francesca Bodie una rivincita per le donne”",
+          "url": "https://www.repubblica.it/sport/calcio/serie-a/monza/2026/12/19/news/monza_intervista_lauren_crampsie_presidente-425810169/",
+          "source": "la Repubblica",
+          "time": "2026-12-19T07:31:00.000Z"
+        },
+        {
+          "title": "A Monza nella \"nuova\" piscina (più green) inaugurata anche la palestra",
+          "url": "https://www.monzatoday.it/attualita/nuova-piscina-pia-grande-palestra.html",
+          "source": "MonzaToday",
+          "time": "2026-12-19T05:59:00.000Z"
+        },
+        {
+          "title": "Monza, cocaina nei bagni del locale: il Questore chiude l’attività per sette giorni",
+          "url": "https://www.mbnews.it/2026/12/monza-cocaina-nei-bagni-del-locale-il-questore-chiude-lattivita-per-sette-giorni/",
+          "source": "MBNews",
+          "time": "2026-12-19T01:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Rimborso 730 senza sostituto d’imposta: chi riceve i soldi ora e chi deve aspettare marzo 2027",
+          "url": "https://quifinanza.it/fisco-tasse/rimborso-730-2026-senza-sostituto-imposta-calendario/1028468/",
+          "source": "QuiFinanza",
+          "time": "2026-12-18T05:42:00.000Z",
+          "summary": "Sono partiti i rimborsi del 730 senza sostituto d'imposta con attese fino a marzo 2027 e controlli sopra i 4.000 euro.",
+          "why": "Rilevante per la gestione fiscale personale. Verifica i tempi e inserisci l'Iban se necessario."
+        },
+        {
+          "title": "In Lombardia durante feste più ricoveri, aumenta carico di lavoro internisti",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/19/in-lombardia-durante-feste-piu-ricoveri-aumenta-carico-di-lavoro-internisti_1fd9d9e2-214e-47eb-9fb7-5b3671a1f460.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-19T10:57:05.000Z",
+          "summary": "Fadoi, contributo della Medicina interna essenziale ma sia programmato",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Rimborso 730 2026 senza sostituto, quando arriva dall'Agenzia delle Entrate e a chi spetta",
+          "url": "https://tg24.sky.it/economia/2026/12/18/rimborso-730-2026-agenzia-entrate-quando",
+          "source": "Sky TG24",
+          "time": "2026-12-17T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "AISCAT: NASCE FLOWAIS, LA PIATTAFORMA UNICA DELLE CONCESSIONARIE AUTOSTRADALI RICHIESTA DALL’AUTORITA’ DI REGOLAZIONE DEI TRASPORTI PER INFORMAZIONI E RIMBORSI AGLI AUTOMOBILISTI",
+          "url": "https://www.aiscat.it/2026/12/18/aiscat-nasce-flowais-la-piattaforma-unica-delle-concessionarie-autostradali-richiesta-dallautorita-di-regolazione-dei-trasporti-per-informazioni-e-rimborsi-agli-automobilisti/",
+          "source": "AISCAT",
+          "time": "2026-12-18T15:49:00.000Z",
+          "summary": "Nasce Flowais, la piattaforma unica delle concessionarie autostradali per informazioni e richieste di rimborso.",
+          "why": "Utile per i rimborsi sui pedaggi autostradali. Registrati sulla piattaforma da gennaio 2027."
+        },
+        {
+          "title": "Rimborso del pedaggio per code e cantieri, debutta Flowais: le domande solo da febbraio, cosa conservare durante l’esodo",
+          "url": "https://www.blogsicilia.it/oltrelostretto/rimborso-pedaggio-autostrade-flowais-cantieri-blocco-traffico/1347309/",
+          "source": "BlogSicilia",
+          "time": "2026-12-18T11:00:00.000Z",
+          "summary": "Debutta lo sportello unico autostradale Flowais per la gestione dei rimborsi del pedaggio legati a code e cantieri.",
+          "why": "Consente di recuperare soldi dai pedaggi autostradali seguendo le indicazioni operative."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Tredicesime a rischio per i lavoratori in appalto dell'ex Ilva, sindacati in allarme",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/tredicesime-a-rischio-per-i-lavoratori-in-appalto-dellex-ilva-sindacati-in-allarme_85996376-ad51-47b5-9015-f4eb76fc13f4.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-19T16:33:10.000Z"
+        },
+        {
+          "title": "Il servizio è già online e dalla fine di gennaio 2027 consentirà agli automobilisti di presentare le richieste di rimborso, anche per i viaggi su tratte gestite da più ...",
+          "url": "https://www.open.online/2026/12/18/flowais-piattaforma-unica-rimborsi-autostrade-come-funziona/",
+          "source": "Open",
+          "time": "2026-12-18T15:55:00.000Z"
+        },
+        {
+          "title": "Calderone archivia la stagione del reddito di cittadinanza: “Non era uno strumento che poteva produrre lavoro”. Ora domanda e offerta si incontrano",
+          "url": "https://www.secoloditalia.it/2026/12/calderone-archivia-la-stagione-del-reddito-di-cittadinanza-non-era-uno-strumento-che-poteva-produrre-lavoro-ora-domanda-e-offerta-si-incontrano/",
+          "source": "Secolo d'Italia",
+          "time": "2026-12-18T06:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Legge 104 all’Asp di Vibo: tra 300 permessi e turni scoperti, scatta l’allarme sanità",
+          "url": "https://www.zoom24.it/news/346906594822/sanit-a-vibo-allarme-sulla-legge-104-300-dipendenti-hanno-diritto-ai-permessi",
+          "source": "Zoom24",
+          "time": "2026-12-19T20:25:00.000Z",
+          "summary": "Criticità all'Asp di Vibo Valentia tra centinaia di permessi della Legge 104 e turni di lavoro scoperti nella sanità.",
+          "why": "Monitora la situazione dei servizi sanitari e amministrativi nella zona d'origine."
+        },
+        {
+          "title": "Pizzo Calabro come Amatrice, Modica e Bronte: il tartufo diventa motivazione di viaggio",
+          "url": "https://www.zoom24.it/news/535885155846/pizzo-calabro-come-amatrice-modica-e-bronte-il-tartufo-diventa-motivazione-di-viaggio",
+          "source": "Zoom24",
+          "time": "2026-12-19T20:11:00.000Z",
+          "summary": "Il tartufo di Pizzo Calabro viene promosso come motivazione di viaggio e attrattiva gastronomica del territorio.",
+          "why": "Notizia di valorizzazione turistica e culturale di Pizzo."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dopo 40 anni si ritrovano gli ex allievi agenti della Polizia di Vibo",
+          "url": "https://www.zoom24.it/news/364086464006/dopo-40-anni-si-ritrovano-gli-ex-allievi-agenti-della-polizia-di-vibo",
+          "source": "Zoom24",
+          "time": "2026-12-19T19:48:00.000Z"
+        },
+        {
+          "title": "Comunali, il centrosinistra calabrese apre il dossier. “Nodo” candidati: sul tavolo gli uscenti e non solo. Obiettivo: l’unità (che ancora non c’è)",
+          "url": "https://www.corrieredellacalabria.it/2026/12/19/comunali-il-centrosinistra-calabrese-apre-il-dossier-nodo-candidati-sul-tavolo-gli-uscenti-e-non-solo-obiettivo-lunita-che-ancora-non-ce/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-19T19:47:06.000Z"
+        },
+        {
+          "title": "Maxi tamponamento in Calabria: coinvolte quattro auto, quattro feriti e un mezzo ribaltato",
+          "url": "https://www.zoom24.it/news/484345548294/maxi-tamponamento-in-calabria-coinvolte-quattro-auto-quattro-feriti-e-un-mezzo-ribaltato",
+          "source": "Zoom24",
+          "time": "2026-12-19T19:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Una coppia esplosiva stasera su Rai 2: trama e cast dell’action-comedy con Jackie Chan",
+          "url": "https://movieplayer.it/news/una-coppia-esplosiva-stasera-rai-4-jackie-chan_172547/",
+          "source": "Movieplayer",
+          "time": "2026-12-19T17:54:39.000Z",
+          "summary": "Va in onda stasera su Rai 2 il film action-comedy con Jackie Chan nei panni di un ex stuntman.",
+          "why": "Segnalazione di intrattenimento televisivo per la serata."
+        },
+        {
+          "title": "FBI 8, stasera su Rai 2: Scola ritrova un vecchio collega in una missione pericolosa",
+          "url": "https://movieplayer.it/news/fbi-8-stasera-rai-2-anticipazioni-scola-vecchio-collega_172546/",
+          "source": "Movieplayer",
+          "time": "2026-12-19T17:29:05.000Z",
+          "summary": "Nuova puntata della serie investigativa FBI su Rai 2 con episodi in prima visione assoluta.",
+          "why": "Offerta di programmazione serale sulle reti generaliste."
+        },
+        {
+          "title": "Tra Inside Out e Bridget Jones su Prime Video: la nuova commedia italiana tra amore e crisi di governo",
+          "url": "https://www.badtaste.it/articoli/su-prime-video-una-rivale-italiana-per-bridget-jones-pif-nella-nuova-commedia-tra-amore-e-crisi-di-governo",
+          "source": "BadTaste",
+          "time": "2026-12-19T15:00:39.000Z",
+          "summary": "Arriva su Prime Video una commedia italiana con Pif e Alessandra Mastronardi.",
+          "why": "Nuova uscita disponibile sulle piattaforme di streaming."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Una coppia esplosiva, come finisce il film con Jackie Chan: la battaglia per Red Hare e la scelta decisiva di Luo",
+          "url": "https://www.badtaste.it/articoli/una-coppia-esplosiva-come-finisce-il-film-con-jackie-chan-la-battaglia-per-red-hare-e-la-scelta-decisiva-di-luo",
+          "source": "BadTaste",
+          "time": "2026-12-19T20:00:46.000Z"
+        },
+        {
+          "title": "La serie crime più “bollente” di Netflix sta conquistando il pubblico streaming ancora una volta",
+          "url": "https://www.bestmovie.it/news/la-serie-crime-piu-bollente-di-netflix-sta-conquistando-il-pubblico-streaming-ancora-una-volta/984931/",
+          "source": "Bestmovie",
+          "time": "2026-12-19T19:47:12.000Z"
+        },
+        {
+          "title": "«Come ca**o ho fatto a perdermelo?!»: uno dei grandi assenti di Avengers: Doomsday non le manda a dire",
+          "url": "https://www.bestmovie.it/news/come-cao-ho-fatto-a-perdermelo-uno-dei-grandi-assenti-di-avengers-doomsday-non-le-manda-a-dire/984924/",
+          "source": "Bestmovie",
+          "time": "2026-12-19T19:13:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Milan-Como 1-1",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-milan-como-1-1_2e957133-9504-4397-885e-add4eac5b60e.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-19T19:02:45.000Z",
+          "summary": "Milan e Como pareggiano 1-1 nel match di Serie A. Botta e risposta tra Pulisic e Nico Paz, con un palo colpito da Moreira nel recupero.",
+          "why": "Risultato di un match di Serie A."
+        },
+        {
+          "title": "Milan, per Gila lussazione rotula e completa rottura del tendine rotuleo",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/milan-per-gila-lussazione-rotula-e-completa-rottura-del-tendine-rotuleo_8e8ceecb-8e18-452d-8d8a-3ab4e432c6f6.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-19T20:22:56.000Z",
+          "summary": "Brutto infortunio per Gila del Milan durante la sfida contro il Como: per il difensore lussazione della rotula e completa rottura del tendine rotuleo.",
+          "why": "Notizia di un grave infortunio in Serie A."
+        },
+        {
+          "title": "Show nel finale, il Sassuolo vince il derby salvezza con il Parma",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/show-nel-finale-il-sassuolo-vince-il-derby-salvezza-con-il-parma_12f79cfa-32aa-4c3b-b687-0d3418cef721.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-19T17:40:01.000Z",
+          "summary": "Il Sassuolo vince il derby salvezza contro il Parma con un grande finale, ribaltando la situazione dopo essere stato a lungo in svantaggio.",
+          "why": "Risultato importante in Serie A."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Pulisic e Nico Paz, Milan-Como è pari show ma la vetta si allontana",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/pulisic-e-nico-paz-milan-como-e-pari-show-ma-la-vetta-si-allontana_08b61a46-105f-4a1a-9368-77eb08d1bbb8.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-19T20:25:00.000Z"
+        },
+        {
+          "title": "Serie A: Roma-Juventus 0-1 DIRETTA e FOTO",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-roma-juventus-0-0-diretta-e-foto_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-19T20:11:00.000Z"
+        },
+        {
+          "title": "Calcio: Fabregas 'bella partita, mando un abbraccio a Gila'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-fabregas-bella-partita-mando-un-abbraccio-a-gila_27ab1e6c-f4ae-40e7-acb6-7d817b219453.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-19T20:01:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
+          "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T14:46:39.000Z",
+          "summary": "Ventimila tifosi hanno festeggiato Kimi Antonelli all'Autodromo di Imola per celebrare la vittoria del titolo mondiale di Formula 1 2026.",
+          "why": "Celebrazione del titolo mondiale F1."
+        },
+        {
+          "title": "Rossi names his favourites for the 2027 MotoGP title",
+          "url": "https://www.autosport.com/motogp/news/rossi-names-his-favourites-for-the-2027-motogp-title/10883955/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-19T15:26:07.000Z",
+          "summary": "Valentino Rossi ha indicato i suoi favoriti per il titolo MotoGP 2027, puntando sulla coppia Aprilia Bezzecchi-Bagnaia e sul nuovo acquisto Ducati Pedro Acosta.",
+          "why": "Analisi e previsioni sulla MotoGP."
+        },
+        {
+          "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
+          "url": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T14:30:02.000Z",
+          "summary": "L'attrice Lily Collins ha raccontato la sua esperienza da brivido a bordo di una monoposto di Formula 1 guidata da Sergio Perez per le riprese di una serie TV.",
+          "why": "Curiosità e promozione sulla F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Cleetus McFarland buys an entire fleet of Legends cars",
+          "url": "https://www.motorsport.com/general/news/cleetus-mcfarland-buys-an-entire-fleet-of-legends-cars/10883973/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T19:07:20.000Z"
+        },
+        {
+          "title": "Why Aston Martin believes BoP will remain essential in WEC's 2030 Hypercar rules",
+          "url": "https://www.motorsport.com/wec/news/why-aston-martin-believes-bop-will-remain-essential-in-wecs-2030-hypercar-rules/10883707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T16:27:32.000Z"
+        },
+        {
+          "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
+          "url": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T16:00:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Wall Street, il rimbalzo dopo il sell-off regge? Cosa dicono gli analisti a chi ha un ETF globale",
+          "url": "https://www.msn.com/it-it/notizie/other/wall-street-il-rimbalzo-dopo-il-sell-off-regge-cosa-dicono-gli-analisti-a-chi-ha-un-etf-globale/ar-AA2jWLPs",
+          "source": "Money.it",
+          "time": "2026-12-19T11:31:23.000Z",
+          "summary": "Wall Street registra un rimbalzo dopo il sell-off e gli analisti valutano la situazione per chi detiene ETF globali.",
+          "why": "Impatto diretto sull'andamento degli investimenti e dei principali ETF globali."
+        },
+        {
+          "title": "Bitcoin si avvicina a $47.000 mentre i wallet dormienti si risvegliano",
+          "url": "https://it.investing.com/news/cryptocurrency-news/bitcoin-supera-i-47000-mentre-i-rischi-di-custodia-ridisegnano-il-mercato-crypto-3694905",
+          "source": "Investing.com Italia",
+          "time": "2026-12-19T05:56:06.000Z",
+          "summary": "Il prezzo di Bitcoin si avvicina alla soglia dei 47.000 dollari in concomitanza con il risveglio di wallet inattivi.",
+          "why": "Segnala i movimenti di prezzo e le dinamiche di mercato delle criptovalute."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+          "source": "The Block",
+          "time": "2026-12-19T18:32:21.000Z"
+        },
+        {
+          "title": "Iraq approva accordi preliminari con Chevron ed Exxon sui giacimenti",
+          "url": "https://it.investing.com/news/stock-market-news/iraq-approva-accordi-preliminari-con-chevron-ed-exxon-sui-giacimenti-3694973",
+          "source": "Investing.com Italia",
+          "time": "2026-12-19T16:02:42.000Z"
+        },
+        {
+          "title": "Taiwan indaga le aziende nella lista nera USA per contrabbando di chip AI",
+          "url": "https://it.investing.com/news/economy-news/taiwan-indaga-le-aziende-nella-lista-nera-usa-per-contrabbando-di-chip-ai-3694947",
+          "source": "Investing.com Italia",
+          "time": "2026-12-19T10:59:33.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin sale del 3,08% a 44.034 euro, spinto verso area 47.000 dollari dal risveglio dei wallet dormienti, nonostante notizie di exploit e attacchi informatici nel settore.",
+    "etf": "L'indice MSCI World guadagna l'1,94% a 130,12 euro, beneficiando del forte rimbalzo registrato da Wall Street dopo il sell-off e il minimo toccato il 15 dicembre.",
+    "perSymbol": {
+      "BTC": "Bitcoin sale del 3,08% a 44.034 euro, spinto verso area 47.000 dollari dal risveglio dei wallet dormienti, nonostante notizie di exploit e attacchi informatici nel settore.",
+      "SWDA": "L'indice MSCI World guadagna l'1,94% a 130,12 euro, beneficiando del forte rimbalzo registrato da Wall Street dopo il sell-off e il minimo toccato il 15 dicembre.",
+      "CSPX": "L'S&P 500 è in rialzo del 2,19% a 738,47 euro, guidato dal recupero del 5,9% in tre sedute successivo al recente minimo del 15 dicembre evidenziato dagli analisti.",
+      "CNDX": "Il Nasdaq 100 avanza dell'1,98% a 1.490,1 euro, trainato dal generale rimbalzo dei listini azionari americani dopo le recenti fasi di correzione di mercato."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1100,
+    "assigned": 264,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
