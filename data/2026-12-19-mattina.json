@@ -1,0 +1,726 @@
+{
+  "editionId": "2026-12-19-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-19",
+  "dateLong": "Sabato 19 dicembre",
+  "dateShort": "sab 19 dic",
+  "generatedAt": "2026-12-19T06:58:57.171Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 5.8,
+    "feels": 4.2,
+    "min": 5.5,
+    "max": 8.8,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 44061,
+        "change": 5.569529897199488,
+        "currency": "EUR",
+        "spark": "M2.0,3.1 L6.6,2.1 L11.1,2.3 L15.7,2.0 L20.3,3.0 L24.9,11.5 L29.4,22.6 L34.0,26.0 L38.6,21.0 L43.1,19.9 L47.7,20.0 L52.3,15.6 L56.9,19.9 L61.4,20.0 L66.0,19.0 L70.6,19.1 L75.1,21.6 L79.7,23.8 L84.3,23.7 L88.9,22.9 L93.4,21.1 L98.0,19.2"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.12,
+        "change": 1.94,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 738.47,
+        "change": 2.19,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1490.1,
+        "change": 1.98,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "07:33",
+        "event": "Engelberg: HS140 uomini: Qualificazioni",
+        "league": "",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:00",
+        "event": "Colonia - Stoccarda",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:00",
+        "event": "Siviglia - Racing Santander",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:20",
+        "event": "Sorrento - Potenza",
+        "league": "Serie C",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:42",
+        "event": "Sassuolo - Parma",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Carrarese - Avellino",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Juve Stabia - Mantova",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Padova - Cesena",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Benevento - Pisa",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "L.R. Vicenza - Südtirol",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:55",
+        "event": "Manchester City - Hull…",
+        "league": "",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:15",
+        "event": "Valencia - Espanyol",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:05",
+        "event": "GP Miami: Gara Sprint F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "07:05",
+        "event": "Road to Sharjah GP of Sharjah: Qualifying",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "11:30",
+        "event": "Road to Sharjah GP of Sharjah - Sprint Races",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Kimi Antonelli - From…",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:45",
+        "event": "Kimi Antonelli - From…",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": [
+      {
+        "time": "06:00",
+        "event": "GP Malesia: Gara",
+        "league": "Moto3",
+        "channel": "Sky Sport MotoGP",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ]
+  },
+  "lead": {
+    "id": "e6ed7e87",
+    "title": "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti",
+    "url": "https://www.msn.com/it-it/money/storie-principali/nasce-flowais-la-piattaforma-unica-delle-concessionarie-per-informazioni-e-rimborsi-agli-automobilisti/ar-AA2jStev",
+    "source": "Il Sole 24 Ore",
+    "time": "2026-12-18T09:14:00.000Z",
+    "summary": "Nasce Flowais, la piattaforma unica delle concessionarie autostradali. Da fine gennaio 2027 via alle richieste di rimborso per i viaggi.",
+    "why": "Rilevante per il settore autostradale e per richiedere i rimborsi previsti.",
+    "section": "Lavoro e CCNL",
+    "sectionId": "lavoro"
+  },
+  "tl_dr": [
+    "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti.",
+    "A Monza il Comune porta a 190mila euro il bando per i negozi e pianifica sconti e targhe storiche.",
+    "A Lissone la Biblioteca Civica adotta orari ridotti al mattino per il periodo festivo e il risparmio energetico.",
+    "A Pizzo la Vibonese chiama a raccolta la città in vista della prossima partita casalinga.",
+    "Bitcoin: gli sviluppatori rivedono il piano di aggiornamento quantistico e indirizzi storici muovono milioni."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Corsi di arte, benessere e teatro: iscrizioni aperte",
+          "url": "https://www.comune.lissone.mb.it/novita/corsi-di-arte-benessere-e-teatro-iscrizioni-aperte/",
+          "source": "Comune di Lissone",
+          "time": "2026-12-14T14:32:40.000Z",
+          "summary": "Proseguono le iscrizioni per la seconda parte dei corsi di formazione e apprendimento permanente per l'anno 2026/2027 a Lissone.",
+          "why": "Offerta formativa locale utile se cerchi corsi di arte, benessere o teatro in città."
+        },
+        {
+          "title": "Biblioteca Civica: orari durante le festività",
+          "url": "https://www.comune.lissone.mb.it/novita/biblioteca-civica-orari-durante-le-festivita-2026/",
+          "source": "Comune di Lissone",
+          "time": "2026-12-04T11:54:09.000Z",
+          "summary": "La Biblioteca Civica di Lissone aprirà solo al mattino il 24 e 31 dicembre 2026 e il 2 gennaio 2027 per esigenze energetiche.",
+          "why": "Variazione di orario da considerare per pianificare l'accesso ai servizi della biblioteca."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Sagra di Lissone con luna park, bancarelle ed eventi culturali",
+          "url": "https://www.mbnews.it/evento/sagra-di-lissone-bancarelle-luna-park-stand-gastronomici-cultura/",
+          "source": "MBNews",
+          "time": "2026-12-17T16:00:00.000Z"
+        },
+        {
+          "title": "Cosa fare quando il medico termina l’attività",
+          "url": "https://www.comune.lissone.mb.it/novita/cosa-fare-quando-il-medico-termina-lattivita/",
+          "source": "Comune di Lissone",
+          "time": "2026-12-17T13:12:05.000Z"
+        },
+        {
+          "title": "Giornalino Fili Bianchi",
+          "url": "https://www.comune.lissone.mb.it/novita/giornalino-fili-bianchi-centro-ricreativo-anziani-colori-della-vita/",
+          "source": "Comune di Lissone",
+          "time": "2026-12-16T12:08:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "La \"nuova\" palestra a Monza con il campo per lo sport inclusivo",
+          "url": "https://www.monzatoday.it/attualita/nuova-palestra-inclusivo-scuola-da-vinci.html",
+          "source": "MonzaToday",
+          "time": "2026-12-18T01:49:00.000Z",
+          "summary": "Rinnovata la palestra della scuola da Vinci in via Monte Amiata a Monza con interventi su accessibilità, sicurezza ed efficienza energetica.",
+          "why": "Miglioramento delle strutture scolastiche e sportive sul territorio monzese."
+        },
+        {
+          "title": "La Brianza che produce è in crisi di vocazioni: “Sosteniamo gli aspiranti imprenditori che vogliono portare avanti la tradizione”",
+          "url": "https://www.ilgiorno.it/monza-brianza/economia/imprese-brianza-generazioni-regione-lombardia-v6idxzt6",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-19T01:10:00.000Z",
+          "summary": "L’Autodromo di Monza ha accolto la quarta tappa del progetto promosso da Regione Lombardia. “È necessario costruire una nuova generazione capace di raccogliere il testimone per il futuro”",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Monza, Juric: \"Varela? Tanti fanno sei mesi e poi vanno via, ma con lui non accadrà\"",
+          "url": "https://www.msn.com/it-it/sport/calcio/monza-juric-varela-tanti-fanno-sei-mesi-e-poi-vanno-via-ma-con-lui-non-accadr%C3%A0/ar-AA2jSaAt",
+          "source": "Calciomercato",
+          "time": "2026-12-18T07:53:14.000Z"
+        },
+        {
+          "title": "\"Fuori dalle palle\": a Monza la festa di Natale diventa anticapitalista",
+          "url": "https://www.monzatoday.it/attualita/festa-natale-anticapitalista-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-18T07:33:00.000Z"
+        },
+        {
+          "title": "Palladino (ex allenatore del Monza) e Rocio Munoz Morales (ex di Raul Bova) e quella \"fuga romantica\" a Dubai",
+          "url": "https://www.monzatoday.it/social/storia-amore-roberto-palladino-rocio-munoz-morales.html",
+          "source": "MonzaToday",
+          "time": "2026-12-18T05:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Rimborso 730 senza sostituto, a dicembre gli accrediti del Fisco",
+          "url": "https://www.msn.com/it-it/notizie/other/rimborso-730-senza-sostituto-a-dicembre-gli-accrediti-del-fisco/ar-AA2jSpqh",
+          "source": "PMI.it",
+          "time": "2026-12-18T07:03:20.000Z",
+          "summary": "Al via a dicembre i rimborsi IRPEF del 730/2026 senza sostituto: modalità di verifica dell'importo e gestione dell'accredito.",
+          "why": "Scadenza e procedura fiscale pratica per verificare l'accredito del rimborso."
+        },
+        {
+          "title": "Contributo di solidarietà SAP 2026",
+          "url": "https://www.comune.lissone.mb.it/novita/contributo-di-solidarieta-sap-2026/",
+          "source": "Comune Lissone — Assistenza sociale",
+          "time": "2026-11-30T09:24:02.000Z",
+          "summary": "C'è tempo fino al 31 dicembre 2026 per presentare le domande relative al contributo di solidarietà SAP 2026 per i nuclei assegnatari.",
+          "why": "Verifica i requisiti e presenta la domanda entro la scadenza di fine mese se idoneo."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Generazione Impresa ha fatto tappa a Monza: gli incentivi regionali per giovani e startup",
+          "url": "https://www.monza-news.it/news/534929903110/generazione-impresa-a-monza-gli-aiuti-per-i-giovani",
+          "source": "Monza-News",
+          "time": "2026-12-18T14:19:00.000Z"
+        },
+        {
+          "title": "Rimborso 730 senza sostituto d’imposta: chi riceve i soldi ora e chi deve aspettare marzo 2027",
+          "url": "https://quifinanza.it/fisco-tasse/rimborso-730-2026-senza-sostituto-imposta-calendario/1028468/",
+          "source": "QuiFinanza",
+          "time": "2026-12-18T05:42:00.000Z"
+        },
+        {
+          "title": "Rimborso 730 2026 senza sostituto, quando arriva dall'Agenzia delle Entrate e a chi spetta",
+          "url": "https://tg24.sky.it/economia/2026/12/18/rimborso-730-2026-agenzia-entrate-quando",
+          "source": "Sky TG24",
+          "time": "2026-12-17T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti",
+          "url": "https://www.msn.com/it-it/money/storie-principali/nasce-flowais-la-piattaforma-unica-delle-concessionarie-per-informazioni-e-rimborsi-agli-automobilisti/ar-AA2jStev",
+          "source": "Il Sole 24 Ore",
+          "time": "2026-12-18T09:14:00.000Z",
+          "summary": "Nasce Flowais, la piattaforma unica delle concessionarie autostradali. Da fine gennaio 2027 via alle richieste di rimborso per i viaggi.",
+          "why": "Rilevante per il settore autostradale e per richiedere i rimborsi previsti."
+        },
+        {
+          "title": "Autostrade senza barriere, accordo Aiscat-Anmic per la mobilità delle persone con disabilità",
+          "url": "https://www.confinelive.it/autostrade-senza-barriere-accordo-aiscat-anmic-per-la-mobilita-delle-persone/",
+          "source": "ConfineLive",
+          "time": "2026-12-18T07:40:00.000Z",
+          "summary": "Siglato il protocollo triennale tra Aiscat e Anmic per migliorare l'accessibilità delle autostrade e la mobilità delle persone con disabilità.",
+          "why": "Novità strutturali per le concessionarie autostradali e l'accessibilità."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-18T17:47:31.000Z"
+        },
+        {
+          "title": "Il servizio è già online e dalla fine di gennaio 2027 consentirà agli automobilisti di presentare le richieste di rimborso, anche per i viaggi su tratte gestite da più ...",
+          "url": "https://www.open.online/2026/12/18/flowais-piattaforma-unica-rimborsi-autostrade-come-funziona/",
+          "source": "Open",
+          "time": "2026-12-18T15:55:00.000Z"
+        },
+        {
+          "title": "A Fincantieri contratto da 1,2 miliardi per 4 navi della Us Navy",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/a-fincantieri-contratto-da-12-miliardi-per-4-navi-della-us-navy_6a178812-2526-4ac9-b0b0-72b346dbd9ed.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-18T12:16:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Vibonese, l’appello di Putrino alla città: «Domenica riempiamo il Luigi Razza»",
+          "url": "https://www.zoom24.it/news/141821906438/vibonese-lappello-di-putrino-alla-citt-domenica-riempiamo-il-luigi-razza",
+          "source": "Zoom24",
+          "time": "2026-12-18T20:48:00.000Z",
+          "summary": "Il presidente della Vibonese lancia un appello alla città per riempire lo stadio Luigi Razza in vista della prossima partita.",
+          "why": "Aggiornamento diretto sulla squadra di calcio della zona di interesse."
+        },
+        {
+          "title": "Emergenza nel Vibonese: cittadini ostaggi dei cinghiali (VIDEO)",
+          "url": "https://www.zoom24.it/news/262080990726/emergenza-nel-vibonese-cittadini-ostaggi-dei-cinghiali-video",
+          "source": "Zoom24",
+          "time": "2026-12-18T20:03:00.000Z",
+          "summary": "A Pizzo permane l'emergenza legata alla presenza costante di cinghiali nei centri abitati segnalata dai cittadini.",
+          "why": "Cronaca locale e sicurezza sul territorio di Pizzo."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La Calabria festeggia con il SuperEnalotto: centrato un \"5\". Ecco dove",
+          "url": "https://www.zoom24.it/news/77397396998/la-calabria-festeggia-con-il-superenalotto-centrato-un-5-ecco-dove",
+          "source": "Zoom24",
+          "time": "2026-12-18T20:33:00.000Z"
+        },
+        {
+          "title": "Giustizia minorile, a Vibo parte la rete operativa per il reinserimento",
+          "url": "https://www.zoom24.it/news/107462168070/giustizia-minorile-a-vibo-parte-la-rete-operativa-per-il-reinserimento",
+          "source": "Zoom24",
+          "time": "2026-12-18T19:44:00.000Z"
+        },
+        {
+          "title": "Vibo, Petracca contro l’amministrazione: «Incontri blindati, porte sbarrate e proposte copiate»",
+          "url": "https://www.zoom24.it/news/485419290118/vibo-petracca-contro-lamministrazione-incontri-blindati-porte-sbarrate-e-proposte-copiate",
+          "source": "Zoom24",
+          "time": "2026-12-18T19:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Un boss chiamato Hugh Laurie: “Quanto mi manca dottor House”",
+          "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/19/news/hugh_laurie_intervista_mi_manca_dottor_house-425808791/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-19T04:00:00.000Z",
+          "summary": "L'attore britannico Hugh Laurie tornerà protagonista dal 6 gennaio su Apple TV+ nella nuova serie The Wanted Man.",
+          "why": "Segnala una nuova uscita di rilievo sulle piattaforme di streaming."
+        },
+        {
+          "title": "Pepperman Show torna a gennaio 2027: Peppe Iodice avrà altre 5 prime serate su Rai2",
+          "url": "https://www.tvblog.it/post/pepperman-show-torna-a-gennaio-2027-peppe-iodice-avra-altre-5-prime-serate-su-rai2",
+          "source": "TvBlog",
+          "time": "2026-12-18T19:00:19.000Z",
+          "summary": "Il programma Pepperman Show con Peppe Iodice tornerà a gennaio 2027 su Rai2 con cinque nuove puntate in prima serata.",
+          "why": "Aggiornamento sui palinsesti televisivi e di intrattenimento."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Cina, i cinema cancellano Dune - Parte 3. “Costumi ispirati al Dalai Lama”",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/dune_-_parte_3_cina_costumi_dalai_lama-425809310/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-19T05:27:59.000Z"
+        },
+        {
+          "title": "Kasia Smutniak: “La telecamera di Pietro Taricone è di nostra figlia Sophie. Così è nato Mustang”",
+          "url": "https://www.repubblica.it/spettacoli/dossier/festa-del-cinema-di-roma/2026/12/19/news/kasia_smutniak_la_telecamera_di_pietro_ora_e_di_nostra_figlia_sophie_cosi_e_nato_mustang-425803873/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-19T05:00:00.000Z"
+        },
+        {
+          "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-19T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Lazio travolgente: a Frosinone la capolista della Serie A vince 6-2",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/lazio-travolgente-a-frosinone-la-capolista-della-serie-a-vince-6-2_51ac078f-e149-4515-b57a-3828e8254ac8.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T19:33:38.000Z",
+          "summary": "La Lazio vince 6-2 in casa del Frosinone con la doppietta di Rovella e i gol di Isaksen e Zaccagni, portandosi a +8 in vetta alla classifica di Serie A.",
+          "why": "Risultato importante per la vetta della Serie A."
+        },
+        {
+          "title": "Serie D girone I 2026/27, risultati e classifica 16ª giornata: poker Gela, duello Vibonese-Reggina per la vetta",
+          "url": "https://www.restodelcalcio.com/risultati-e-classifica-serie-d-girone-i-16-giornata-2026-2027/",
+          "source": "Il resto del calcio",
+          "time": "2026-12-18T10:56:00.000Z",
+          "summary": "Aggiornamenti sulla 16ª giornata del girone I di Serie D 2026/2027 con il poker del Gela e il duello al vertice tra Vibonese e Reggina.",
+          "why": "Aggiornamento sui campionati dilettantistici."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Serie A: Torino-Cagliari in campo domenica alle 15 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-torino-cagliari-in-campo-domenica-alle-15-diretta_a391c17f-edc3-409c-8b05-20ba85d7c932.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T16:41:50.000Z"
+        },
+        {
+          "title": "Serie A: Milan-Como in campo sabato alle 18 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-milan-como-in-campo-sabato-alle-18-diretta-_08b61a46-105f-4a1a-9368-77eb08d1bbb8.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T16:38:54.000Z"
+        },
+        {
+          "title": "Serie A: Sassuolo-Parma in campo sabato alle 15 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/serie-a-sassuolo-parma-in-campo-sabato-alle-15-diretta_12f79cfa-32aa-4c3b-b687-0d3418cef721.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-18T16:37:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Cadillac opens factory for F1 2030 V8 engines",
+          "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T19:58:50.000Z",
+          "summary": "General Motors ha inaugurato GM Performance Power Units, la joint venture per la costruzione dei motori V8 per la F1 del 2030.",
+          "why": "Importante novità tecnica e industriale in vista del futuro della F1."
+        },
+        {
+          "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
+          "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T15:00:03.000Z",
+          "summary": "Otmar Szafnauer spiega le regole necessarie per il prossimo team principal della Ferrari nella gestione di Lewis Hamilton e Charles Leclerc.",
+          "why": "Analisi e retroscena sulla gestione dei piloti Ferrari in F1."
+        },
+        {
+          "title": "Max Verstappen in legendary DTM Mercedes: Former mentor behind test",
+          "url": "https://www.motorsport.com/dtm/news/max-verstappen-im-legendaren-dtm-mercedes-ex-forderer-steckt-hinter-test/10883732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T13:12:52.000Z",
+          "summary": "Max Verstappen è stato protagonista di un test su una leggendaria vettura DTM Mercedes con i colori di Verstappen Racing.",
+          "why": "Notizia di pista che riguarda il campione di F1 Max Verstappen."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ricardo Juncos exits as JHR rebrands to Hollinger Motorsport under Brad Hollinger",
+          "url": "https://www.motorsport.com/indycar/news/ricardo-juncos-exits-as-jhr-rebrands-to-hollinger-motorsport-under-brad-hollinger/10883829/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T22:04:49.000Z"
+        },
+        {
+          "title": "Why Jenson Button said Nigel Mansell's title-winning Williams FW14B felt like a modern F1 car",
+          "url": "https://www.motorsport.com/culture/news/button-mansells-active-williams-fw14b-felt-like-a-modern-f1-car/10883787/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T21:00:03.000Z"
+        },
+        {
+          "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
+          "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-18T20:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+          "source": "The Block",
+          "time": "2026-12-19T05:30:00.000Z",
+          "summary": "Gli sviluppatori di Bitcoin rivedono la proposta di aggiornamento quantistico e si registrano movimenti su wallet storici.",
+          "why": "Aggiornamento tecnico rilevante per l'andamento e la sicurezza di Bitcoin."
+        },
+        {
+          "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+          "source": "The Block",
+          "time": "2026-12-18T22:09:09.000Z",
+          "summary": "La SEC ha emesso una no-action letter per consentire a Equiniti e Bullish la conversione di azioni tradizionali in token.",
+          "why": "Notizia regolatoria che incide sui mercati digitali e sulla tokenizzazione."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Anthropic inasprisce i limiti di Claude per frenare lo sviluppo dell’IA",
+          "url": "https://it.investing.com/news/company-news/anthropic-inasprisce-i-limiti-di-claude-per-frenare-lo-sviluppo-dellia-3694891",
+          "source": "Investing.com Italia",
+          "time": "2026-12-19T04:20:08.000Z"
+        },
+        {
+          "title": "Stellantis pianifica aumenti di prezzo negli USA a gennaio per i chip",
+          "url": "https://it.investing.com/news/stock-market-news/stellantis-pianifica-aumenti-di-prezzo-negli-usa-a-gennaio-per-i-chip-3694760",
+          "source": "Investing.com Italia",
+          "time": "2026-12-18T22:18:40.000Z"
+        },
+        {
+          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+          "source": "The Block",
+          "time": "2026-12-18T21:16:29.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in rialzo del 5,57% nelle 24h. Tra le notizie di settore, gli sviluppatori rivedono la proposta di aggiornamento quantistico e vecchi wallet muovono 92 milioni di dollari.",
+    "etf": "Indice in rialzo dell'1,94% in seduta. Nessuna causa specifica menzionata nelle notizie di oggi per questo mercato globale, che segue il sentiment azionario generale.",
+    "perSymbol": {
+      "BTC": "Bitcoin in rialzo del 5,57% nelle 24h. Tra le notizie di settore, gli sviluppatori rivedono la proposta di aggiornamento quantistico e vecchi wallet muovono 92 milioni di dollari.",
+      "SWDA": "Indice in rialzo dell'1,94% in seduta. Nessuna causa specifica menzionata nelle notizie di oggi per questo mercato globale, che segue il sentiment azionario generale.",
+      "CSPX": "S&P 500 in rialzo del 2,19% in seduta. Nessun dato macroeconomico o notizia specifica presente oggi negli articoli per giustificare questo movimento dell'indice statunitense.",
+      "CNDX": "Nasdaq 100 in rialzo dell'1,98% in seduta. Non sono presenti notizie specifiche sui titoli tecnologici dell'indice tra gli articoli odierni che motivino la variazione."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "3 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 64,
+    "sourcesFail": 3,
+    "fetched": 1102,
+    "assigned": 269,
+    "errors": [
+      {
+        "source": "Corriere della Calabria",
+        "error": "fetch failed"
+      },
+      {
+        "source": "Bestmovie",
+        "error": "fetch failed"
+      },
+      {
+        "source": "Calcio e Finanza",
+        "error": "fetch failed"
+      }
+    ]
+  }
+}
