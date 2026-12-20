@@ -1,0 +1,699 @@
+{
+  "editionId": "2026-12-20-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-20",
+  "dateLong": "Domenica 20 dicembre",
+  "dateShort": "dom 20 dic",
+  "generatedAt": "2026-12-20T08:43:52.306Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 7.5,
+    "feels": 6.4,
+    "min": 7.2,
+    "max": 9.3,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 43654,
+        "change": -1.0718638665651548,
+        "currency": "EUR",
+        "spark": "M2.0,2.1 L6.6,2.3 L11.1,2.0 L15.7,3.0 L20.3,11.5 L24.9,22.6 L29.4,26.0 L34.0,21.0 L38.6,19.9 L43.1,20.0 L47.7,15.6 L52.3,19.9 L56.9,20.0 L61.4,19.0 L66.0,19.1 L70.6,21.6 L75.1,23.8 L79.7,23.7 L84.3,22.9 L88.9,21.1 L93.4,19.1 L98.0,19.8"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.12,
+        "change": 1.94,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 738.47,
+        "change": 2.19,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1490.1,
+        "change": 1.98,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "09:30",
+        "event": "Gigante femminile",
+        "league": "1ª manche | St. Moritz",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "10:30",
+        "event": "Gigante maschile",
+        "league": "1ª manche | Alta Badia",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "11:00",
+        "event": "Campionato Primavera Juventus-Fiorentina",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:20",
+        "event": "Inter U23 - Casarano…",
+        "league": "",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:20",
+        "event": "Desenzano - Cittadella",
+        "league": "Serie C",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:30",
+        "event": "Fiorentina – Bologna",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:30",
+        "event": "2ª manche femminile",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:00",
+        "event": "Live match",
+        "league": "Serie A",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "2ª manche maschile",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:00",
+        "event": "Rayo Vallecano - Malaga",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:20",
+        "event": "Catania - Foggia",
+        "league": "Serie C",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:43",
+        "event": "Zona Serie A Enilive: TOR-CAG, VEN-MON",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "11:30",
+        "event": "Road to Sharjah GP of Sharjah: Race",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Cosedil F3 Motors Akademia Messina - Dragons Offanengo",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Le Mans - Limoges",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "fba8eb45",
+    "title": "Rialzo Bitcoin oltre 47.000 $, ma cresce pressione vendita pre-Natale",
+    "url": "https://news.bitcoin.com/it/market-updates/rialzo-bitcoin-oltre-47000-ma-cresce-pressione-vendita-pre-natale/",
+    "source": "Bitcoin.com News",
+    "time": "2026-12-19T01:47:00.000Z",
+    "summary": "Il prezzo del Bitcoin è salito a 47.322 dollari con un rialzo giornaliero del 7,4%, frenato però da pressioni di vendita natalizie.",
+    "why": "Fornisce dati aggiornati sull'andamento del Bitcoin e sulle dinamiche degli ETF spot.",
+    "section": "Mercati e Bitcoin",
+    "sectionId": "mercati"
+  },
+  "tl_dr": [
+    "Bitcoin supera i 47.000 dollari trainato da un rialzo del 7,4%, ma cresce la pressione di vendita prima di Natale.",
+    "A Lissone il mercato settimanale cambia posizione e si registrano picchi di segnalazioni per borseggi tra le bancarelle.",
+    "A Monza il tecnico Juric conferma la permanenza di Varela e punta a fare bene nella prossima trasferta.",
+    "In arrivo un servizio online per presentare le richieste di rimborso sulle tratte autostradali gestite da più concessionarie.",
+    "Il film Il treno dei bambini va in onda in prima visione televisiva, tratto da una storia di forte impatto emotivo."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Lissone: il mercato si sposta e i borseggiatori lo seguono, picco di segnalazioni",
+          "url": "https://www.msn.com/it-it/notizie/other/lissone-il-mercato-si-sposta-e-i-borseggiatori-lo-seguono-picco-di-segnalazioni/ar-AA2jWhIQ",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-19T10:30:00.000Z",
+          "summary": "Il mercato di Lissone si sposta in una nuova location, ma continuano a registrarsi numerosi episodi di borseggi.",
+          "why": "Utile per chi frequenta il mercato cittadino: serve maggiore attenzione ai portafogli tra i banchi."
+        },
+        {
+          "title": "La lirica di Verdi nella prepositurale ‘La forza del destino’ in scena a Lissone",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/la-lirica-di-verdi-nella-4f963aaf",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T04:21:02.000Z",
+          "summary": "Va in scena a Lissone una versione ridotta e in formato opéra-comique della lirica La forza del destino di Verdi.",
+          "why": "Segnala un evento culturale locale pensato per avvicinare nuovi spettatori al genere operistico."
+        },
+        {
+          "title": "Scontro diretto. Lesmo-Lissone. Inseguendo. Mariano in vetta",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/scontro-diretto-lesmo-lissone-inseguendo-mariano-e440403b",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T07:15:45.000Z",
+          "summary": "Il girone di andata del campionato di Promozione si chiude con lo scontro diretto tra Lesmo e Lissone.",
+          "why": "Riguarda lo sport locale e la sfida calcistica della squadra di Lissone."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza, Juric: \"Varela? Tanti fanno sei mesi e poi vanno via, ma con lui non accadrà\"",
+          "url": "https://www.msn.com/it-it/sport/calcio/monza-juric-varela-tanti-fanno-sei-mesi-e-poi-vanno-via-ma-con-lui-non-accadr%C3%A0/ar-AA2jSaAt",
+          "source": "Calciomercato",
+          "time": "2026-12-18T07:53:14.000Z",
+          "summary": "L'allenatore del Monza smentisce le voci su una possibile partenza a gennaio di Gustavo Varela.",
+          "why": "Aggiorna sulle strategie e sulla rosa del Monza in vista delle prossime sessioni di mercato."
+        },
+        {
+          "title": "Monza, cocaina nei bagni del locale: il Questore chiude l’attività per sette giorni",
+          "url": "https://www.mbnews.it/2026/12/monza-cocaina-nei-bagni-del-locale-il-questore-chiude-lattivita-per-sette-giorni/",
+          "source": "MBNews",
+          "time": "2026-12-19T01:44:00.000Z",
+          "summary": "Il Questore di Monza ha disposto la chiusura per sette giorni di un locale dopo il sequestro di cocaina nei bagni.",
+          "why": "Segnala un provvedimento di sicurezza pubblica avvenuto sul territorio cittadino."
+        },
+        {
+          "title": "La mappa della fortuna a Monza e in Brianza: ecco i comuni dove si vince di più al Gratta&Vinci",
+          "url": "https://www.monzatoday.it/dossier/economia/gratta_vinci-monza-provincia-mappa-vincite-dove.html",
+          "source": "MonzaToday",
+          "time": "2026-12-19T16:00:00.000Z",
+          "summary": "Un'analisi sui bollettini di Lotterie Nazionali evidenzia la distribuzione di premi al Gratta e Vinci in 35 comuni della Brianza.",
+          "why": "Mappa la diffusione delle vincite con i gratta e vinci nella provincia di Monza e Brianza."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "IL monza VUOLE STUPIRE ANCORA. Juric, la rivincita: \"Tutti ci davano già retrocessi. E io esonerato... Ora serve calma»",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/il-monza-vuole-stupire-ancora-dda13202",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T07:13:15.000Z"
+        },
+        {
+          "title": "Il rilancio del bike park e dell’area per lo sport. Ci sono delle proposte",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-rilancio-del-bike-5031766d",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T05:00:21.000Z"
+        },
+        {
+          "title": "Quattro sguardi che raccontano il territorio e le sue persone",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/quattro-sguardi-che-raccontano-il-ee8c9987",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T04:24:32.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Rimborso 730 2026 senza sostituto, quando arriva dall'Agenzia delle Entrate e a chi spetta",
+          "url": "https://tg24.sky.it/economia/2026/12/18/rimborso-730-2026-agenzia-entrate-quando",
+          "source": "Sky TG24",
+          "time": "2026-12-17T23:00:00.000Z",
+          "summary": "Leggi su Sky TG24 l'articolo Rimborso 730 2026 senza sostituto, quando arriva dall'Agenzia delle Entrate e a chi spetta ...",
+          "why": ""
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Il servizio è già online e dalla fine di gennaio 2027 consentirà agli automobilisti di presentare le richieste di rimborso, anche per i viaggi su tratte gestite da più ...",
+          "url": "https://www.open.online/2026/12/18/flowais-piattaforma-unica-rimborsi-autostrade-come-funziona/",
+          "source": "Open",
+          "time": "2026-12-18T15:55:00.000Z",
+          "summary": "È online il servizio che da fine gennaio 2027 permetterà di chiedere rimborsi anche per viaggi su tratte di più concessionarie.",
+          "why": "Rilevante per chi viaggia in autostrada e vuole capire come ottenere rimborsi per i pedaggi."
+        },
+        {
+          "title": "Entro il 2032 previsti 217 milioni di nuovi posti di lavoro e 128 milioni di posti destinati a scomparire: come cambia il mercato del lavoro",
+          "url": "https://www.orizzontescuola.it/entro-il-2032-previsti-217-milioni-di-nuovi-posti-di-lavoro-e-128-milioni-di-posti-destinati-a-scomparire-come-cambia-il-mercato-del-lavoro/",
+          "source": "Orizzonte Scuola",
+          "time": "2026-12-19T23:30:00.000Z",
+          "summary": "Il Future of Jobs Report 2027 stima l'arrivo di milioni di nuovi posti di lavoro e la scomparsa di altri entro il 2032.",
+          "why": "Offre una previsione a lungo termine sull'evoluzione globale del mercato del lavoro e delle competenze."
+        },
+        {
+          "title": "Tredicesime a rischio per i lavoratori in appalto dell'ex Ilva, sindacati in allarme",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/tredicesime-a-rischio-per-i-lavoratori-in-appalto-dellex-ilva-sindacati-in-allarme_85996376-ad51-47b5-9015-f4eb76fc13f4.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-19T16:33:10.000Z",
+          "summary": "I sindacati esprimono forte preoccupazione per il rischio di mancato pagamento delle tredicesime agli appalti dell'ex Ilva.",
+          "why": "Segnala una criticità economica per i lavoratori impiegati negli appalti industriali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "DONNE & LAVORO | Occupazione in crescita, ma resta il nodo dei divari",
+          "url": "https://www.ilsussidiario.net/news/donne-lavoro-occupazione-in-crescita-ma-resta-il-nodo-dei-divari/3031273/",
+          "source": "IlSussidiario.net",
+          "time": "2026-12-19T22:20:00.000Z"
+        },
+        {
+          "title": "Mercato del Lavoro: in Italia l'impatto dell'AI cambia in base a ruoli e competenze",
+          "url": "https://www.impresacity.it/news/57621/mercato-del-lavoro-in-italia-l-impatto-dell-ai-cambia-in-base-a-ruoli-e-competenze.html",
+          "source": "ImpresaCity",
+          "time": "2026-12-18T06:30:00.000Z"
+        },
+        {
+          "title": "INAPP: “Dal 2019 al 2025 l’occupazione femminile cresce e migliora: 395mila donne in più nel mercato del lavoro sono una risorsa per la transizione demografica”",
+          "url": "https://giornaledellepmi.it/inapp-dal-2019-al-2025-loccupazione-femminile-cresce-e-migliora-395mila-donne-in-piu-nel-mercato-del-lavoro-sono-una-risorsa-per-la-transizione-demografica/",
+          "source": "Il Giornale delle PMI",
+          "time": "2026-12-16T13:41:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Rotary Vibo Valentia, Paul Harris Fellow al giovane pianista Alberto Greco",
+          "url": "https://www.zoom24.it/news/518705286662/rotary-vibo-valentia-paul-harris-fellow-al-giovane-pianista-alberto-greco",
+          "source": "Zoom24",
+          "time": "2026-12-20T06:56:42.000Z",
+          "summary": "Il Rotary Club Vibo Valentia ha assegnato il riconoscimento Paul Harris Fellow al giovane pianista Alberto Greco.",
+          "why": "Notizia di cronaca locale e culturale che riguarda il territorio di Vibo Valentia."
+        },
+        {
+          "title": "Posta religiosa al boss al 41 bis, via libera dalla Cassazione",
+          "url": "https://www.corrieredellacalabria.it/2026/12/20/posta-religiosa-al-boss-al-41-bis-via-libera-dalla-cassazione/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-20T08:23:09.000Z",
+          "summary": "La Cassazione dà il via libera alla ricezione di due opuscoli religiosi per un boss detenuto al regime del 41 bis.",
+          "why": "Aggiornamento di cronaca giudiziaria di interesse regionale calabrese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Le proposte di “Cosenza capitale” e la volontà di essere protagonista alle prossime elezioni amministrative",
+          "url": "https://www.corrieredellacalabria.it/2026/12/20/le-proposte-di-cosenza-capitale-e-la-volonta-di-essere-protagonista-alle-prossime-elezioni-amministrative/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-20T08:40:36.000Z"
+        },
+        {
+          "title": "La Calabria nel quadro di un Mezzogiorno sempre in difficoltà",
+          "url": "https://www.corrieredellacalabria.it/2026/12/20/la-calabria-nel-quadro-di-un-mezzogiorno-sempre-in-difficolta/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-20T08:14:02.000Z"
+        },
+        {
+          "title": "Sottosegretari regionali, verso l’abrogazione definitiva in Calabria",
+          "url": "https://www.quotidianodelsud.it/calabria/politica/regionale/2026/12/20/sottosegretari-regionali-verso-labrogazione-definitiva-in-calabria",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-20T08:09:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "“Il treno dei bambini”, Serena Rossi: «In questa storia c’è anche mia nonna»",
+          "url": "https://www.sorrisi.com/tv/film/il-treno-dei-bambini-serena-rossi-in-questa-storia-ce-anche-mia-nonna/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-20T07:43:00.000Z",
+          "summary": "Il film Il treno dei bambini viene trasmesso in prima visione televisiva, accompagnato dal commento dell'attrice Serena Rossi.",
+          "why": "Segnala un titolo cinematografico di rilievo disponibile oggi in televisione."
+        },
+        {
+          "title": "Su Prime Video, il cult sottovalutato di Oliver Stone che riscrive il genere: la guerra senza eroi né gloria",
+          "url": "https://www.badtaste.it/articoli/su-prime-video-il-cult-sottovalutato-di-oliver-stone-che-riscrive-il-genere-la-guerra-senza-eroi-ne-gloria",
+          "source": "BadTaste",
+          "time": "2026-12-19T16:00:25.000Z",
+          "summary": "Prime Video propone il film di Oliver Stone sulla guerra in Vietnam visto attraverso un racconto privo di retorica.",
+          "why": "Consiglio di visione per la prima serata sulle piattaforme di streaming."
+        },
+        {
+          "title": "Dune: Parte Tre e perché abbiamo bisogno del cinema di Denis Villeveuve",
+          "url": "https://movieplayer.it/articoli/dune-parte-tre-perche-abbiamo-bisogno-cinema-denis-villeveuve_38357/",
+          "source": "Movieplayer",
+          "time": "2026-12-19T15:00:00.000Z",
+          "summary": "Dune: Parte Tre conclude la trilogia cinematografica diretta da Denis Villeneuve.",
+          "why": "Aggiornamento sulle grandi produzioni cinematografiche e sulle uscite in sala."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "I migliori film italiani del 2026",
+          "url": "https://movieplayer.it/articoli/migliori-film-italiani-2026_38345/",
+          "source": "Movieplayer",
+          "time": "2026-12-20T07:00:00.000Z"
+        },
+        {
+          "title": "Harry Potter, il cast parla della serie durante la premiere: “Siamo entusiasti e orgogliosi”",
+          "url": "https://www.badtaste.it/articoli/harry-potter-il-cast-parla-della-serie-durante-la-premiere-siamo-entusiasti-e-orgogliosi",
+          "source": "BadTaste",
+          "time": "2026-12-19T21:25:17.000Z"
+        },
+        {
+          "title": "Una coppia esplosiva, come finisce il film con Jackie Chan: la battaglia per Red Hare e la scelta decisiva di Luo",
+          "url": "https://www.badtaste.it/articoli/una-coppia-esplosiva-come-finisce-il-film-con-jackie-chan-la-battaglia-per-red-hare-e-la-scelta-decisiva-di-luo",
+          "source": "BadTaste",
+          "time": "2026-12-19T20:00:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "La Juve batte 3-0 la Roma all'Olimpico CRONACA e FOTO Milan-Como termina 1-1 Al Sassuolo il derby salvezza con il Parma",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/la-juve-batte-3-0-la-roma-allolimpico-cronaca-e-foto-milan-como-termina-1-1-al-sassuolo_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-19T22:40:59.000Z",
+          "summary": "La Juventus batte la Roma per 3-0 all'Olimpico con i gol di Kolo Muani, Woltemade e Conceição. Pareggio 1-1 tra Milan e Como, mentre il Sassuolo si aggiudica il derby salvezza contro il Parma.",
+          "why": "Risultati chiave della Serie A con la vittoria della Juventus sulla Roma e il pareggio del Milan."
+        },
+        {
+          "title": "Dove vedere Genoa Udinese tv streaming gratis: la diretta del match",
+          "url": "https://www.calcioefinanza.it/2026/12/20/dove-vedere-genoa-udinese-tv-streaming-gratis-la-diretta-del-match/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-20T06:54:52.000Z",
+          "summary": "ªSarà il 57° confronto tra Genoa e Fiorentina in Serie A al Ferraris. Il bilancio sorride ai padroni di casa, che hanno ottenuto più vittorie rispetto ai viola.",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dove vedere Venezia Monza in tv e streaming gratis: orario e diretta",
+          "url": "https://www.calcioefinanza.it/2026/12/20/dove-vedere-venezia-monza-in-tv-e-streaming-gratis-orario-e-diretta/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-20T06:52:44.000Z"
+        },
+        {
+          "title": "Calcio in TV oggi, 20 dicembre: Palermo–Entella e le partite di Serie A",
+          "url": "https://www.msn.com/it-it/notizie/other/calcio-in-tv-oggi-20-dicembre-palermo-entella-e-le-partite-di-serie-a/ar-AA2jY7Pd",
+          "source": "Mediagol",
+          "time": "2026-12-20T00:16:10.000Z"
+        },
+        {
+          "title": "Reggina nella bolgia di Gela. «In campo col piglio giusto» LE PROBABILI FORMAZIONI",
+          "url": "https://www.msn.com/it-it/notizie/other/reggina-nella-bolgia-di-gela-in-campo-col-piglio-giusto-le-probabili-formazioni/ar-AA2jXt1r",
+          "source": "Gazzetta del Sud",
+          "time": "2026-12-19T23:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Kimi Antonelli’s first autograph as F1 world champion goes on a one-of-one Topps card",
+          "url": "https://www.motorsport.com/f1/news/kimi-antonellis-first-autograph-as-f1-world-champion-goes-on-a-one-of-one-topps-card/10883905/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T11:23:30.000Z",
+          "summary": "Kimi Antonelli celebra il titolo di campione del mondo F1 2026 firmando la sua prima carta autografata one-of-one per Topps.",
+          "why": "Aggiornamento sul neo campione del mondo F1 Kimi Antonelli."
+        },
+        {
+          "title": "HRT and Christopher Mies return to Bathurst one year after kangaroo crash",
+          "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/hrt-and-christopher-mies-return-to-bathurst-one-year-after-kangaroo-crash/10883952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T23:00:02.000Z",
+          "summary": "One year after his extremely brief, yet memorable appearance at the Bathurst 12 Hour, Christopher Mies gets a second chance at his favorite track with Ford. Haupt Racing Team will once again enter a factory-supported…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Cleetus McFarland buys an entire fleet of Legends cars",
+          "url": "https://www.motorsport.com/general/news/cleetus-mcfarland-buys-an-entire-fleet-of-legends-cars/10883973/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T19:07:20.000Z"
+        },
+        {
+          "title": "Why Aston Martin believes BoP will remain essential in WEC's 2030 Hypercar rules",
+          "url": "https://www.motorsport.com/wec/news/why-aston-martin-believes-bop-will-remain-essential-in-wecs-2030-hypercar-rules/10883707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T16:27:32.000Z"
+        },
+        {
+          "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
+          "url": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-19T16:00:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Rialzo Bitcoin oltre 47.000 $, ma cresce pressione vendita pre-Natale",
+          "url": "https://news.bitcoin.com/it/market-updates/rialzo-bitcoin-oltre-47000-ma-cresce-pressione-vendita-pre-natale/",
+          "source": "Bitcoin.com News",
+          "time": "2026-12-19T01:47:00.000Z",
+          "summary": "Il prezzo del Bitcoin è salito a 47.322 dollari con un rialzo giornaliero del 7,4%, frenato però da pressioni di vendita natalizie.",
+          "why": "Fornisce dati aggiornati sull'andamento del Bitcoin e sulle dinamiche degli ETF spot."
+        },
+        {
+          "title": "Bitcoin supera i $47.000 mentre i wallet dormienti si risvegliano",
+          "url": "https://it.investing.com/news/cryptocurrency-news/bitcoin-supera-i-47000-mentre-i-rischi-di-custodia-ridisegnano-il-mercato-crypto-3694905",
+          "source": "Investing.com Italia",
+          "time": "2026-12-19T05:56:06.000Z",
+          "summary": "Il Bitcoin supera la soglia dei 47.000 dollari in concomitanza con la riattivazione di alcuni wallet rimasti dormienti.",
+          "why": "Monitora i movimenti di prezzo e il comportamento dei grandi investitori nel mercato crypto."
+        },
+        {
+          "title": "Bitcoin si mantiene sopra i $46k mentre i deflussi dagli ETF pesano sulle prospettive",
+          "url": "https://it.investing.com/news/cryptocurrency-news/bitcoin-si-mantiene-sopra-i-46k-mentre-i-deflussi-dagli-etf-pesano-sulle-prospettive-3695042",
+          "source": "Investing.com Italia",
+          "time": "2026-12-20T05:48:01.000Z",
+          "summary": "Il Bitcoin si mantiene sopra i 46.000 dollari mentre continuano a pesare i deflussi registrati dagli ETF.",
+          "why": "Informa sullo stato di salute della criptovaluta e sui flussi di capitale istituzionale."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Citi valuta il ciclo quadriennale di Bitcoin: schema o strumento?",
+          "url": "https://it.investing.com/news/cryptocurrency-news/citi-valuta-il-ciclo-quadriennale-di-bitcoin-schema-storico-o-strumento-previsivo-3695051",
+          "source": "Investing.com Italia",
+          "time": "2026-12-20T07:37:50.000Z"
+        },
+        {
+          "title": "La tempesta perfetta della Tecnologia non è finita: perché Yorkville punta sull’AI",
+          "url": "https://it.investing.com/news/stock-market-news/la-tempesta-perfetta-della-tecnologia-non-e-finita-perche-yorkville-punta-sullai-3695008",
+          "source": "Investing.com Italia",
+          "time": "2026-12-19T23:55:00.000Z"
+        },
+        {
+          "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+          "source": "The Block",
+          "time": "2026-12-19T23:08:53.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù dell'1,07% (24h) a 43.654 €, frenato dai deflussi dagli ETF spot e dalla crescente pressione di vendita pre-Natale nonostante il recente test sopra i 47.000 $.",
+    "etf": "In rialzo dell'1,94% nella seduta a 130,12 €, sostenuto dal forte slancio del settore tecnologico e dell'Intelligenza Artificiale che traina i mercati globali.",
+    "perSymbol": {
+      "BTC": "Giù dell'1,07% (24h) a 43.654 €, frenato dai deflussi dagli ETF spot e dalla crescente pressione di vendita pre-Natale nonostante il recente test sopra i 47.000 $.",
+      "SWDA": "In rialzo dell'1,94% nella seduta a 130,12 €, sostenuto dal forte slancio del settore tecnologico e dell'Intelligenza Artificiale che traina i mercati globali.",
+      "CSPX": "In rialzo del 2,19% nella seduta a 738,47 €, spinto dal rally tecnologico e dagli investimenti legati all'Intelligenza Artificiale che guidano Wall Street.",
+      "CNDX": "In rialzo dell'1,98% nella seduta a 1490,10 €, sostenuto dalla forte spinta del comparto tecnologico e dalle prospettive positive legate all'AI."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "6 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 61,
+    "sourcesFail": 6,
+    "fetched": 1009,
+    "assigned": 187,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Bestmovie",
+        "error": "fetch failed"
+      },
+      {
+        "source": "Repubblica Spettacoli",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
