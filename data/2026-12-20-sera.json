@@ -1,0 +1,663 @@
+{
+  "editionId": "2026-12-20-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-20",
+  "dateLong": "Domenica 20 dicembre",
+  "dateShort": "dom 20 dic",
+  "generatedAt": "2026-12-20T19:34:13.443Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 8,
+    "feels": 7,
+    "min": 7.2,
+    "max": 8,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "rovesci"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 43865,
+        "change": -0.48623147082480406,
+        "currency": "EUR",
+        "spark": "M2.0,2.1 L6.6,2.3 L11.1,2.0 L15.7,3.0 L20.3,11.5 L24.9,22.6 L29.4,26.0 L34.0,21.0 L38.6,19.9 L43.1,20.0 L47.7,15.6 L52.3,19.9 L56.9,20.0 L61.4,19.0 L66.0,19.1 L70.6,21.6 L75.1,23.8 L79.7,23.7 L84.3,22.9 L88.9,21.1 L93.4,19.1 L98.0,19.5"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.12,
+        "change": 1.94,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 738.47,
+        "change": 2.19,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1490.1,
+        "change": 1.98,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-18"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "09:30",
+        "event": "Gigante femminile",
+        "league": "1ª manche | St. Moritz",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "10:30",
+        "event": "Gigante maschile",
+        "league": "1ª manche | Alta Badia",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "11:00",
+        "event": "Campionato Primavera Juventus-Fiorentina",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:20",
+        "event": "Inter U23 - Casarano…",
+        "league": "",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:20",
+        "event": "Desenzano - Cittadella",
+        "league": "Serie C",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:30",
+        "event": "Fiorentina – Bologna",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:30",
+        "event": "2ª manche femminile",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:00",
+        "event": "Live match",
+        "league": "Serie A",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "2ª manche maschile",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:00",
+        "event": "Rayo Vallecano - Malaga",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:20",
+        "event": "Catania - Foggia",
+        "league": "Serie C",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:43",
+        "event": "Zona Serie A Enilive: TOR-CAG, VEN-MON",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "11:30",
+        "event": "Road to Sharjah GP of Sharjah: Race",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Cosedil F3 Motors Akademia Messina - Dragons Offanengo",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Le Mans - Limoges",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "fc1fbc76",
+    "title": "Il Monza non si ferma più: rimonta sotto il diluvio a Venezia, decidono Akinsanmiro e Varela",
+    "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/venezia-vub57wpq",
+    "source": "Il Giorno — Monza e Brianza",
+    "time": "2026-12-20T16:32:06.000Z",
+    "summary": "Il Monza ha vinto per 2-1 sul campo del Venezia grazie ai gol di Akinsanmiro e Varela, chiudendo il 2026 fuori dalla zona retrocessione.",
+    "why": "Risultato ufficiale della squadra per cui tifi, utile per seguire il campionato senza rumor di mercato.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Il Monza vince 2-1 a Venezia sotto il diluvio con i gol di Akinsanmiro e Varela, chiudendo il 2026 fuori dalla zona retrocessione.",
+    "L'Agenzia delle Entrate ha avviato i bonifici dei rimborsi Irpef per il 730 senza sostituto d'imposta, in pagamento tra dicembre e marzo.",
+    "Il Senato USA ha confermato i nuovi commissari di SEC e CFTC, segnando un passaggio chiave per la regolamentazione crypto.",
+    "La serie cult Hanno ucciso l'uomo ragno arriva in chiaro in prima serata su Rai2 dopo il successo sulle piattaforme.",
+    "Una nuova scossa di terremoto di magnitudo 2.4 è stata registrata nel pomeriggio nella provincia di Cosenza, senza danni."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Lissone celebra i suoi campioni: da Milano Cortina 2026 ai nonni Gal",
+          "url": "https://www.ilcittadinomb.it/news/sport/lissone-celebra-i-suoi-campioni-da-milano-cortina-2026-ai-nonni-gal/",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-20T01:31:00.000Z",
+          "summary": "Lissone ha celebrato i protagonisti dello sport locale nella palestra Piermarini in occasione del tradizionale appuntamento con il Natale dell’atleta.",
+          "why": "Riguarda gli eventi e i personaggi della vita cittadina di Lissone. Nessuna azione richiesta."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Il Monza non si ferma più: rimonta sotto il diluvio a Venezia, decidono Akinsanmiro e Varela",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/venezia-vub57wpq",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T16:32:06.000Z",
+          "summary": "Il Monza ha vinto per 2-1 sul campo del Venezia grazie ai gol di Akinsanmiro e Varela, chiudendo il 2026 fuori dalla zona retrocessione.",
+          "why": "Risultato ufficiale della squadra per cui tifi, utile per seguire il campionato senza rumor di mercato."
+        },
+        {
+          "title": "A Monza nella \"nuova\" piscina (più green) inaugurata anche la palestra",
+          "url": "https://www.monzatoday.it/attualita/nuova-piscina-pia-grande-palestra.html",
+          "source": "MonzaToday",
+          "time": "2026-12-19T05:59:00.000Z",
+          "summary": "Inaugurata a Monza la nuova area fitness all'interno della piscina riqualificata, con ulteriori interventi previsti per il 2027.",
+          "why": "Segnala l'apertura di nuovi servizi sportivi cittadini. Puoi valutare di frequentare la nuova struttura."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "IL monza VUOLE STUPIRE ANCORA. Juric, la rivincita: \"Tutti ci davano già retrocessi. E io esonerato... Ora serve calma»",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/il-monza-vuole-stupire-ancora-dda13202",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T07:13:15.000Z"
+        },
+        {
+          "title": "Il rilancio del bike park e dell’area per lo sport. Ci sono delle proposte",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-rilancio-del-bike-5031766d",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T05:00:21.000Z"
+        },
+        {
+          "title": "Quattro sguardi che raccontano il territorio e le sue persone",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/quattro-sguardi-che-raccontano-il-ee8c9987",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T04:24:32.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Rimborso 730 dicembre 2026, arrivano i bonifici: chi riceve i soldi ora, chi deve aspettare marzo e come controllare",
+          "url": "https://www.ilmattino.it/schede/rimborsi_irpef_730_2026_pagamenti_controlli_scadenze-rimborso_730_dicembre_2026_cosa_succede_a_chi_non_ha_comunicato_l_iban-6-9963205.html",
+          "source": "Il Mattino",
+          "time": "2026-12-20T07:10:00.000Z",
+          "summary": "L'Agenzia delle Entrate ha avviato le procedure per i rimborsi Irpef del 730 senza sostituto d'imposta, in pagamento tra dicembre e marzo.",
+          "why": "Ti interessa per la gestione dei tuoi soldi e delle scadenze fiscali. Controlla la tua posizione per l'accredito."
+        },
+        {
+          "title": "Rimborso 730, Agenzia delle Entrate: Accrediti il 21 e 22 Dicembre. Confermate le Date",
+          "url": "https://www.msn.com/it-it/notizie/other/rimborso-730-agenzia-delle-entrate-accrediti-il-21-e-22-dicembre-confermate-le-date/ar-AA2jYwBL",
+          "source": "TuttoLavoro24",
+          "time": "2026-12-20T00:30:00.000Z",
+          "summary": "L'Agenzia delle Entrate ha confermato gli accrediti dei rimborsi fiscali del 730 previsti per il 21 e 22 dicembre.",
+          "why": "Rimarca le date esatte dei pagamenti fiscali di fine anno. Verifica il conto se rientri tra i beneficiari."
+        },
+        {
+          "title": "Piste ciclabili, la Lombardia stanzia 30 milioni: ecco chi potrà ottenere i finanziamenti",
+          "url": "https://citynext.it/2026/12/19/lombardia-30-milioni-per-le-piste-ciclabili-contributi-fino-al-90-per-comuni-e-province-i-dettagli/",
+          "source": "citynext",
+          "time": "2026-12-19T07:59:00.000Z",
+          "summary": "La Regione Lombardia ha stanziato 30 milioni di euro per finanziare fino al 90% dei progetti comunali dedicati alle piste ciclabili.",
+          "why": "Incide sulla mobilità e sulle infrastrutture del territorio lombardo in cui vivi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lo speciale sulla Manovra finanziaria 2027",
+          "url": "https://tg24.sky.it/economia/approfondimenti/bonus-famiglie-manovra-2027-misure-novita",
+          "source": "Sky",
+          "time": "2026-12-19T06:25:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "DONNE & LAVORO | Occupazione in crescita, ma resta il nodo dei divari",
+          "url": "https://www.ilsussidiario.net/news/donne-lavoro-occupazione-in-crescita-ma-resta-il-nodo-dei-divari/3031273/",
+          "source": "IlSussidiario.net",
+          "time": "2026-12-19T22:20:00.000Z",
+          "summary": "L'Inapp ha pubblicato i dati relativi all'occupazione femminile in Italia, evidenziando una crescita ma confermando il nodo dei divari.",
+          "why": "Offre una panoramica aggiornata sulle dinamiche del mercato del lavoro italiano."
+        },
+        {
+          "title": "Italian Sea Group, attesa domani la risposta del Tribunale all'offerta Sanlorenzo",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/20/italian-sea-group-attesa-domani-la-risposta-del-tribunale-allofferta-sanlorenzo_cdab53a6-fdc0-47fc-aa62-46eddd1add9b.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-20T15:48:10.000Z",
+          "summary": "Nell'agenda Sri martedì l'accordo coi sindacati e mercoledì la firma del'atto di cessione",
+          "why": ""
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "La terra trema ancora, nuova scossa oggi in Calabria",
+          "url": "https://www.zoom24.it/news/475755613702/la-terra-trema-ancora-nuova-scossa-oggi-in-calabria",
+          "source": "Zoom24",
+          "time": "2026-12-20T17:07:56.000Z",
+          "summary": "Una scossa di terremoto di magnitudo 2.4 è stata registrata nel pomeriggio di domenica 20 dicembre nella provincia di Cosenza, senza danni.",
+          "why": "Aggiornamento sismico sulla regione d'origine. Non richiede alcuna azione specifica."
+        },
+        {
+          "title": "Giovane sparisce nel nulla, apprensione a Vibo (NOME)",
+          "url": "https://www.zoom24.it/news/407036136966/vibo-giovane-sparito-appello",
+          "source": "Zoom24",
+          "time": "2026-12-20T18:05:00.000Z",
+          "summary": "Apprensione a Vibo Valentia e in provincia per la scomparsa di Ayoub Dellagi, un giovane di 21 anni di cui non si hanno più notizie.",
+          "why": "Cronaca locale del territorio di origine a cui prestare attenzione."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Depuratore di Ravagnese, il dossier del comitato sull’impianto «insalubre» a 100 metri dalle scuole e dalle case",
+          "url": "https://www.corrieredellacalabria.it/2026/12/20/depuratore-di-ravagnese-il-dossier-del-comitato-sullimpianto-insalubre-a-100-metri-dalle-scuole-e-dalle-case/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-20T18:39:17.000Z"
+        },
+        {
+          "title": "Cimiteri chiusi a Natale a Vibo, l’opposizione: “La maggioranza boccia la richiesta d’urgenza”",
+          "url": "https://www.quotidianodelsud.it/calabria/vibo-valentia/politica/pubblica-amministrazione/2026/12/20/cimiteri-chiusi-a-natale-a-vibo-lopposizione-la-maggioranza-boccia-la-richiesta-durgenza",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-20T18:01:57.000Z"
+        },
+        {
+          "title": "Esplosione durante una cena tra amici a Taurianova, tre feriti",
+          "url": "https://www.corrieredellacalabria.it/2026/12/20/esplosione-durante-una-cena-tra-amici-a-taurianova-tre-feriti/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-20T16:45:14.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Hanno ucciso l’uomo ragno arriva in chiaro su Rai2: la leggendaria storia degli 883 riparte dalla generalista",
+          "url": "https://www.tvblog.it/post/hanno-ucciso-luomo-ragno-arriva-in-chiaro-su-rai2-la-leggendaria-storia-degli-883-riparte-dalla-generalista",
+          "source": "TvBlog",
+          "time": "2026-12-20T19:00:31.000Z",
+          "summary": "La serie televisiva Hanno ucciso l'uomo ragno, incentrata sulla storia degli 883, arriva in chiaro nella prima serata di Rai2.",
+          "why": "Segnalazione di un contenuto di intrattenimento di rilievo in arrivo sulla TV generalista."
+        },
+        {
+          "title": "Mogol compie 90 anni: una giornata in Umbria con il Maestro, stasera su Rai 1",
+          "url": "https://www.badtaste.it/articoli/mogol-compie-90-anni-una-giornata-in-umbria-con-il-maestro-stasera-su-rai-1",
+          "source": "BadTaste",
+          "time": "2026-12-20T18:00:29.000Z",
+          "summary": "Domenica 20 dicembre alle 21:30 su Rai 1 va in onda In (P)arte Mogol, il documentario di Alex Infascelli dedicato ai 90 anni di Giulio Rapetti.",
+          "why": "Segnalazione di uno speciale televisivo in onda questa sera."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il treno dei bambini, la storia è vera? La vicenda dei 70mila bambini e il ricordo della nonna di Serena Rossi",
+          "url": "https://www.badtaste.it/articoli/il-treno-dei-bambini-la-storia-e-vera-la-vicenda-dei-70mila-bambini-e-il-ricordo-della-nonna-di-serena-rossi",
+          "source": "BadTaste",
+          "time": "2026-12-20T19:30:19.000Z"
+        },
+        {
+          "title": "Window between us è il nuovo film di Makoto Shinkai: trama e data di uscita al cinema",
+          "url": "https://www.bestmovie.it/news/window-between-us-e-il-nuovo-film-di-makoto-shinkai-trama-e-data-di-uscita-al-cinema/984970/",
+          "source": "Bestmovie",
+          "time": "2026-12-20T19:07:47.000Z"
+        },
+        {
+          "title": "Il Sanremo di Settembre: “Volevo essere come Pino Daniele”",
+          "url": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/20/news/settembre_intervista_tra_i_big_sanremo_2027-425813413/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-20T19:01:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Supercoppa italiana: Inter-Lazio in campo martedì alle 21 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/supercoppa-italiana-inter-lazio-in-campo-martedi-alle-21-diretta_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T18:35:21.000Z",
+          "summary": "Supercoppa italiana: Inter-Lazio in campo martedì alle 21 in diretta a San Siro.",
+          "why": "Partita di cartello della Supercoppa italiana."
+        },
+        {
+          "title": "Serie A: il Monza espugna Venezia 2-1, il Torino batte il Cagliari 1-0",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-il-monza-espugna-venezia-2-1-il-torino-batte-il-cagliari-1-0_8ac16c83-cce3-46dd-9239-0b17cea94367.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T15:57:30.000Z",
+          "summary": "Il Monza espugna Venezia per 2-1 e il Torino batte il Cagliari 1-0 grazie a un rigore di Mandragora.",
+          "why": "Risultati recenti di Serie A."
+        },
+        {
+          "title": "Calcio donne: Juve avanza in Coppa Italia, ai quarti c'è il Milan",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-donne-juve-avanza-in-coppa-italia-ai-quarti-ce-il-milan_52c7f0ae-a38c-4856-a671-e5dd891a18fd.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T19:26:57.000Z",
+          "summary": "Coppa Italia femminile: la Juventus avanza ai quarti di finale battendo in rimonta il Frosinone per 4-2.",
+          "why": "Aggiornamento sul calcio femminile italiano."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Serie A: la Fiorentina in caduta libera, ko con il Bologna ed è contestazione",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-la-fiorentina-in-caduta-libera-ko-con-il-bologna-ed-e-contestazione_9bda0cbb-6002-42c1-bd67-a9b14c851ed9.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T19:29:51.000Z"
+        },
+        {
+          "title": "Serie A: Atalanta-Napoli DIRETTA e FOTO",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T19:27:45.000Z"
+        },
+        {
+          "title": "Abate al suo Torino, 'portiamoci dietro questo veleno'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/abate-al-suo-torino-portiamoci-dietro-questo-veleno_a3432c71-25d1-4a22-883f-cf23108aedb4.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T19:24:53.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
+          "url": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T13:00:03.000Z",
+          "summary": "Annunciate le date e le informazioni chiave per i test pre-campionato di Formula 1 del 2027.",
+          "why": "Novità ufficiali sul calendario F1."
+        },
+        {
+          "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
+          "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T15:00:04.000Z",
+          "summary": "Guenther Steiner esprime dubbi sul possibile passaggio di Andrea Stella da McLaren a capo della Ferrari.",
+          "why": "Aggiornamenti di mercato e dirigenziali in F1."
+        },
+        {
+          "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
+          "url": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T13:00:03.000Z",
+          "summary": "Gianpiero Lambiase racconta i retroscena sulla nascita della fortunata partnership con Max Verstappen in Red Bull.",
+          "why": "Approfondimento tecnico e storico sulla F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "New WRC team reveals 2027 challenger",
+          "url": "https://www.autosport.com/wrc/news/new-wrc-team-unveils-2027-car/10884099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-20T18:00:08.000Z"
+        },
+        {
+          "title": "RMC Motorsport unveils WRC 2027 car",
+          "url": "https://www.motorsport.com/wrc/news/rmc-motorsport-unveils-wrc-2027-car/10884095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T18:00:02.000Z"
+        },
+        {
+          "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
+          "url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T16:00:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+          "source": "The Block",
+          "time": "2026-12-20T14:53:50.000Z",
+          "summary": "Il Senato americano ha confermato i candidati alla presidenza di SEC e CFTC, definendo la futura supervisione su crypto e mercati di previsione.",
+          "why": "Rilevante per la regolamentazione internazionale del settore crypto e dei mercati finanziari."
+        },
+        {
+          "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+          "source": "The Block",
+          "time": "2026-12-20T18:12:08.000Z",
+          "summary": "I programmatori di Bitcoin si sono divisi su due proposte alternative, Hashstone e Waystone, per proteggere i wallet futuri dai computer quantistici.",
+          "why": "Aggiornamento tecnico di rilievo sull'infrastruttura e sulla sicurezza di lungo termine di Bitcoin."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Titoli da monitorare nella settimana del 21-25 dicembre 2026",
+          "url": "https://it.investing.com/news/stock-market-news/titoli-da-monitorare-nella-settimana-del-2125-dicembre-2026-3695118",
+          "source": "Investing.com Italia",
+          "time": "2026-12-20T15:48:08.000Z"
+        },
+        {
+          "title": "I prezzi delle GPU Blackwell di Nvidia potrebbero scendere del 48% e restare redditizi",
+          "url": "https://it.investing.com/news/technology-news/i-prezzi-delle-gpu-blackwell-di-nvidia-potrebbero-scendere-del-48-e-restare-redditizi-3695112",
+          "source": "Investing.com Italia",
+          "time": "2026-12-20T15:34:39.000Z"
+        },
+        {
+          "title": "Wall Street è troppo ottimista per il 2027?",
+          "url": "https://it.investing.com/news/stock-market-news/wall-street-e-troppo-ottimista-per-il-2027-3695094",
+          "source": "Investing.com Italia",
+          "time": "2026-12-20T14:01:42.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù dello 0.49% nelle 24h. Il mercato sconta il dibattito tra gli sviluppatori sull'aggiornamento quantistico Hashstone e la nomina dei nuovi commissari SEC e CFTC confermata dal Senato.",
+    "etf": "In rialzo dell'1,94% in seduta. Nessuna causa specifica nelle notizie di oggi per il listino globale, che riflette l'andamento generale dei mercati azionari.",
+    "perSymbol": {
+      "BTC": "Giù dello 0.49% nelle 24h. Il mercato sconta il dibattito tra gli sviluppatori sull'aggiornamento quantistico Hashstone e la nomina dei nuovi commissari SEC e CFTC confermata dal Senato.",
+      "SWDA": "In rialzo dell'1,94% in seduta. Nessuna causa specifica nelle notizie di oggi per il listino globale, che riflette l'andamento generale dei mercati azionari.",
+      "CSPX": "In rialzo del 2,19% in seduta. Nessuna causa specifica nelle notizie di oggi per l'indice S&P 500, in attesa di sviluppi macroeconomici.",
+      "CNDX": "In rialzo dell'1,98% in seduta. Nessuna causa specifica nelle notizie di oggi per il Nasdaq 100, nonostante le recenti analisi sui titoli legati all'intelligenza artificiale."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1030,
+    "assigned": 245,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
