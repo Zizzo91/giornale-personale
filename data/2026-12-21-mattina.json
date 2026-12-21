@@ -1,0 +1,596 @@
+{
+  "editionId": "2026-12-21-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-21",
+  "dateLong": "Lunedì 21 dicembre",
+  "dateShort": "lun 21 dic",
+  "generatedAt": "2026-12-21T08:46:44.922Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 7.9,
+    "feels": 6.9,
+    "min": 5,
+    "max": 9.7,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "rovesci"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 42758,
+        "change": -1.9857537630882802,
+        "currency": "EUR",
+        "spark": "M2.0,2.3 L6.6,2.0 L11.1,3.0 L15.7,11.5 L20.3,22.6 L24.9,26.0 L29.4,21.0 L34.0,19.9 L38.6,20.0 L43.1,15.6 L47.7,19.9 L52.3,20.0 L56.9,19.0 L61.4,19.1 L66.0,21.6 L70.6,23.8 L75.1,23.7 L79.7,22.9 L84.3,21.1 L88.9,19.1 L93.4,20.1 L98.0,21.3"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.68,
+        "change": 0.72,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 742.07,
+        "change": 0.64,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1506.5,
+        "change": 0.81,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "11:00",
+        "event": "Lazio U20 – Hellas Verona U20",
+        "league": "Primavera 1",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:00",
+        "event": "Campionato Primavera Sassuolo-Roma",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Campionato Primavera Albionoleffe-Torino",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "17:45",
+        "event": "Coppa del Mondo, Alta Badia: slalom maschile",
+        "league": "1ª manche",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:00",
+        "event": "Wolfsburg - Union Berlino",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:30",
+        "event": "Serie B",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:45",
+        "event": "Rio Ave - Benfica",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Prime Time",
+        "league": "Serie A",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Chelsea – Aston Villa",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno e Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Slalom maschile",
+        "league": "2ª manche",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Athletic Bilbao - Betis",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "b6449c74",
+    "title": "Venezia-Monza 1-2: Juric vince ancora. Decide il gol di Varela",
+    "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/venezia-monza/video-highlights",
+    "source": "Sky Sport",
+    "time": "2026-12-20T08:02:00.000Z",
+    "summary": "Il Monza vince in trasferta a Venezia per 2-1 in rimonta sotto la pioggia, deciso dal gol di Varela.",
+    "why": "Segui il Monza in campionato. Guarda la prossima partita per verificare la continuità di squadra.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Il Monza vince a Venezia per 2-1 in rimonta sotto una pioggia torrenziale grazie al gol decisivo di Varela.",
+    "Presentate le 26 aree dismesse a Monza da bonificare tra amianto e metalli pesanti.",
+    "Il governo archivia il reddito di cittadinanza puntando sul nuovo collocamento digitale.",
+    "Arrivano i primi episodi de I delitti del BarLume 14 su Sky Cinema e NOW per le festività.",
+    "BFF Bank approva il Piano Strategico 2027-2029 e un aumento di capitale da 400 milioni di euro."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Venezia-Monza 1-2: Juric vince ancora. Decide il gol di Varela",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/venezia-monza/video-highlights",
+          "source": "Sky Sport",
+          "time": "2026-12-20T08:02:00.000Z",
+          "summary": "Il Monza vince in trasferta a Venezia per 2-1 in rimonta sotto la pioggia, deciso dal gol di Varela.",
+          "why": "Segui il Monza in campionato. Guarda la prossima partita per verificare la continuità di squadra."
+        },
+        {
+          "title": "Dall'ex scuola alle fabbriche abbandonate: la mappa delle 26 aree dismesse di Monza da bonificare (e perché non possono diventare parchi)",
+          "url": "https://www.monzatoday.it/dossier/aree-dismesse-monza-bonifiche-parchi-torri-bio-ecologiche.html",
+          "source": "MonzaToday",
+          "time": "2026-12-20T16:00:00.000Z",
+          "summary": "Censite 26 aree dismesse a Monza da bonificare, tra amianto e metalli pesanti, con proposte di torri bio-ecologiche.",
+          "why": "Riguarda il territorio di Monza e la sua trasformazione urbana. Controlla i piani del Comune."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Monza, oltre 150mila addobbi natalizi “taroccati”: maxi sequestro da 180mila euro",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/sequestro-addobbi-natalizi-e1487ac6",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-21T08:35:49.000Z"
+        },
+        {
+          "title": "Una Brianza da record. Dall’Autodromo alle ville aperte",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/una-brianza-da-record-dallautodromo-162eff99",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-21T04:19:09.000Z"
+        },
+        {
+          "title": "IL monza VUOLE STUPIRE ANCORA. Juric, la rivincita: \"Tutti ci davano già retrocessi. E io esonerato... Ora serve calma»",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/il-monza-vuole-stupire-ancora-dda13202",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-20T07:13:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Calderone archivia la stagione del reddito di cittadinanza: “Non era uno strumento che poteva produrre lavoro”. Ora domanda e offerta si incontrano",
+          "url": "https://www.secoloditalia.it/2026/12/calderone-archivia-la-stagione-del-reddito-di-cittadinanza-non-era-uno-strumento-che-poteva-produrre-lavoro-ora-domanda-e-offerta-si-incontrano/",
+          "source": "Secolo d'Italia",
+          "time": "2026-12-18T06:26:00.000Z",
+          "summary": "Il governo archivia ufficialmente il reddito di cittadinanza puntando sul nuovo sistema di collocamento digitale tra domanda e offerta.",
+          "why": "Aggiornamento sulle politiche del lavoro e occupazione statali."
+        },
+        {
+          "title": "Il gas scende sotto i 69 euro sulla piazza Ttf di Amsterdam",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-gas-scende-sotto-i-69-euro-sulla-piazza-ttf-di-amsterdam_335ecf9f-1ab1-45e5-874d-bccd0650dea3.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-21T07:10:56.000Z",
+          "summary": "I contratti future sul mese di gennaio cedono il 4,4%. Venerdì era a 70",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Nasce Flowais, il portale unico per le autostrade",
+          "url": "https://www.msn.com/it-it/notizie/other/nasce-flowais-il-portale-unico-per-le-autostrade/ar-AA2jZEqE",
+          "source": "Rai News",
+          "time": "2026-12-20T17:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Tre furti nei negozi a Crotone, tradito dalle ferite presunto ladro seriale",
+          "url": "https://www.corrieredellacalabria.it/2026/12/21/tre-furti-nei-negozi-a-crotone-tradito-dalle-ferite-presunto-ladro-seriale/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-21T08:35:31.000Z",
+          "summary": "La Polizia lo ha fermato per ferite sospette e avrebbe raccolto l’ammissione sui colpi alle casse L'articolo Tre furti nei negozi a Crotone, tradito dalle ferite presunto ladro seriale proviene da Corriere della…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Nuova esplosione nella notte alla periferia di Roma",
+          "url": "https://www.corrieredellacalabria.it/2026/12/21/nuova-esplosione-nella-notte-alla-periferia-di-roma/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-21T08:21:58.000Z"
+        },
+        {
+          "title": "Raid russi su Zaporizhzhia e sul Mar Nero, colpito il ponte Vantovy",
+          "url": "https://www.corrieredellacalabria.it/2026/12/21/raid-russi-su-zaporizhzhia-e-sul-mar-nero-colpito-il-ponte-vantovy/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-21T07:55:04.000Z"
+        },
+        {
+          "title": "Calvario giudiziario con il \"giallo\" per un armaiolo del Vibonese: da indagato a probabile risarcito",
+          "url": "https://www.zoom24.it/news/544475090438/vibo-armaiolo-risarcimento-danni-serra-san-bruno",
+          "source": "Zoom24",
+          "time": "2026-12-21T07:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "I delitti del BarLume 14, la recensione del primo episodio In altissimo mare: ritorno al passato",
+          "url": "https://movieplayer.it/articoli/i-delitti-del-barlume-14-recensione-in-altissimo-mare-episodio-1_38358/",
+          "source": "Movieplayer",
+          "time": "2026-12-21T08:00:00.000Z",
+          "summary": "Tornano su Sky Cinema e NOW i nuovi episodi de I delitti del BarLume 14 per le festività natalizie.",
+          "why": "Nuova uscita sulle piattaforme di streaming da guardare in TV."
+        },
+        {
+          "title": "“Salute!” racconta la sanità con gioia. Milani: “Ho visto medici combattere per il proprio reparto”",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/21/news/salute_racconta_la_sanita_con_gioia_riccardo_milani_antonio_albanese_virginia_raffaele-425813577/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-21T04:00:00.000Z",
+          "summary": "Arriva in sala dal 25 dicembre la commedia Salute! ambientata in un ospedale del Molise con Raffaele e Albanese.",
+          "why": "Nuova uscita al cinema per le festività."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Harry Potter, la nuova Hermione sarà diversa da quella di Emma Watson: promette di conquistare i fan dei libri",
+          "url": "https://www.badtaste.it/articoli/harry-potter-la-nuova-hermione-sara-diversa-da-quella-di-emma-watson-promette-di-conquistare-i-fan-dei-libri",
+          "source": "BadTaste",
+          "time": "2026-12-21T08:15:49.000Z"
+        },
+        {
+          "title": "Avengers: Doomsday distrugge record in tutto il Multiverso! I numeri del cinecomic Marvel",
+          "url": "https://www.bestmovie.it/news/avengers-doomsday-distrugge-record-in-tutto-il-multiverso-i-numeri-del-cinecomic-marvel/984985/",
+          "source": "Bestmovie",
+          "time": "2026-12-21T08:09:56.000Z"
+        },
+        {
+          "title": "Frankie Valli, addio al “Jersey boy” che cantò “Grease” e “Can’t Take My Eyes Off of You”",
+          "url": "https://www.repubblica.it/spettacoli/2026/12/21/news/frankie_valli_e_morto_la_voce_dei_the_four_seasons_aveva_92_anni-425814177/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-21T08:06:08.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Juric, 'la vittoria del Monza a Venezia è stata completa'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-juric-la-vittoria-del-monza-a-venezia-e-stata-completa_dddb39f4-ed8e-465c-8687-d1ab45c449c4.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T16:55:05.000Z",
+          "summary": "Il tecnico Juric ha definito la vittoria del Monza a Venezia come una prova completa, sottolineando tuttavia che ci sono ancora diversi aspetti da migliorare.",
+          "why": "Aggiornamento sul Monza e sulle dichiarazioni del tecnico."
+        },
+        {
+          "title": "Serie A: l'Atalanta rimonta due volte, il Napoli pareggia a Bergamo",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-latalanta-rimonta-due-volte-il-napoli-pareggia-a-bergamo_12d31115-ca87-4aaa-90d7-277ed385e7ad.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T21:42:03.000Z",
+          "summary": "Pareggio scoppiettante tra Atalanta e Napoli a Bergamo: Kessié e Krstovic rispondono alle reti di Hojlund e McTominay in un match ricco di emozioni.",
+          "why": "Risultato e sintesi di un match di Serie A."
+        },
+        {
+          "title": "Serie A: la Fiorentina in caduta libera, ko con il Bologna ed è contestazione",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-la-fiorentina-in-caduta-libera-ko-con-il-bologna-ed-e-contestazione_9bda0cbb-6002-42c1-bd67-a9b14c851ed9.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T19:29:51.000Z",
+          "summary": "Momento difficile per la Fiorentina, sconfitta in casa dal Bologna e in piena crisi di risultati. La società conferma intanto la fiducia a Vanoli.",
+          "why": "Notizia di Serie A sulla situazione della Fiorentina."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "C'è solo l'Inter in scia della super Lazio. Il Napoli non vince più, ma Allegri resta",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio.-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T22:53:19.000Z"
+        },
+        {
+          "title": "Partite in TV oggi, lunedì 21 dicembre: Chelsea, Liga e le big portoghesi. Dove vederle",
+          "url": "https://www.msn.com/it-it/sport/calcio/partite-in-tv-oggi-luned%C3%AC-21-dicembre-chelsea-liga-e-le-big-portoghesi-dove-vederle/ar-AA2k1w4G",
+          "source": "Milan News",
+          "time": "2026-12-20T22:50:58.000Z"
+        },
+        {
+          "title": "Calcio: Sarri, 'più compatti e ordinati, ma difensivamente ancora fragili'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-sarri-piu-compatti-e-ordinati-ma-difensivamente-ancora-fragili_c643557e-6689-4c08-81fa-dfa8ded2d7a7.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-20T22:47:40.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+          "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T23:55:12.000Z",
+          "summary": "L'ex pilota Eddie Irvine ritiene che la Ferrari avrebbe grandi difficoltà nel giustificare la scelta di un pilota principale tra Lewis Hamilton e Charles Leclerc.",
+          "why": "Analisi sulle dinamiche interne in casa Ferrari."
+        },
+        {
+          "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T14:30:04.000Z",
+          "summary": "Oscar Piastri frena le aspettative sulla vettura McLaren del 2027, dichiarando di essere consapevole che la nuova monoposto non risolverà magicamente tutti i problemi.",
+          "why": "Dichiarazioni di un pilota in ottica futura."
+        },
+        {
+          "title": "F1 2027 pre-season testing: All dates, details and key information",
+          "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-20T13:00:03.000Z",
+          "summary": "Definite le date e i dettagli ufficiali per i test pre-campionato di Formula 1 del 2027, il tradizionale appuntamento d'inizio stagione per le monoposto in pista.",
+          "why": "Informazioni sul calendario dei test F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "New WRC team reveals 2027 challenger",
+          "url": "https://www.autosport.com/wrc/news/new-wrc-team-unveils-2027-car/10884099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-20T18:00:08.000Z"
+        },
+        {
+          "title": "RMC Motorsport unveils WRC 2027 car",
+          "url": "https://www.motorsport.com/wrc/news/rmc-motorsport-unveils-wrc-2027-car/10884095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T18:00:02.000Z"
+        },
+        {
+          "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
+          "url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-20T16:00:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "[BREAKING] BFF Bank S.p.A.: approvato Piano Strategico 2027-2029 e aumento di capitale da 400 milioni di euro con Cerberus, J.C. Flowers e AMCO",
+          "url": "https://it.investing.com/news/global-filings/breaking-bff-bank-spa-approvato-piano-strategico-20272029-e-aumento-di-capitale-da-400-milioni-di-euro-con-cerberus-jc-flowers-e-amco-93CH-3695267",
+          "source": "Investing.com Italia",
+          "time": "2026-12-21T07:04:44.000Z",
+          "summary": "BFF Bank ha approvato il Piano Strategico 2027-2029 e un aumento di capitale da 400 milioni con Cerberus, J.C. Flowers e AMCO.",
+          "why": "Rilevante per l'andamento dei mercati e le operazioni finanziarie principali."
+        },
+        {
+          "title": "Kering svaluta di 1,2 miliardi la quota del 30% in Valentino",
+          "url": "https://www.wallstreetitalia.com/news/kering-svaluta-di-12-miliardi-la-quota-del-30-in-valentino/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-21T08:09:44.000Z",
+          "summary": "Kering ha registrato una svalutazione non monetaria di 1,2 miliardi di euro sulla quota del 30% in Valentino a causa delle performance.",
+          "why": "Notizia finanziaria sui mercati internazionali e grandi marchi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "ETF attivi e la nuova frontiera del reddito fisso: BNY Investments debutta in Europa",
+          "url": "https://www.wallstreetitalia.com/etf-attivi-e-la-nuova-frontiera-del-reddito-fisso-bny-investments-debutta-in-europa/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-21T08:35:36.000Z"
+        },
+        {
+          "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+          "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+          "source": "The Block",
+          "time": "2026-12-21T08:26:17.000Z"
+        },
+        {
+          "title": "Officina Stellare: nuovo contratto da 1,7€ con Argotec per fornitura telescopi spaziali",
+          "url": "https://www.wallstreetitalia.com/news/officina-stellare-nuovo-contratto-da-17e-con-argotec-per-fornitura-telescopi-spaziali/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-21T08:10:54.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù dell'1.99%. Nessuna causa macro specifica nelle notizie di oggi, ma si segnalano movimenti di wallet storici di Ethereum e partnership internazionali sulle stablecoin.",
+    "etf": "In rialzo dello 0.72% in seduta. Il listino globale beneficia del clima generale, sebbene pesino notizie aziendali come la svalutazione di Kering su Valentino.",
+    "perSymbol": {
+      "BTC": "Giù dell'1.99%. Nessuna causa macro specifica nelle notizie di oggi, ma si segnalano movimenti di wallet storici di Ethereum e partnership internazionali sulle stablecoin.",
+      "SWDA": "In rialzo dello 0.72% in seduta. Il listino globale beneficia del clima generale, sebbene pesino notizie aziendali come la svalutazione di Kering su Valentino.",
+      "CSPX": "In rialzo dello 0.64% in seduta. L'indice azionario statunitense avanza senza notizie di rilievo nell'agenda macro odierna.",
+      "CNDX": "In rialzo dello 0.81% in seduta. Il comparto tecnologico sale nonostante notizie contrastanti nel settore AI, tra investimenti in fotonica e incidenti sperimentali."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1021,
+    "assigned": 208,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
