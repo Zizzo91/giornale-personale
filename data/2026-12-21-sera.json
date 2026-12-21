@@ -1,0 +1,645 @@
+{
+  "editionId": "2026-12-21-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-21",
+  "dateLong": "Lunedì 21 dicembre",
+  "dateShort": "lun 21 dic",
+  "generatedAt": "2026-12-21T18:53:07.985Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 6.1,
+    "feels": 4.9,
+    "min": 6,
+    "max": 10.3,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "rovesci"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 41909,
+        "change": -4.569771239501121,
+        "currency": "EUR",
+        "spark": "M2.0,2.3 L6.6,2.0 L11.1,3.0 L15.7,11.5 L20.3,22.6 L24.9,26.0 L29.4,21.0 L34.0,19.9 L38.6,20.0 L43.1,15.6 L47.7,19.9 L52.3,20.0 L56.9,19.0 L61.4,19.1 L66.0,21.6 L70.6,23.8 L75.1,23.7 L79.7,22.9 L84.3,21.1 L88.9,19.1 L93.4,20.1 L98.0,22.5"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.61,
+        "change": 0.67,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 741.28,
+        "change": 0.54,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1490.8,
+        "change": -0.24,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "11:00",
+        "event": "Lazio U20 – Hellas Verona U20",
+        "league": "Primavera 1",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:00",
+        "event": "Campionato Primavera Sassuolo-Roma",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Campionato Primavera Albionoleffe-Torino",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "17:45",
+        "event": "Coppa del Mondo, Alta Badia: slalom maschile",
+        "league": "1ª manche",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:00",
+        "event": "Wolfsburg - Union Berlino",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:30",
+        "event": "Serie B",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:45",
+        "event": "Rio Ave - Benfica",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Prime Time",
+        "league": "Serie A",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Chelsea – Aston Villa",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno e Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Slalom maschile",
+        "league": "2ª manche",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Athletic Bilbao - Betis",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "9092d08e",
+    "title": "Flowais, portale unico per i rimborsi dei pedaggi autostradali: le richieste aprono a fine gennaio",
+    "url": "https://www.smartworld.it/news/flowais-rimborsi-pedaggi-autostradali-aiscat-app.html",
+    "source": "SmartWorld",
+    "time": "2026-12-21T09:01:00.000Z",
+    "summary": "Nasce Flowais, la piattaforma unica per la gestione e la richiesta dei rimborsi dei pedaggi autostradali.",
+    "why": "Semplifica la richiesta di rimborsi tra concessionarie diverse. Preparati a inviare le richieste dalla fine di gennaio.",
+    "section": "Lavoro e CCNL",
+    "sectionId": "lavoro"
+  },
+  "tl_dr": [
+    "Apre a fine gennaio la piattaforma Flowais per i rimborsi unici dei pedaggi autostradali.",
+    "Il Comune di Monza si prepara ad approvare il nuovo bilancio con 31 opere e spese in aumento.",
+    "Wall Street apre la seduta in rialzo, con il Nasdaq che guida i guadagni di mercato.",
+    "Strategy acquista altri 1.500 Bitcoin, portando la tesoreria aziendale a quota 855.000.",
+    "Il film di Angelo Duro, Vietato ai minorati, arriverà nelle sale cinematografiche il 6 gennaio."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Al centro VAR di Lissone il primo incontro per la certificazione di nuovi video match officials internazionali",
+          "url": "https://www.aia-figc.it/news/al-centro-var-di-lissone-il-primo-incontro-per-la-certificazione-di-nuovi-video-match-officials-internazionali-28949/",
+          "source": "Associazione Italiana Arbitri",
+          "time": "2026-12-20T16:00:00.000Z",
+          "summary": "Primo appuntamento di formazione al centro VAR di Lissone per il nuovo percorso di certificazione dei video match officials internazionali.",
+          "why": "Riguarda direttamente la vita cittadina di Lissone. Nessuna azione richiesta."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza, vandali alla primaria don Milani: danneggiati pc e smartboard",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/vandali-primaria-don-milani-uk51xg87",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-21T10:03:06.000Z",
+          "summary": "Attacco vandalico alla scuola primaria don Milani di Monza: danneggiati computer e smartboard.",
+          "why": "Un episodio che colpisce i servizi e la sicurezza scolastica cittadina. Nessuna azione richiesta."
+        },
+        {
+          "title": "Il comune di Monza verso l'approvazione del nuovo bilancio: spese in aumento di circa 8 milioni di euro",
+          "url": "https://www.monzatoday.it/attualita/bilancio-2027-monza-spese-previste.html",
+          "source": "MonzaToday",
+          "time": "2026-12-21T07:30:00.000Z",
+          "summary": "Il Comune di Monza discute il nuovo bilancio con spese in aumento di circa 8 milioni e 31 nuove opere previste.",
+          "why": "Impatta direttamente sui servizi, sulle scuole e sulla spesa pubblica locale. Nessuna azione richiesta."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Monza, mercato bloccato a gennaio: mancano 15 milioni di euro",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/mercato-bloccato-a-gennaio-15-milioni-di-euro-otu7ci4h",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-21T11:17:39.000Z"
+        },
+        {
+          "title": "Monza, oltre 150mila addobbi natalizi “taroccati”: maxi sequestro da 180mila euro",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/sequestro-addobbi-natalizi-e1487ac6",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-21T08:35:49.000Z"
+        },
+        {
+          "title": "Il bomber del Monza ‘tutto cuore’ anche fuori dal campo che passa una sera in aiuto ai senzatetto",
+          "url": "https://www.monzatoday.it/attualita/cisom-dany-mota-monza-senzatetto.html",
+          "source": "MonzaToday",
+          "time": "2026-12-21T06:07:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Rimborso 730, partiti i bonifici dall’Agenzia delle Entrate: le province più veloci",
+          "url": "https://www.msn.com/it-it/money/welfare-e-sostegno-del-governo/rimborso-730-partiti-i-bonifici-dall-agenzia-delle-entrate-le-province-pi%C3%B9-veloci/ar-AA2k2UV9",
+          "source": "TuttoLavoro24",
+          "time": "2026-12-21T05:00:00.000Z",
+          "summary": "Partiti i bonifici dei rimborsi IRPEF da parte dell'Agenzia delle Entrate per chi ha presentato il modello 730.",
+          "why": "Permette di verificare l'arrivo dei rimborsi fiscali spettanti. Controlla il proprio conto o il cassetto fiscale."
+        },
+        {
+          "title": "Caro carburante, da Regione 10 milioni per le imprese agricole e agromeccaniche. Domande entro il primo febbraio",
+          "url": "https://www.espansionetv.it/2026/12/20/caro-carburante-da-regione-10-milioni-per-le-imprese-agricole-e-agromeccaniche-domande-entro-il-primo-febbraio/",
+          "source": "EspansioneTv",
+          "time": "2026-12-20T03:00:00.000Z",
+          "summary": "Regione Lombardia stanzia 10 milioni di euro per le imprese agricole contro il caro carburante.",
+          "why": "Offre un contributo economico per le aziende del settore. Verifica i requisiti e presenta domanda entro il primo febbraio."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Rapina in gioielleria a Milano, bandito in fuga perde parte del bottino",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/21/rapina-in-gioielleria-a-milano-bandito-in-fuga-perde-parte-del-bottino_c177b536-ac3a-42da-848d-480e603cb19a.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-21T13:20:34.000Z"
+        },
+        {
+          "title": "Reati fiscali e societari, Gdf confisca casa di 200 mq in centro a Bergamo",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/21/reati-fiscali-e-societari-gdf-confisca-casa-di-200-mq-in-centro-a-bergamo_86d02af7-96b0-4068-838a-13871347bee4.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-21T13:16:11.000Z"
+        },
+        {
+          "title": "La Gdf sequestra 28 tonnellate di benzina di contrabbando sull'A22 a Mantova",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/21/la-gdf-sequestra-28-tonnellate-di-benzina-di-contrabbando-sulla22-a-mantova_e0784031-6303-455c-9fdd-43244f7b7208.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-21T09:38:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Flowais, portale unico per i rimborsi dei pedaggi autostradali: le richieste aprono a fine gennaio",
+          "url": "https://www.smartworld.it/news/flowais-rimborsi-pedaggi-autostradali-aiscat-app.html",
+          "source": "SmartWorld",
+          "time": "2026-12-21T09:01:00.000Z",
+          "summary": "Nasce Flowais, la piattaforma unica per la gestione e la richiesta dei rimborsi dei pedaggi autostradali.",
+          "why": "Semplifica la richiesta di rimborsi tra concessionarie diverse. Preparati a inviare le richieste dalla fine di gennaio."
+        },
+        {
+          "title": "Lavoro in Italia, più contratti stabili ma meno occupati nel terzo trimestre: il divario tra persone e posti di lavoro",
+          "url": "https://www.notiziariofinanziario.com/lavoro-in-italia-piu-contratti-stabili-ma-meno-occupati-nel-terzo-trimestre-il-divario-tra-persone-e-posti-di-lavoro/",
+          "source": "Notiziario Finanziario",
+          "time": "2026-12-21T09:58:00.000Z",
+          "summary": "Il mercato del lavoro italiano nel terzo trimestre mostra un aumento dei contratti stabili ma un calo degli occupati complessivi.",
+          "why": "Fornisce il polso sull'andamento dell'occupazione e dei contratti a tempo indeterminato. Nessuna azione richiesta."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Porti: 22 assunzioni a tempo indeterminato a Trieste e Monfalcone",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/porti-22-assunzioni-a-tempo-indeterminato-a-trieste-e-monfalcone_ec643106-62e0-4254-8c9d-14955c43f9b8.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-21T17:53:02.000Z"
+        },
+        {
+          "title": "Ex Ilva, sindacati 'riorganizzare turni Cornigliano per risparmiare su costi energia'",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/ex-ilva-sindacati-riorganizzare-turni-cornigliano-per-risparmiare-su-costi-energia_5164fde5-ee68-4364-9d66-5a3295adb3d3.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-21T15:04:31.000Z"
+        },
+        {
+          "title": "Il gas scende ai livelli dello scorso 28 agosto al Ttf di Amsterdam",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-gas-scende-ai-livelli-dello-scorso-28-agosto-al-ttf-di-amsterdam_8d877c69-4b89-4d7c-8d1e-89eb245e55ce.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-21T11:26:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Saldi invernali in Calabria al via il 5 gennaio, dureranno fino all'1 marzo",
+          "url": "https://www.ansa.it/calabria/notizie/2026/12/21/saldi-invernali-in-calabria-al-via-il-5-gennaio-dureranno-fino-all1-marzo_c019c533-e03e-40b2-af5c-e810aac08b70.html",
+          "source": "ANSA Calabria",
+          "time": "2026-12-21T17:12:01.000Z",
+          "summary": "I saldi invernali in Calabria inizieranno il 5 gennaio e dureranno fino al primo marzo.",
+          "why": "Utile per pianificare gli acquisti stagionali sul territorio. Nessuna azione richiesta."
+        },
+        {
+          "title": "Caro carburante, al via i ristori per 451 imprese dell’autotrasporto calabrese",
+          "url": "https://www.quotidianodelsud.it/calabria/cronache/economia/2026/12/21/caro-carburante-al-via-i-ristori-per451-imprese-dellautotrasporto-calabrese",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-21T16:51:08.000Z",
+          "summary": "Al via i ristori a fondo perduto per 451 imprese dell'autotrasporto calabrese per far fronte al caro carburante.",
+          "why": "Interesse diretto per le aziende di trasporto locali. Verifica l'erogazione dei fondi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Sanità privata accreditata, 34 associazioni scrivono alla Meloni",
+          "url": "https://www.corrieredellacalabria.it/2026/12/21/sanita-privata-accreditata-34-associazioni-scrivono-alla-meloni/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-21T18:31:43.000Z"
+        },
+        {
+          "title": "Cinema e luce, martedì 22 dicembre 2026 le meraviglie di Calabria sui Rai 3",
+          "url": "https://www.quotidianodelsud.it/calabria/cosenza/societa-e-cultura/televisione/2026/12/21/cinema-e-luce-martedi-22-dicembre-2026-le-meraviglie-di-calabria-sui-rai-3",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-21T18:14:45.000Z"
+        },
+        {
+          "title": "Ricadi, la magia del Natale prende vita con i piccoli dell’Oratorio “San Carlo Acutis”",
+          "url": "https://www.zoom24.it/news/316841823750/ricadi-la-magia-del-natale-prende-vita-con-i-piccoli-dell-oratorio-san-carlo-acutis",
+          "source": "Zoom24",
+          "time": "2026-12-21T18:03:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "“Torno cambiato, ma in peggio”: in “Vietato ai minorati” la provocazione di Angelo Duro. Sarà vero?",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/21/news/angelo_duro_vietato_ai_minorati_film_trailer_politicamente_scorretto-425816072/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-21T18:18:12.000Z",
+          "summary": "Il film Vietato ai minorati di Angelo Duro uscirà nelle sale cinematografiche il prossimo 6 gennaio.",
+          "why": "Segnala l'uscita di una nuova pellicola in sala. Valuta la visione al cinema."
+        },
+        {
+          "title": "The Gilded Age 4: la spiegazione del finale (e cosa ci aspetta nella stagione 5)",
+          "url": "https://movieplayer.it/articoli/the-gilded-age-4-spiegazione-finale_38365/",
+          "source": "Movieplayer",
+          "time": "2026-12-21T16:45:00.000Z",
+          "summary": "La quarta stagione della serie HBO The Gilded Age si conclude, aprendo interrogativi in vista della quinta stagione.",
+          "why": "Aggiorna sulle uscite e sui finali delle serie TV in streaming. Nessuna azione richiesta."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "The Impossible, la famiglia del film con Tom Holland esiste davvero: cosa le è successo dopo lo tsunami?",
+          "url": "https://www.badtaste.it/articoli/the-impossible-la-famiglia-del-film-con-tom-holland-esiste-davvero-cosa-le-e-successo-dopo-lo-tsunami",
+          "source": "BadTaste",
+          "time": "2026-12-21T18:47:58.000Z"
+        },
+        {
+          "title": "Dune - Parte Uno dov'è stato girato? Il deserto di Abu Dhabi nasconde un segreto cinematografico",
+          "url": "https://www.badtaste.it/articoli/dune-parte-uno-dove-stato-girato-il-deserto-di-abu-dhabi-nasconde-un-segreto-cinematografico",
+          "source": "BadTaste",
+          "time": "2026-12-21T18:45:23.000Z"
+        },
+        {
+          "title": "Frankie Valli, quel falsetto nato per caso che finì anche nei Soprano",
+          "url": "https://www.repubblica.it/spettacoli/musica/2026/12/21/news/frankie_valli_quel_falsetto_nato_per_caso_che_fini_anche_nei_soprano-425815981/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-21T18:33:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: lesioni per Ismajli e Mandragora, Torino in allarme per il derby",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/serie-a-lesioni-per-ismajli-e-mandragora-torino-in-allarme-per-il-derby_7debc020-98b4-4bbd-86df-49c0c6a25810.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-21T11:58:15.000Z",
+          "summary": "Lesioni per Ismajli e Mandragora e Torino in allarme in vista del prossimo derby della Mole dopo i primi esami medici.",
+          "why": "Infortunio e condizioni dei giocatori in vista delle prossime partite di Serie A."
+        },
+        {
+          "title": "Serie D, la Vibonese è campione d’inverno. Frenata Reggina, sorridono le altre calabresi",
+          "url": "https://www.ildot.it/calcio/serie-d-girone-andata-vibonese-reggina-calabresi/",
+          "source": "ildot.it",
+          "time": "2026-12-21T09:27:00.000Z",
+          "summary": "La Vibonese chiude il girone d'andata della Serie D in testa ed è campione d'inverno, mentre la Reggina frena a Gela.",
+          "why": "Aggiornamenti sui risultati e sulla classifica del campionato di Serie D."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Milan, Juve e Roma: é caccia all'attaccante, purché sia un affare",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/commissione-controllo-club-lazio-e-monza-mercato-bloccato-a-gennaio_5ad1fc49-ab58-4479-bca9-98cc7f560b0d.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-21T17:56:01.000Z"
+        },
+        {
+          "title": "Supercoppa, Chivu: questa finale fa bene al calcio italiano",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/supercoppa-chivu-questa-finale-fa-bene-al-calcio-italiano_a19819ee-c181-4418-922b-5dd7a4c900f9.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-21T17:19:24.000Z"
+        },
+        {
+          "title": "Tutto pronto per la Supercoppa italiana: Inter-Lazio in esclusiva su Mediaset",
+          "url": "https://www.calcioefinanza.it/2026/12/21/supercoppa-italiana-dove-vederla-inter-lazio/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-21T16:40:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
+          "url": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T18:00:03.000Z",
+          "summary": "Il presentatore di Sky Sports F1 Simon Lazenby individua in Christian Horner l'uomo chiave per riportare il successo in Ferrari.",
+          "why": "Analisi e retroscena sul futuro e sulla leadership della scuderia Ferrari in Formula 1."
+        },
+        {
+          "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+          "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-21T13:38:29.000Z",
+          "summary": "L'Aston Martin ingaggia l'ex ingegnere della Honda David George per la power unit, mentre l'A.D. Andy Cowell lascia il team.",
+          "why": "Importanti cambiamenti di mercato e tecnici nello staff di una scuderia di Formula 1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
+          "url": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T17:00:24.000Z"
+        },
+        {
+          "title": "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver",
+          "url": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T17:00:02.000Z"
+        },
+        {
+          "title": "How KTM's new signing is better prepared than ever for his next MotoGP challenge",
+          "url": "https://www.motorsport.com/motogp/news/how-ktm-new-signing-is-better-prepared-than-ever-for-his-next-motogp-challenge/10884119/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T16:02:49.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+          "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+          "source": "The Block",
+          "time": "2026-12-21T15:57:35.000Z",
+          "summary": "La società Strategy ha acquistato altri 1.500 Bitcoin per 68,3 milioni di dollari, portando la tesoreria a 855.000 BTC.",
+          "why": "Monitora le grandi movimentazioni istituzionali che muovono il prezzo di Bitcoin. Nessuna azione richiesta."
+        },
+        {
+          "title": "Wall Street apre in rialzo: il Nasdaq (+1,02%) guida i guadagni",
+          "url": "https://www.wallstreetitalia.com/news/wall-street-apre-in-rialzo-il-nasdaq-102-guida-i-guadagni/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-21T15:43:16.000Z",
+          "summary": "Wall Street apre la seduta in rialzo, con l'indice Nasdaq che guida i guadagni dei mercati azionari.",
+          "why": "Segna l'andamento giornaliero dei principali mercati finanziari e degli ETF globali. Nessuna azione richiesta."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
+          "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
+          "source": "The Block",
+          "time": "2026-12-21T17:05:02.000Z"
+        },
+        {
+          "title": "Le azioni SpaceX arrivano nei Trump Accounts prima del previsto",
+          "url": "https://it.investing.com/news/stock-market-news/le-azioni-spacex-arrivano-nei-trump-accounts-prima-del-previsto-3696115",
+          "source": "Investing.com Italia",
+          "time": "2026-12-21T17:02:14.000Z"
+        },
+        {
+          "title": "Anthropic guida il settore AI, ma Nvidia resta il motore",
+          "url": "https://it.investing.com/news/stock-market-news/anthropic-guida-il-settore-ai-ma-nvidia-resta-il-motore-3696111",
+          "source": "Investing.com Italia",
+          "time": "2026-12-21T16:51:01.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù del 4,57%. Nonostante gli acquisti continui delletreasury companies come Strategy che ha aggiunto 1500 BTC, il settore sconta i rinnovati controlli di sicurezza imposti a Hong Kong sui broker.",
+    "etf": "In rialzo dello 0,67% nella seduta. L'indice globale beneficia dell'avvio positivo dei mercati statunitensi guidati dai rialzi di Wall Street in vista delle festività.",
+    "perSymbol": {
+      "BTC": "Giù del 4,57%. Nonostante gli acquisti continui delletreasury companies come Strategy che ha aggiunto 1500 BTC, il settore sconta i rinnovati controlli di sicurezza imposti a Hong Kong sui broker.",
+      "SWDA": "In rialzo dello 0,67% nella seduta. L'indice globale beneficia dell'avvio positivo dei mercati statunitensi guidati dai rialzi di Wall Street in vista delle festività.",
+      "CSPX": "In rialzo dello 0,54% nella seduta. S&P 500 positivo in scia all'apertura in verde di Wall Street, sostenuta dai guadagni generalizzati dei principali listini azionari USA.",
+      "CNDX": "Giù dello 0,24% nella seduta. Il Nasdaq 100 frena nonostante l'apertura positiva di Wall Street, penalizzato dal crollo delle azioni di Anthropic nel loro primo giorno di contrattazione."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1077,
+    "assigned": 331,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
