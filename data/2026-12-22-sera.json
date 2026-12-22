@@ -1,0 +1,592 @@
+{
+  "editionId": "2026-12-22-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-22",
+  "dateLong": "Martedì 22 dicembre",
+  "dateShort": "mar 22 dic",
+  "generatedAt": "2026-12-22T21:25:25.794Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 4.6,
+    "feels": 3,
+    "min": 4.1,
+    "max": 9.5,
+    "rain": 50,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 44413,
+        "change": 5.874239737423725,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,3.0 L11.1,11.5 L15.7,22.6 L20.3,26.0 L24.9,21.0 L29.4,19.9 L34.0,20.0 L38.6,15.6 L43.1,19.9 L47.7,20.0 L52.3,19.0 L56.9,19.1 L61.4,21.6 L66.0,23.8 L70.6,23.7 L75.1,22.9 L79.7,21.1 L84.3,19.1 L88.9,20.1 L93.4,22.4 L98.0,18.6"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.29,
+        "change": -0.25,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-22"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 737.62,
+        "change": -0.49,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-22"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1472.2,
+        "change": -1.25,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-22"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "15:30",
+        "event": "Serie B",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Inter – Lazio",
+        "league": "",
+        "channel": "Canale 5",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:45",
+        "event": "Sporting CP – Estoril",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "4e97a7e7",
+    "title": "Pagamenti INPS gennaio 2027: date e scadenze per non perdere i sussidi",
+    "url": "https://www.msn.com/it-it/notizie/other/pagamenti-inps-gennaio-2027-date-e-scadenze-per-non-perdere-i-sussidi/ar-AA2k1I1t",
+    "source": "PMI.it",
+    "time": "2026-12-21T02:27:00.000Z",
+    "summary": "L'INPS ha comunicato il calendario dei pagamenti di gennaio 2027: pensioni dal 4, seguite da Assegno Unico, ADI e SFL, con le verifiche su ISEE e NASpI.",
+    "why": "Fondamentale per la gestione delle scadenze fiscali e dei sussidi personali. Verifica di avere l'ISEE pronto per evitare sospensioni.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Pagamenti INPS di gennaio 2027: pensioni dal 4, poi assegno unico e scadenze per non perdere i sussidi.",
+    "M5 a Monza, lavori in arrivo nei primi mesi del 2027 ma crescono i timori di slittamento.",
+    "Wall Street apre in calo con il Nasdaq a -1,12% frenato dai semiconduttori e dai controlli sulle esportazioni.",
+    "Zcash sale del 25% e Bitcoin si muove al rialzo dopo la ricerca post-quantistica di Anthropic.",
+    "Pizzo, assolto l'ex assessore regionale Stillitani dall'accusa di estorsione per guardiani e lavanderia."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "M5 a Monza: Pilotto spinge, ma HQ Monza teme lo slittamento",
+          "url": "https://www.mbnews.it/2026/12/m5-metro-monza-tavolo-lavoro-pilotto-hq-monza/",
+          "source": "MBNews",
+          "time": "2026-12-21T23:40:00.000Z",
+          "summary": "Nei primi giorni del prossimo anno sono attesi gli assegni dei lavori per la M5 a Monza, opera da quasi due miliardi, ma comitati e associazioni temono slittamenti.",
+          "why": "Incide direttamente sulla viabilità e sui trasporti futuri di Monza e Lissone. Da monitorare per eventuali ritardi."
+        },
+        {
+          "title": "Mercato di gennaio, possibile stop per il Monza",
+          "url": "https://www.monzatoday.it/attualita/mercato-di-gennaio-possibile-stop-per-il-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-21T22:59:00.000Z",
+          "summary": "Il mercato di gennaio del Monza rischia lo stop a causa di una situazione valutata dagli organi competenti, spingendo il club a proseguire con la rosa attuale.",
+          "why": "Riguarda le strategie sportive della squadra del cuore. Non richiede azioni immediate se non seguire gli sviluppi ufficiali."
+        },
+        {
+          "title": "La Monza \"dismessa\", le nomine della sanità e la sfida dell'ospitalità",
+          "url": "https://www.monzatoday.it/newsletter/dossier/newsletter-monzatoday-dossier-21-26-dicembre.html",
+          "source": "MonzaToday",
+          "time": "2026-12-22T06:39:00.000Z",
+          "summary": "Giacomo Bellani rientra a Monza come primario dopo quindici anni, mentre a Vimercate si avvicina la scadenza del mandato di Carlo Alberto Tersalvi.",
+          "why": "Aggiorna sui cambiamenti nei vertici della sanità locale in Brianza. Utile per conoscere la gestione dei servizi sanitari territoriali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Una talpa lilla per raccontare la metro: a Monza arriva Talpilla",
+          "url": "https://www.mbnews.it/2026/12/hq-monza-talpilla-monza-metropolitana/",
+          "source": "MBNews",
+          "time": "2026-12-22T10:16:00.000Z"
+        },
+        {
+          "title": "Il Monza adotta il \"cane salvezza\" di Frattesi: il post social con Varela protagonista",
+          "url": "https://www.msn.com/it-it/notizie/other/il-monza-adotta-il-cane-salvezza-di-frattesi-il-post-social-con-varela-protagonista/ar-AA2k9j2d",
+          "source": "Corriere dello Sport",
+          "time": "2026-12-22T08:26:00.000Z"
+        },
+        {
+          "title": "Dopo la decisione della commissione di vigilanza. Mercato bloccato, riflessioni in casa Monza. Ricapitalizzazione, cessioni o zero acquisti",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/dopo-la-decisione-della-commissione-27301c70",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-22T07:12:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Pagamenti INPS gennaio 2027: date e scadenze per non perdere i sussidi",
+          "url": "https://www.msn.com/it-it/notizie/other/pagamenti-inps-gennaio-2027-date-e-scadenze-per-non-perdere-i-sussidi/ar-AA2k1I1t",
+          "source": "PMI.it",
+          "time": "2026-12-21T02:27:00.000Z",
+          "summary": "L'INPS ha comunicato il calendario dei pagamenti di gennaio 2027: pensioni dal 4, seguite da Assegno Unico, ADI e SFL, con le verifiche su ISEE e NASpI.",
+          "why": "Fondamentale per la gestione delle scadenze fiscali e dei sussidi personali. Verifica di avere l'ISEE pronto per evitare sospensioni."
+        },
+        {
+          "title": "Spese sanitarie detraibili: cosa pagare entro il 31 dicembre per il 730 del 2027",
+          "url": "https://www.ecoseven.net/economia/spese-sanitarie-detraibili/",
+          "source": "Ecoseven",
+          "time": "2026-12-19T05:07:00.000Z",
+          "summary": "Scadenze fiscali per le spese sanitarie detraibili ai fini del 730 del 2027: attenzione ai pagamenti in contanti che fanno perdere il 19% entro fine anno.",
+          "why": "Utile per non perdere le detrazioni fiscali. Verifica i pagamenti tracciabili effettuati prima della fine dell'anno."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "A pagare la differenza, nelle intenzioni dell’amministrazione Torella, dovrebbe essere l’Inps attraverso il bonus nido",
+          "url": "https://www.quotidianocanavese.it/politica/leini-asilo-arcobaleno-aumento-rette-63530",
+          "source": "Quotidiano del Canavese",
+          "time": "2026-12-21T01:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Rimborsi pedaggi autostradali, arriva Flowais: dal 2027 una piattaforma unica per chiedere gli indennizzi",
+          "url": "https://www.automoto.it/news/rimborsi-pedaggi-autostradali-arriva-flowais-dal-2027-una-piattaforma-unica-per-chiedere-gli-indennizzi.html",
+          "source": "Automoto.it",
+          "time": "2026-12-22T10:00:00.000Z",
+          "summary": "Arriva Flowais, una piattaforma unica per richiedere i rimborsi e gli indennizzi sui pedaggi autostradali a partire da fine gennaio 2027.",
+          "why": "Interessa chi viaggia in autostrada e vuole recuperare i pedaggi. Preparati a conservare ricevute e dati dei viaggi."
+        },
+        {
+          "title": "Inps, nei primi 9 mesi saldo positivo 596.837 contratti",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/inps-nei-primi-9-mesi-saldo-positivo-596.837-contratti_9b8b066b-784b-4104-b1fd-5594bccc589f.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-22T11:06:43.000Z",
+          "summary": "L'INPS registra nei primi nove mesi un saldo positivo di oltre 596mila contratti, con una crescita significativa per i posti a tempo indeterminato.",
+          "why": "Offre un quadro concreto sull'andamento dell'occupazione e del mercato del lavoro italiano."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Sciopero nei supermercati a marchio Carrefour, presidio a Carugate",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/sciopero-nei-supermercati-a-marchio-carrefour-presidio-a-carugate_90a6b6a1-3910-4a0e-9b9d-816e760052ac.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-22T13:28:40.000Z"
+        },
+        {
+          "title": "Vard (Fincantieri) realizzerà due navi posacavi in fibra ottica",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/vard-fincantieri-realizzera-due-navi-posacavi-in-fibra-ottica_da6e0599-22b4-4ba8-8384-039eae9ba8ae.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-22T12:30:03.000Z"
+        },
+        {
+          "title": "Video guida per 785mila pensionati che non hanno dichiarato redditi all'Inps",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/video-guida-per-785mila-pensionati-che-non-hanno-dichiarato-redditi_8b231f82-3df9-4cea-9c18-f463afae92aa.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-22T09:44:38.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "«Nessuna minaccia per guardiani e lavanderia»: ecco perché è stato assolto l'ex assessore regionale Stillitani",
+          "url": "https://www.zoom24.it/news/172960419334/nessuna-minaccia-per-guardiani-e-lavanderia-ecco-perch-stato-assolto-lex-assessore-regionale-stillitani",
+          "source": "Zoom24",
+          "time": "2026-12-22T20:22:00.000Z",
+          "summary": "Il Tribunale di Vibo Valentia ha assolto l'ex assessore regionale Stillitani dall'accusa di estorsione per la gestione della lavanderia e dei guardiani al Tui Magic Life di Pizzo.",
+          "why": "Aggiorna sulle vicende giudiziarie e amministrative che coinvolgono il territorio di Pizzo."
+        },
+        {
+          "title": "Tropea, inaugurato ospedale di comunità",
+          "url": "https://www.zoom24.it/news/233089961478/tropea-inaugurato-ospedale-di-comunit",
+          "source": "Zoom24",
+          "time": "2026-12-22T18:35:00.000Z",
+          "summary": "Inaugurato a Tropea il nuovo ospedale di comunità, una struttura moderna dotata di venti posti letto e assistenza infermieristica attiva 24 ore su 24.",
+          "why": "Rilevante per il potenziamento dei servizi sanitari e socio-assistenziali nell'area della Vibonese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Cambio della guardia in due Prefetture calabresi, a Reggio arriva Falco e a Crotone Minutoli",
+          "url": "https://www.quotidianodelsud.it/calabria/cronache/criminalita/2026/12/22/cambio-della-guardia-in-due-prefetture-calabresi-a-reggio-arriva-falco-e-a-crotone-minutoli",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-22T21:05:03.000Z"
+        },
+        {
+          "title": "Via libera alla riforma della legge quadro sull’artigianato",
+          "url": "https://www.corrieredellacalabria.it/2026/12/22/via-libera-alla-riforma-della-legge-quadro-sullartigianato/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-22T20:33:00.000Z"
+        },
+        {
+          "title": "Narcotraffico tra Messina e la Calabria, 20 condanne in appello dopo il rinvio della Cassazione – NOMI",
+          "url": "https://www.corrieredellacalabria.it/2026/12/22/narcotraffico-tra-messina-e-la-calabria-20-condanne-in-appello-dopo-il-rinvio-della-cassazione-nomi/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-22T19:57:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "\"Vietato ai minorati\", torna il mondo al contrario di Angelo Duro. E cerca la polemica",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/21/news/angelo_duro_vietato_ai_minorati_film_trailer_politicamente_scorretto-425816072/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-22T21:20:28.000Z",
+          "summary": "Angelo Duro torna in sala il 6 gennaio con il nuovo film 'Vietato ai minorati', caratterizzato dai consueti toni provocatori e politicamente scorretti.",
+          "why": "Segnala le principali uscite cinematografiche in sala per le festività."
+        },
+        {
+          "title": "Supercoppa Italiana, Canale 5 prepara una “sfida Scudetto” che strizza l’occhio al digitale",
+          "url": "https://www.tvblog.it/post/supercoppa-italiana-canale-5-prepara-una-sfida-scudetto-che-strizza-locchio-al-digitale",
+          "source": "TvBlog",
+          "time": "2026-12-22T19:00:48.000Z",
+          "summary": "Canale 5 trasmetterà in chiaro la finale di Supercoppa Italiana tra Inter e Lazio, con il pre-partita in esclusiva digitale su Mediaset Infinity.",
+          "why": "Indica dove seguire in chiaro un importante evento calcistico stagionale in TV."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La serie crime thriller di Netflix che ha conquistato il pubblico tornerà con una seconda stagione",
+          "url": "https://www.bestmovie.it/news/la-serie-crime-thriller-di-netflix-che-ha-conquistato-il-pubblico-tornera-con-una-seconda-stagione/985143/",
+          "source": "Bestmovie",
+          "time": "2026-12-22T20:23:52.000Z"
+        },
+        {
+          "title": "Miracolo nella 34ª strada, dov'è stato girato il film di Natale: il grande magazzino nasconde un segreto",
+          "url": "https://www.badtaste.it/articoli/miracolo-nella-34a-strada-dove-stato-girato-il-film-di-natale-il-grande-magazzino-nasconde-un-segreto",
+          "source": "BadTaste",
+          "time": "2026-12-22T20:00:56.000Z"
+        },
+        {
+          "title": "«Gratitudine e amore per tutti voi»: [SPOILER] omaggia i fan dopo lo scioccante twist in Avengers: Doomsday",
+          "url": "https://www.bestmovie.it/news/gratitudine-e-amore-per-tutti-voi-spoiler-omaggia-i-fan-dopo-lo-scioccante-twist-in-avengers-doomsday/985138/",
+          "source": "Bestmovie",
+          "time": "2026-12-22T19:44:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Calcio in tv oggi, 22 dicembre 2026: Premier League e Liga in prima piano",
+          "url": "https://www.calciomagazine.net/calcio-in-tv-22-dicembre-2026-254695.html",
+          "source": "Calciomagazine",
+          "time": "2026-12-22T13:00:00.000Z",
+          "summary": "Nella guida TV di Martedì 22 dicembre 2026 la finale della Supercoppa italiana tra Inter e Lazio sarà trasmessa in diretta e in esclusiva da Canale 5.",
+          "why": "Copertura TV della Supercoppa italiana"
+        },
+        {
+          "title": "Scontri dopo Gela-Reggina: sette arresti, multa di 200 euro alla società amaranto",
+          "url": "https://veritasnews24.it/scontri-dopo-gela-reggina-sette-arresti-e-multa-di-200-euro-alla-societa-amaranto/",
+          "source": "veritasnews24",
+          "time": "2026-12-22T10:10:00.000Z",
+          "summary": "Sette arresti e una multa di 200 euro alla società amaranto a seguito degli scontri avvenuti al termine dell’incontro di Serie D tra Gela e Reggina terminato 0-0.",
+          "why": "Aggiornamenti di carattere disciplinare e di ordine pubblico sulla Reggina"
+        },
+        {
+          "title": "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/calcio-cagliari-lesione-al-soleo-e-mina-fuori-per-qualche-settimana_9dcf9a02-2c26-4134-8232-9dba2e18510b.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-22T15:35:48.000Z",
+          "summary": "Il difensore colombiano del Cagliari, Yerry Mina, è costretto a rimanere fuori per qualche settimana a causa di una lesione al soleo rimediata contro il Torino.",
+          "why": "Infortunio di un giocatore in Serie A"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Supercoppa, Inter-Lazio in campo 0-2 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-inter-lazio-in-campo-0-2-diretta_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-22T21:21:16.000Z"
+        },
+        {
+          "title": "Bacio a Jenni Hermoso \"non consensuale\", confermata la condanna a Rubiales",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/bacio-a-jenni-hermoso-non-consensuale-confermata-la-condanna-a-rubiales_67434e0e-0cd8-4d4f-a0b4-34e5b19c8c95.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-22T18:44:26.000Z"
+        },
+        {
+          "title": "Dalle squalifiche ai supplementari: il regolamento della Supercoppa italiana",
+          "url": "https://www.calcioefinanza.it/2026/12/22/supercoppa-italiana-regolamento-squalifiche-supplementari/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-22T17:55:48.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
+          "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-22T15:18:48.000Z",
+          "summary": "Alpine ha fissato la data del 17 febbraio per il lancio della stagione di Formula 1 2027, in cui svelerà la nuova livrea grazie alla partnership con Gucci come title sponsor.",
+          "why": "Ufficialità sulla data di presentazione Alpine F1 2027"
+        },
+        {
+          "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
+          "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T20:00:05.000Z",
+          "summary": "L'ex team principal della Haas, Guenther Steiner, ha espresso il suo parere sul futuro della Ferrari e sui possibili scenari legati a Christian Horner.",
+          "why": "Analisi e retroscena sul mercato piloti e team principal in F1"
+        },
+        {
+          "title": "Raul Fernandez on MotoGP’s demanding schedule: ‘The season is too long; we have too much stress’",
+          "url": "https://www.motorsport.com/motogp/news/raul-fernandez-on-motogps-demanding-schedule-the-season-is-too-long-we-have-too-much-stress/10883377/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T16:37:58.000Z",
+          "summary": "Raul Fernandez esprime le proprie perplessità sul calendario MotoGP definito troppo lungo e stressante per i piloti nel corso della moderna era del campionato.",
+          "why": "Dichiarazioni ufficiali di un pilota sulla stagione MotoGP"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+          "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T19:00:04.000Z"
+        },
+        {
+          "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+          "url": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T17:37:37.000Z"
+        },
+        {
+          "title": "What Jenson Button recognised about Shane van Gisbergen after his remarkable NASCAR debut",
+          "url": "https://www.motorsport.com/culture/news/button-shane-van-gisbergen-is-unbelievably-quick/10883802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T17:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+          "source": "The Block",
+          "time": "2026-12-22T21:25:07.000Z",
+          "summary": "Zcash registra un rialzo del 25% e Bitcoin si muove in territorio positivo dopo la pubblicazione di note di ricerca post-quantistica da parte di Anthropic.",
+          "why": "Aggiorna sull'andamento delle criptovalute e sui fattori tecnologici che influenzano i prezzi."
+        },
+        {
+          "title": "Wall Street apre in calo: Nasdaq cede l’1,12%",
+          "url": "https://www.wallstreetitalia.com/news/wall-street-apre-in-calo-nasdaq-cede-l112/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-22T15:05:23.000Z",
+          "summary": "Wall Street apre in ribasso con il Nasdaq in calo dell'1,12% a causa delle vendite sui semiconduttori e delle nuove restrizioni del Congresso sulle esportazioni.",
+          "why": "Monitora lo stato di salute dei principali mercati azionari internazionali e dei titoli tecnologici."
+        },
+        {
+          "title": "La regola 70/30 ha battuto i grandi gestori: ecco perchè",
+          "url": "https://www.wallstreetitalia.com/la-regola-70-30-ha-battuto-i-grandi-gestori-ecco-perche/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-22T14:00:32.000Z",
+          "summary": "Un'analisi mostra come la regola di portafoglio 70/30 abbia battuto i rendimenti di molti grandi gestori patrimoniali negli ultimi cinque anni.",
+          "why": "Fornisce spunti concreti di educazione finanziaria e gestione dei propri investimenti in ETF."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "SpaceX cattura lo Starship alla torre di lancio in un volo storico",
+          "url": "https://it.investing.com/news/stock-market-news/spacex-cattura-lo-starship-alla-torre-di-lancio-in-un-volo-storico-3697350",
+          "source": "Investing.com Italia",
+          "time": "2026-12-22T19:51:47.000Z"
+        },
+        {
+          "title": "Radiant verso la liquidazione dopo la presunta maxi frode",
+          "url": "https://www.ilsole24ore.com/art/radiant-la-liquidazione-la-presunta-maxi-frode-AJEHTduC",
+          "source": "Il Sole 24 Ore — Finanza",
+          "time": "2026-12-22T18:24:00.000Z"
+        },
+        {
+          "title": "Cosa c’è nel disegno di legge sui chip, chi rischia di perdere e Trump lo firmerà?",
+          "url": "https://it.investing.com/news/stock-market-news/cosa-contiene-il-disegno-di-legge-sui-chip-chi-rischia-di-perdere-e-trump-lo-firmera-3697329",
+          "source": "Investing.com Italia",
+          "time": "2026-12-22T18:20:30.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in rialzo del 5,87% spinto dall'interesse del settore crypto e dalle notizie di mercato favorevoli.",
+    "etf": "Il MSCI World cede lo 0,25% risentendo della correzione generale di Wall Street e dei semiconduttori.",
+    "perSymbol": {
+      "BTC": "Bitcoin in rialzo del 5,87% spinto dall'interesse del settore crypto e dalle notizie di mercato favorevoli.",
+      "SWDA": "Il MSCI World cede lo 0,25% risentendo della correzione generale di Wall Street e dei semiconduttori.",
+      "CSPX": "S&P 500 in calo dello 0,49% appesantito dalle vendite sui titoli dei semiconduttori e sui controlli export.",
+      "CNDX": "Il Nasdaq 100 cede l'1,25% penalizzato dalle vendite sul settore tech e dei chip dopo la stretta Usa."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1092,
+    "assigned": 281,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
