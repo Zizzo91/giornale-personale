@@ -1,0 +1,582 @@
+{
+  "editionId": "2026-12-22-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-22",
+  "dateLong": "Martedì 22 dicembre",
+  "dateShort": "mar 22 dic",
+  "generatedAt": "2026-12-22T07:56:01.322Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 3.9,
+    "feels": 2.1,
+    "min": 3.8,
+    "max": 8.2,
+    "rain": 13,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 42036,
+        "change": -2.313113767664977,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,3.0 L11.1,11.5 L15.7,22.6 L20.3,26.0 L24.9,21.0 L29.4,19.9 L34.0,20.0 L38.6,15.6 L43.1,19.9 L47.7,20.0 L52.3,19.0 L56.9,19.1 L61.4,21.6 L66.0,23.8 L70.6,23.7 L75.1,22.9 L79.7,21.1 L84.3,19.1 L88.9,20.1 L93.4,22.4 L98.0,22.5"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.61,
+        "change": 0.67,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 741.28,
+        "change": 0.54,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1490.8,
+        "change": -0.24,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-21"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "15:30",
+        "event": "Serie B",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Inter – Lazio",
+        "league": "",
+        "channel": "Canale 5",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:45",
+        "event": "Sporting CP – Estoril",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "24698db5",
+    "title": "Monza, mercato bloccato a gennaio: mancano 15 milioni di euro",
+    "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/mercato-bloccato-a-gennaio-15-milioni-di-euro-otu7ci4h",
+    "source": "Il Giorno — Monza e Brianza",
+    "time": "2026-12-21T11:17:39.000Z",
+    "summary": "La commissione di vigilanza sui club professionistici ferma il mercato del Monza per una mancata copertura di 15 milioni di euro.",
+    "why": "Riguarda il futuro della squadra del cuore. Bisogna monitorare le mosse societarie ufficiali per la rosa.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Il Monza rischia il blocco del mercato invernale a gennaio per un passivo di 15 milioni di euro.",
+    "Nasce Flowais, la nuova piattaforma unica per la gestione dei rimborsi autostradali.",
+    "Monza registra una crescita del reddito imponibile e delle entrate fiscali per i servizi comunali.",
+    "Il governo incassa la fiducia alla Camera sulla manovra finanziaria in attesa del Senato.",
+    "Arriva in streaming e al cinema l'offerta di film e serie tv per le festività."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza è più ricca e paga più tasse: un tesoretto di altri 7,8 milioni da spendere in servizi, scuola e verde",
+          "url": "https://www.ilgiorno.it/monza-brianza/politica/tesoretto-manovra-ulczc9ce",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-22T01:18:00.000Z",
+          "summary": "Il reddito imponibile complessivo a Monza è salito a 3,09 miliardi e cresce il gettito fiscale, liberando risorse per verde, scuola e servizi.",
+          "why": "Incide direttamente sulle casse comunali e sui servizi cittadini a Lissone e Monza. Controlla gli investimenti locali."
+        },
+        {
+          "title": "Monza, mercato bloccato a gennaio: mancano 15 milioni di euro",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/mercato-bloccato-a-gennaio-15-milioni-di-euro-otu7ci4h",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-21T11:17:39.000Z",
+          "summary": "La commissione di vigilanza sui club professionistici ferma il mercato del Monza per una mancata copertura di 15 milioni di euro.",
+          "why": "Riguarda il futuro della squadra del cuore. Bisogna monitorare le mosse societarie ufficiali per la rosa."
+        },
+        {
+          "title": "La cannabis non è più light. Requisiti otto chili",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/la-cannabis-non-e-piu-bda15b90",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-22T05:25:12.000Z",
+          "summary": "A Monza scattano verifiche e divieti sulla vendita di inflorescenze di cannabis sativa non aggiornate rispetto al recente Decreto sicurezza.",
+          "why": "Aggiornamento normativo locale sulle attività commerciali e sui controlli di polizia amministrativa."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dopo la decisione della commissione di vigilanza. Mercato bloccato, riflessioni in casa Monza. Ricapitalizzazione, cessioni o zero acquisti",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/dopo-la-decisione-della-commissione-27301c70",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-22T07:12:11.000Z"
+        },
+        {
+          "title": "Pochi sacerdoti. Le parrocchie si organizzano",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/pochi-sacerdoti-le-parrocchie-si-924fa1dc",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-22T04:35:52.000Z"
+        },
+        {
+          "title": "Mercato di gennaio, possibile stop per il Monza",
+          "url": "https://www.monzatoday.it/attualita/mercato-di-gennaio-possibile-stop-per-il-monza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-21T22:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Rapina in gioielleria a Milano, bandito in fuga perde parte del bottino",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/21/rapina-in-gioielleria-a-milano-bandito-in-fuga-perde-parte-del-bottino_c177b536-ac3a-42da-848d-480e603cb19a.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-21T13:20:34.000Z",
+          "summary": "Era disarmato e a volto scoperto, il valore dei preziosi sottratti è di 50mila euro",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Reati fiscali e societari, Gdf confisca casa di 200 mq in centro a Bergamo",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/21/reati-fiscali-e-societari-gdf-confisca-casa-di-200-mq-in-centro-a-bergamo_86d02af7-96b0-4068-838a-13871347bee4.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-21T13:16:11.000Z"
+        },
+        {
+          "title": "La Gdf sequestra 28 tonnellate di benzina di contrabbando sull'A22 a Mantova",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/21/la-gdf-sequestra-28-tonnellate-di-benzina-di-contrabbando-sulla22-a-mantova_e0784031-6303-455c-9fdd-43244f7b7208.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-21T09:38:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Aiscat: nasce Flowais, la piattaforma unica delle concessionarie autostradali",
+          "url": "https://www.clickmobility.it/2026/12/21/aiscat-nasce-flowais-la-piattaforma-unica-delle-concessionarie-autostradali/",
+          "source": "clickmobility",
+          "time": "2026-12-21T02:39:00.000Z",
+          "summary": "Nasce Flowais, la piattaforma unica digitale promossa da Aiscat per la gestione centralizzata dei rimborsi autostradali.",
+          "why": "Rilevante per chi viaggia in autostrada: dal 2027 sarà possibile richiedere i rimborsi tramite un portale unico."
+        },
+        {
+          "title": "Ex Ilva, sindacati 'riorganizzare turni Cornigliano per risparmiare su costi energia'",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/ex-ilva-sindacati-riorganizzare-turni-cornigliano-per-risparmiare-su-costi-energia_5164fde5-ee68-4364-9d66-5a3295adb3d3.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-21T15:04:31.000Z",
+          "summary": "I sindacati presentano una proposta di riorganizzazione dei turni a Cornigliano per ridurre i costi energetici dello stabilimento.",
+          "why": "Aggiornamento sulle dinamiche industriali e sindacali di rilievo per il settore produttivo."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Porti: 22 assunzioni a tempo indeterminato a Trieste e Monfalcone",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/porti-22-assunzioni-a-tempo-indeterminato-a-trieste-e-monfalcone_ec643106-62e0-4254-8c9d-14955c43f9b8.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-21T17:53:02.000Z"
+        },
+        {
+          "title": "Il gas scende ai livelli dello scorso 28 agosto al Ttf di Amsterdam",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-gas-scende-ai-livelli-dello-scorso-28-agosto-al-ttf-di-amsterdam_8d877c69-4b89-4d7c-8d1e-89eb245e55ce.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-21T11:26:33.000Z"
+        },
+        {
+          "title": "Autostrade, rimborsi più facili: nasce Flowais, l’App unica per tutti i gestori",
+          "url": "https://www.uominietrasporti.it/professione/ufficio-traffico/autostrade-rimborsi-piu-facili-nasce-flowais-lapp-unica-per-tutti-i-gestori/",
+          "source": "Uomini e Trasporti",
+          "time": "2026-12-21T09:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Manovra, il governo incassa la fiducia alla Camera con 216 voti favorevoli",
+          "url": "https://www.corrieredellacalabria.it/2026/12/21/manovra-il-governo-incassa-la-fiducia-alla-camera-con-216-voti-favorevoli/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-21T20:47:08.000Z",
+          "summary": "Il governo ottiene la fiducia alla Camera sulla manovra finanziaria, che passa ora all'esame del Senato per l'approvazione.",
+          "why": "Impatterà sulle misure economiche generali e sulle risorse territoriali previste per la Calabria."
+        },
+        {
+          "title": "Dai Bronzi di Riace alla ‘nduja e al tartufo di Pizzo. Nella “legge mancia” c’è anche tanta Calabria",
+          "url": "https://www.corrieredellacalabria.it/2026/12/22/dai-bronzi-di-riace-alla-nduja-e-al-tartufo-di-pizzo-nella-legge-mancia-ce-anche-tanta-calabria/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-22T06:00:17.000Z",
+          "summary": "Inseriti vari fondi territoriali per la Calabria all'interno degli ordini del giorno collegati alla manovra finanziaria.",
+          "why": "Interessa direttamente il territorio di origine e le risorse destinate alle eccellenze regionali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Giuseppe Zeno cittadino onorario di Vibo: cerimonia al teatro comunale",
+          "url": "https://www.zoom24.it/news/67733720582/giuseppe-zeno-cittadino-onorario-di-vibo-cerimonia-al-teatro-comunale",
+          "source": "Zoom24",
+          "time": "2026-12-22T07:50:29.000Z"
+        },
+        {
+          "title": "Pensioni, infrastrutture e collegamenti, Durigon fa il punto. «La Calabria sta vivendo una stagione positiva»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/22/pensioni-infrastrutture-e-collegamenti-durigon-fa-il-punto-la-calabria-sta-vivendo-una-stagione-positiva/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-22T07:34:20.000Z"
+        },
+        {
+          "title": "Guerra tra clan e faide: maxi blitz anche in Calabria: 16 arresti (NOMI)",
+          "url": "https://www.zoom24.it/news/239532412422/guerra-tra-clan-e-faide-maxi-blitz-anche-in-calabria-16-arresti-nomi",
+          "source": "Zoom24",
+          "time": "2026-12-22T07:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Bentornati al sud, la recensione: Claudio Bisio e Alessandro Siani tornano dove il mito è iniziato",
+          "url": "https://movieplayer.it/articoli/bentornati-al-sud-recensione-sequel-alessandro-siani-claudio-bisio_38361/",
+          "source": "Movieplayer",
+          "time": "2026-12-22T07:00:00.000Z",
+          "summary": "Claudio Bisio e Alessandro Siani tornano nel Cilento a distanza di sedici anni per il nuovo film natalizio al cinema.",
+          "why": "Segnala le principali uscite cinematografiche della stagione festiva in sala."
+        },
+        {
+          "title": "“Il Collegio 10” su RaiPlay: si torna al 2006",
+          "url": "https://www.sorrisi.com/tv/reality-e-talent/il-collegio-10-su-raiplay-si-torna-al-2006/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-22T07:04:00.000Z",
+          "summary": "Arriva su RaiPlay la nuova edizione de Il Collegio, ambientata nell'anno 2006 tra mondiali di calcio e primi social.",
+          "why": "Segnalazione di contenuti d'intrattenimento disponibili sulle piattaforme streaming."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il lunedì del cinema: Aristotle e Dante scoprono i segreti dell'universo in streaming per tutti",
+          "url": "https://www.repubblica.it/spettacoli/mymovies-one/2026/12/22/news/aristotle_e_dante-425816970/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-22T07:30:19.000Z"
+        },
+        {
+          "title": "Hope, sfidare la tentazione dell’abbandono. Su MYmovies ONE",
+          "url": "https://www.repubblica.it/spettacoli/mymovies-one/2026/12/22/news/hope-425816947/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-22T07:19:06.000Z"
+        },
+        {
+          "title": "“I Grandi Viaggi della Vita” di National Geographic in edicola con Sorrisi",
+          "url": "https://www.sorrisi.com/lifestyle/libri/i-grandi-viaggi-della-vita-di-national-geographic-in-edicola-con-sorrisi/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-22T07:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Premier: l'Aston Villa in 10 batte 2-0 il Chelsea, Var protagonista",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/premier-laston-villa-in-10-batte-2-0-il-chelsea-var-protagonista_a2bada2d-2bfc-4155-84d2-107c822bd0a1.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-21T22:43:48.000Z",
+          "summary": "L'Aston Villa supera 2-0 il Chelsea in Premier League grazie a una solida prestazione in inferiorità numerica, con il VAR protagonista nell'annullare due reti ai Blues.",
+          "why": "Risultato e cronaca di una partita di Premier League."
+        },
+        {
+          "title": "Varela augura buon anno a Juric: il Monza rimonta 2-1 e vince anche a Venezia",
+          "url": "https://www.tuttomercatoweb.com/serie-a/varela-augura-buon-juric-monza-rimonta-2-1-vince-venezia-2305704",
+          "source": "TUTTOmercatoWEB.com",
+          "time": "2026-12-21T11:17:00.000Z",
+          "summary": "Il Monza ottiene una rimonta vincente per 2-1 sul campo del Venezia, in una gara caratterizzata da diverse defezioni dell'ultimo minuto tra le file dei lagunari.",
+          "why": "Risultato e resoconto di una partita di campionato."
+        },
+        {
+          "title": "Tutto pronto per la Supercoppa italiana: Inter-Lazio in esclusiva su Mediaset",
+          "url": "https://www.calcioefinanza.it/2026/12/21/supercoppa-italiana-dove-vederla-inter-lazio/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-21T16:40:30.000Z",
+          "summary": "Tutto pronto per la finale di Supercoppa italiana tra Inter e Lazio, che sarà trasmessa in esclusiva sui canali Mediaset.",
+          "why": "Notizia ufficiale sulla trasmissione della Supercoppa."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Partite in TV, oggi 22 dicembre: Supercoppa e Sporting in campo",
+          "url": "https://www.msn.com/it-it/sport/calcio/partite-in-tv-oggi-22-dicembre-supercoppa-e-sporting-in-campo/ar-AA2k5Mgh",
+          "source": "Milan News",
+          "time": "2026-12-21T22:48:03.000Z"
+        },
+        {
+          "title": "Chivu: 'Inter coraggio ed energia, per la storia'. Gattuso: 'Lazio, niente passi indietro e goditela'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/supercoppa-chivu-questa-finale-fa-bene-al-calcio-italiano_a19819ee-c181-4418-922b-5dd7a4c900f9.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-21T19:45:37.000Z"
+        },
+        {
+          "title": "Milan, Juve e Roma: é caccia all'attaccante, purché sia un affare",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/commissione-controllo-club-lazio-e-monza-mercato-bloccato-a-gennaio_5ad1fc49-ab58-4479-bca9-98cc7f560b0d.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-21T17:56:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
+          "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T19:00:04.000Z",
+          "summary": "L'analista Bernie Collins sostiene che la McLaren non possa addossare tutte le colpe delle difficoltà incontrate nella stagione 2026 unicamente al motore Mercedes.",
+          "why": "Analisi tecnica sulla stagione di Formula 1."
+        },
+        {
+          "title": "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver",
+          "url": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T17:00:02.000Z",
+          "summary": "Secondo l'ex pilota Karun Chandhok, la Ferrari ha sprecato un'importante opportunità per ottenere maggiori successi nel corso del campionato 2026.",
+          "why": "Commento sulle prestazioni della Ferrari in F1."
+        },
+        {
+          "title": "How KTM's new signing is better prepared than ever for his next MotoGP challenge",
+          "url": "https://www.motorsport.com/motogp/news/how-ktm-new-signing-is-better-prepared-than-ever-for-his-next-motogp-challenge/10884119/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T16:02:49.000Z",
+          "summary": "Fabio Di Giannantonio si prepara ad affrontare la sua nuova avventura con la KTM forte della sua miglior stagione di sempre in MotoGP.",
+          "why": "Aggiornamento sulla carriera di un pilota di MotoGP."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "NASCAR’s 50 most memorable moments of 2026",
+          "url": "https://www.motorsport.com/nascar-cup/news/nascars-50-most-memorable-moments-of-2026/10884301/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T20:08:23.000Z"
+        },
+        {
+          "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
+          "url": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T17:00:24.000Z"
+        },
+        {
+          "title": "Chip Ganassi Racing veteran engineer Julian Robertson to retire at end of year",
+          "url": "https://www.motorsport.com/indycar/news/chip-ganassi-racing-veteran-engineer-julian-robertson-to-retire-at-end-of-year/10884261/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-21T15:59:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+          "source": "The Block",
+          "time": "2026-12-22T04:45:00.000Z",
+          "summary": "Michael Saylor mette in guardia sulla futura crittografia quantistica per Bitcoin, mentre si registrano movimenti di wallet storici su Ethereum.",
+          "why": "Fornisce aggiornamenti sull'ecosistema crypto e sulle analisi di mercato per chi investe in asset digitali."
+        },
+        {
+          "title": "Fideuram, dal 1° gennaio parte il nuovo assetto manageriale delle reti",
+          "url": "https://www.wallstreetitalia.com/fideuram-dal-1-gennaio-parte-il-nuovo-assetto-manageriale-delle-reti/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-22T07:30:08.000Z",
+          "summary": "Fideuram avvia il nuovo assetto manageriale delle reti per il prossimo anno riducendo le aree operative.",
+          "why": "Importante per la gestione patrimoniale e gli assetti organizzativi del settore finanziario."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+          "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+          "source": "The Block",
+          "time": "2026-12-22T07:43:19.000Z"
+        },
+        {
+          "title": "Azimut: avvio formale dell’iter autorizzativo di TNB",
+          "url": "https://www.wallstreetitalia.com/news/azimut-avvio-formale-delliter-autorizzativo-di-tnb/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-22T07:37:29.000Z"
+        },
+        {
+          "title": "Pil Uk: nel III trimestre sale 0,6% t/t, +1,8% a/a",
+          "url": "https://www.wallstreetitalia.com/news/pil-uk-nel-iii-trimestre-sale-06-t-t-18-a-a/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-22T07:22:03.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù del 2,31%. Nessuna causa macro specifica nelle notizie di oggi per il calo, mentre sul settore pesano la sentenza su BitGo e l'azione del DOJ contro siti di crypto Ponzi.",
+    "etf": "In rialzo dello 0,67% nella seduta odierna, sostenuto dal clima generale dei listini e dalle notizie macro in arrivo dall'agenda internazionale.",
+    "perSymbol": {
+      "BTC": "Giù del 2,31%. Nessuna causa macro specifica nelle notizie di oggi per il calo, mentre sul settore pesano la sentenza su BitGo e l'azione del DOJ contro siti di crypto Ponzi.",
+      "SWDA": "In rialzo dello 0,67% nella seduta odierna, sostenuto dal clima generale dei listini e dalle notizie macro in arrivo dall'agenda internazionale.",
+      "CSPX": "In rialzo dello 0,54% nella seduta, in linea con la tendenza positiva dei mercati azionari nonostante le nuove restrizioni Usa sull'export di chip AI.",
+      "CNDX": "In calo dello 0,24% nella seduta odierna, frenato dalle tensioni sul settore tech e dalle notizie sulle restrizioni all'export di chip IA approvate dal Congresso."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 979,
+    "assigned": 261,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
