@@ -1,0 +1,570 @@
+{
+  "editionId": "2026-12-23-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-23",
+  "dateLong": "Mercoledì 23 dicembre",
+  "dateShort": "mer 23 dic",
+  "generatedAt": "2026-12-23T08:43:17.515Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 4.4,
+    "feels": 2.7,
+    "min": 2,
+    "max": 7,
+    "rain": 0,
+    "icon": "🌦️",
+    "label": "pioviggine"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 44203,
+        "change": 4.068622987112683,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,10.9 L11.1,22.5 L15.7,26.0 L20.3,20.8 L24.9,19.6 L29.4,19.8 L34.0,15.2 L38.6,19.7 L43.1,19.8 L47.7,18.7 L52.3,18.8 L56.9,21.4 L61.4,23.7 L66.0,23.6 L70.6,22.7 L75.1,20.9 L79.7,18.8 L84.3,19.9 L88.9,22.2 L93.4,17.6 L98.0,18.8"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 130.94,
+        "change": 0.5,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-23"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 741.47,
+        "change": 0.52,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-23"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.4,
+        "change": 0.69,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-23"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "20:00",
+        "event": "Coppa Italia, Quarti: Reale Mutua Fenera Chieri '76 - Igor Gorgonzola Novara",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Coppa Italia, Quarti: Megabox Ond. Savio Vallefoglia - Savino Del Bene Scandicci",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "GP Canada: Sprint F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "b02e8503",
+    "title": "Clint Eastwood è morto. Addio agli occhi di ghiaccio che hanno fatto brillare il cinema",
+    "url": "https://www.repubblica.it/spettacoli/2026/12/23/news/clint_eastwood_morto-425819964/?rss",
+    "source": "Repubblica Spettacoli",
+    "time": "2026-12-23T08:00:18.000Z",
+    "summary": "È morto a 96 anni Clint Eastwood, attore e regista di 72 film e vincitore di cinque premi Oscar.",
+    "why": "Scompare una delle figure centrali della storia del cinema mondiale.",
+    "section": "Cinema e serie TV",
+    "sectionId": "cinema"
+  },
+  "tl_dr": [
+    "È morto a 96 anni Clint Eastwood, leggenda del cinema e vincitore di cinque Oscar.",
+    "Regione Lombardia stanzia 28,2 milioni di euro con il bando Sollievo per le famiglie.",
+    "Nasce Flowais, l'app unica per gestire i rimborsi dei pedaggi autostradali.",
+    "Netflix pubblica Le nuove disavventure di Cliff Booth firmate da Tarantino e Fincher.",
+    "Anthropic pubblica una ricerca sulla crittografia che spinge al rialzo il Bitcoin."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "BCC Carate e Treviglio accende le feste in Brianza",
+          "url": "https://www.mbnews.it/dal-territorio/bcc-carate-e-treviglio-accende-le-feste-in-brianza/",
+          "source": "MBNews",
+          "time": "2026-12-22T05:54:00.000Z",
+          "summary": "BCC Carate e Treviglio sostiene le iniziative natalizie a Lissone e in Brianza per famiglie e fasce fragili.",
+          "why": "Riguarda il territorio in cui vivo. Utile per conoscere le iniziative locali attive a Lissone."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Natale a Monza, la sicurezza passeggia in centro: due agenti in alta uniforme tra le vie dello shopping",
+          "url": "https://www.mbnews.it/2026/12/natale-a-monza-la-sicurezza-passeggia-in-centro-due-agenti-in-alta-uniforme-tra-le-vie-dello-shopping/",
+          "source": "MBNews",
+          "time": "2026-12-22T11:27:00.000Z",
+          "summary": "Due agenti in alta uniforme pattuglieranno il centro storico di Monza nei giorni festivi e alla vigilia.",
+          "why": "Incide sulla sicurezza e sulla vivibilità del centro di Monza durante lo shopping natalizio."
+        },
+        {
+          "title": "Una talpa lilla per raccontare la metro: a Monza arriva Talpilla",
+          "url": "https://www.mbnews.it/2026/12/hq-monza-talpilla-monza-metropolitana/",
+          "source": "MBNews",
+          "time": "2026-12-22T10:16:00.000Z",
+          "summary": "Da gennaio 2027 arriva il mini-cartoon Talpilla per raccontare la metro, la burocrazia e i cantieri a Monza.",
+          "why": "Utile per seguire l'evoluzione dei lavori pubblici e della metropolitana lilla a Monza."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Traffico di migranti, mandato europeo per un 36enne residente a Monza",
+          "url": "https://www.mbnews.it/2026/12/traffico-di-migranti-mandato-europeo-per-un-36enne-residente-a-monza/",
+          "source": "MBNews",
+          "time": "2026-12-22T11:14:00.000Z"
+        },
+        {
+          "title": "Dopo la decisione della commissione di vigilanza. Mercato bloccato, riflessioni in casa Monza. Ricapitalizzazione, cessioni o zero acquisti",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/dopo-la-decisione-della-commissione-27301c70",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-22T07:12:11.000Z"
+        },
+        {
+          "title": "Pochi sacerdoti. Le parrocchie si organizzano",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/pochi-sacerdoti-le-parrocchie-si-924fa1dc",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-22T04:35:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Più assistenza e tempo libero per le famiglie: come funziona il bando Sollievo",
+          "url": "https://milanopavia.news/news-milano/piu-assistenza-e-tempo-libero-per-le-famiglie-come-funziona-il-bando-sollievo/",
+          "source": "Milano Pavia TV",
+          "time": "2026-12-22T05:05:00.000Z",
+          "summary": "Regione Lombardia lancia la misura Sollievo con 28,2 milioni per l'assistenza alle persone con disabilità.",
+          "why": "Bando regionale con fondi per le famiglie. Verifica i requisiti per capire se puoi fare domanda."
+        },
+        {
+          "title": "Separati, divorziati e vedovi: in Lombardia fino a 2.500 euro, e ora possono chiederli entrambi i genitori",
+          "url": "https://www.webnews.it/separati-divorziati-e-vedovi-in-lombardia-fino-a-2-500-euro-e-ora-possono-chiederli-entrambi-i-genitori/",
+          "source": "Webnews",
+          "time": "2026-12-21T00:30:00.000Z",
+          "summary": "Torna in Lombardia la Misura Accanto con un fondo da 1,6 milioni per genitori separati, divorziati e vedovi.",
+          "why": "Contributo economico regionale per genitori soli in difficoltà. Verifica se rientri nei parametri."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "A pagare la differenza, nelle intenzioni dell’amministrazione Torella, dovrebbe essere l’Inps attraverso il bonus nido",
+          "url": "https://www.quotidianocanavese.it/politica/leini-asilo-arcobaleno-aumento-rette-63530",
+          "source": "Quotidiano del Canavese",
+          "time": "2026-12-21T01:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Autostrade, rimborsi più facili: nasce Flowais, l’App unica per tutti i gestori",
+          "url": "https://www.uominietrasporti.it/professione/autostrade-rimborsi-piu-facili-nasce-flowais-lapp-unica-per-tutti-i-gestori/",
+          "source": "Uomini e Trasporti",
+          "time": "2026-12-21T09:04:00.000Z",
+          "summary": "Nasce Flowais, un'unica applicazione per richiedere e ottenere i rimborsi dei pedaggi autostradali.",
+          "why": "Semplifica la gestione dei rimborsi in autostrada. Registrati alla piattaforma per le richieste."
+        },
+        {
+          "title": "Mercato del lavoro, saldo INPS a +301mila posizioni: cosa dicono i dati di settembre",
+          "url": "https://www.lsdi.it/9106/mercato-del-lavoro-saldo-inps-a-301mila-posizioni-cosa-dicono-i-dati-di-settembre/",
+          "source": "LSDI Libert&#224; di Stampa - Diritto all'Informazione",
+          "time": "2026-12-22T09:27:00.000Z",
+          "summary": "I dati INPS di settembre 2026 registrano un saldo positivo di 301mila posizioni lavorative.",
+          "why": "Fornisce un quadro aggiornato sull'andamento del mercato del lavoro e dell'occupazione in Italia."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Sciopero nei supermercati a marchio Carrefour, presidio a Carugate",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/sciopero-nei-supermercati-a-marchio-carrefour-presidio-a-carugate_90a6b6a1-3910-4a0e-9b9d-816e760052ac.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-22T13:28:40.000Z"
+        },
+        {
+          "title": "Vard (Fincantieri) realizzerà due navi posacavi in fibra ottica",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/vard-fincantieri-realizzera-due-navi-posacavi-in-fibra-ottica_da6e0599-22b4-4ba8-8384-039eae9ba8ae.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-22T12:30:03.000Z"
+        },
+        {
+          "title": "Video guida per 785mila pensionati che non hanno dichiarato redditi all'Inps",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/video-guida-per-785mila-pensionati-che-non-hanno-dichiarato-redditi_8b231f82-3df9-4cea-9c18-f463afae92aa.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-22T09:44:38.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Clara Vaccaro lascia Reggio Calabria: sarà prefetto di Bergamo, al suo posto arriva Maurizio Falco",
+          "url": "https://www.corrieredellacalabria.it/2026/12/22/clara-vaccaro-lascia-reggio-calabria-sara-prefetto-di-bergamo-al-suo-posto-arriva-maurizio-falco/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-22T22:39:44.000Z",
+          "summary": "Clara Vaccaro lascia Reggio Calabria per diventare prefetto di Bergamo; al suo posto arriva Maurizio Falco.",
+          "why": "Importante cambio istituzionale al vertice della prefettura calabrese."
+        },
+        {
+          "title": "Corigliano Rossano, un arresto a Schiavonea e tre denunciati per rissa e droga a Cantinella",
+          "url": "https://www.corrieredellacalabria.it/2026/12/23/corigliano-rossano-un-arresto-a-schiavonea-e-tre-denunciati-per-rissa-e-droga-a-cantinella/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-23T08:33:36.000Z",
+          "summary": "Doppio intervento della Squadra Volanti del Commissariato cittadino nell'ambito del piano di sicurezza predisposto dal Questore di Cosenza per le festività L'articolo Corigliano Rossano, un arresto a Schiavonea e tre…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Incendio divampa in una casa di accoglienza per anziani, tre morti",
+          "url": "https://www.corrieredellacalabria.it/2026/12/23/incendio-divampa-in-una-casa-di-riposo-tre-morti/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-23T08:28:43.000Z"
+        },
+        {
+          "title": "Futuro Nazionale, Tallini nel Direttorio regionale: «Abbiamo le idee chiare per la Calabria»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/23/futuro-nazionale-tallini-nel-direttorio-regionale-abbiamo-le-idee-chiare-per-la-calabria/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-23T08:23:23.000Z"
+        },
+        {
+          "title": "Sette consiglieri sfiduciano il sindaco, sciolto il consiglio comunale di Santa Maria del Cedro",
+          "url": "https://www.corrieredellacalabria.it/2026/12/23/sette-consiglieri-sfiduciano-il-sindaco-sciolto-il-consiglio-comunale-di-santa-maria-del-cedro/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-23T08:00:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Clint Eastwood è morto. Addio agli occhi di ghiaccio che hanno fatto brillare il cinema",
+          "url": "https://www.repubblica.it/spettacoli/2026/12/23/news/clint_eastwood_morto-425819964/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-23T08:00:18.000Z",
+          "summary": "È morto a 96 anni Clint Eastwood, attore e regista di 72 film e vincitore di cinque premi Oscar.",
+          "why": "Scompare una delle figure centrali della storia del cinema mondiale."
+        },
+        {
+          "title": "Le nuove disavventure di Cliff Booth: Elizabeth Debicki e Scott Caan tra machismo e critica cinematografica",
+          "url": "https://movieplayer.it/articoli/le-nuove-disavventure-di-cliff-booth-elizabeth-debicki-scott-caan_38367/",
+          "source": "Movieplayer",
+          "time": "2026-12-23T07:00:00.000Z",
+          "summary": "Esce oggi su Netflix Le nuove disavventure di Cliff Booth, ambientato nella Los Angeles del 1977.",
+          "why": "Nuova uscita in streaming sulla piattaforma per gli appassionati di cinema e serie TV."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il sigaro di Clint, Sergio Leone e la valle dell'Aniene che diventò il selvaggio West",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/sergio_leone_clint_eastwood_spaghetti_western_trilogia_del_dollaro-425820251/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-23T08:29:57.000Z"
+        },
+        {
+          "title": "Clint Eastwood è morto a 96 anni",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-23T08:16:26.000Z"
+        },
+        {
+          "title": "5 frasi indimenticabili di Clint Eastwood che ci ricorderanno per sempre perché è diventato una leggenda",
+          "url": "https://www.bestmovie.it/news/5-frasi-indimenticabili-clint-eastwood-film-sergio-leone/985175/",
+          "source": "Bestmovie",
+          "time": "2026-12-23T08:15:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "La Lazio batte l’Inter e conquista la sesta Supercoppa italiana: l’albo d’oro",
+          "url": "https://www.calcioefinanza.it/2026/12/22/albo-doro-supercoppa-italiana-2026/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-22T21:56:13.000Z",
+          "summary": "La Lazio vince la Supercoppa italiana battendo l'Inter e conquistando il sesto titolo della sua storia.",
+          "why": "Vittoria della Supercoppa italiana."
+        },
+        {
+          "title": "Gela Reggina scontri dopo la partita sette arresti e Daspo in arrivo",
+          "url": "https://www.infooggi.it/articolo/gela-reggina-scontri-dopo-la-partita-sette-arresti-e-daspo-in-arrivo/159707",
+          "source": "InfoOggi",
+          "time": "2026-12-22T16:01:00.000Z",
+          "summary": "Scontri e sette arresti dopo la partita di calcio Gela-Reggina, con provvedimenti di Daspo in arrivo.",
+          "why": "Notizia di ordine pubblico e vicende giudiziarie legate a una partita."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Scontri dopo l’incontro di calcio Gela-Reggina, sette arresti: “Si lavora per identificare tutti i responsabili”",
+          "url": "https://www.edacommunication.it/scontri-dopo-lincontro-di-calcio-gela-reggina-sette-arresti-si-lavora-per-identificare-tutti-i-responsabili/",
+          "source": "edacommunication.it",
+          "time": "2026-12-23T00:17:00.000Z"
+        },
+        {
+          "title": "Supercoppa: Isaksen, 'sono emozionato, alla Lazio giochiamo con gioia'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-isaksen-sono-emozionato-alla-lazio-giochiamo-con-gioia_d3e2fd62-a568-4b0a-b9e0-102ded8ab34f.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-22T22:20:48.000Z"
+        },
+        {
+          "title": "2-1 all'Inter, la Lazio vince la Supercoppa",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/2-1-allinter-la-lazio-vince-la-supercoppa_4d7196e8-0156-477d-8a04-460280ea44d4.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-22T21:56:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Alpine sets date to reveal new 2027 Gucci livery",
+          "url": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T15:11:45.000Z",
+          "summary": "Alpine ha fissato al 17 febbraio la data per il lancio della stagione 2027 di Formula 1 e la presentazione della nuova livrea con Gucci.",
+          "why": "Annuncio ufficiale sul calendario F1."
+        },
+        {
+          "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+          "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T19:00:04.000Z",
+          "summary": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre. Yet during their farewell episode of Red Bull Racing’s Talking Bull podcast, Verstappen revealed one Imola…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+          "url": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T17:37:37.000Z"
+        },
+        {
+          "title": "What Jenson Button recognised about Shane van Gisbergen after his remarkable NASCAR debut",
+          "url": "https://www.motorsport.com/culture/news/button-shane-van-gisbergen-is-unbelievably-quick/10883802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T17:00:02.000Z"
+        },
+        {
+          "title": "Kellymoss completes 2027 Rolex 24 At Daytona lineup with Loek Hartog",
+          "url": "https://www.motorsport.com/imsa/news/kellymoss-completes-2027-rolex-24-at-daytona-lineup-with-loek-hartog/10884437/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-22T16:00:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Anthropic in soccorso dei Bitcoin: i portafogli potrebbero resistere al quantum",
+          "url": "https://www.ilsole24ore.com/art/anthropic-soccorso-bitcoin-portafogli-potrebbero-resistere-quantum-AJvao3uC",
+          "source": "Il Sole 24 Ore — Finanza",
+          "time": "2026-12-23T07:57:00.000Z",
+          "summary": "Una nuova ricerca sulla crittografia pubblicata da Anthropic protegge i portafogli e fa rimbalzare il Bitcoin.",
+          "why": "Spiega il movimento di prezzo del Bitcoin in relazione agli sviluppi tecnologici e di sicurezza."
+        },
+        {
+          "title": "Borse, l'Europa ignora le pressioni sul tech e guarda a inflazione Usa. Milano su con le banche",
+          "url": "https://www.ilsole24ore.com/art/borse-asiatiche-calo-le-nuove-regole-usa-sull-export-chip-AJ97nzuC",
+          "source": "Il Sole 24 Ore — Finanza",
+          "time": "2026-12-23T06:26:00.000Z",
+          "summary": "Le borse europee ignorano i cali di Wall Street e puntano sul rally di Natale guardando all'inflazione Usa.",
+          "why": "Offre una panoramica sull'andamento dei mercati finanziari e delle borse prima delle festività."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Intermarine e Leonardo: accordo per sesto cacciamine di nuova generazione della Marina",
+          "url": "https://www.wallstreetitalia.com/news/intermarine-e-leonardo-accordo-per-sesto-cacciamine-di-nuova-generazione-della-marina/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-23T08:24:00.000Z"
+        },
+        {
+          "title": "Borsa di Tokyo in calo: Nikkei perde l’1,34% tra tensioni sui chip e inflazione",
+          "url": "https://www.wallstreetitalia.com/news/borsa-di-tokyo-in-calo-nikkei-perde-l134-tra-tensioni-sui-chip-e-inflazione/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-23T08:23:56.000Z"
+        },
+        {
+          "title": "Mps, Delfin porta le azioni all’Opas di Intesa mentre le adesioni accelerano",
+          "url": "https://it.investing.com/news/stock-market-news/mps-delfin-porta-le-azioni-allopas-di-intesa-mentre-le-adesioni-accelerano-3697772",
+          "source": "Investing.com Italia",
+          "time": "2026-12-23T08:17:32.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo del 4,07% grazie alla ricerca crittografica di Anthropic che offre nuove difese ai portafogli digitali contro il rischio quantistico, riportando gli acquisti sulla criptovaluta.",
+    "etf": "In rialzo dello 0,50% nella seduta, sostenuto dal clima favorevole dei listini europei che puntano ad allungare il rally di Natale ignorando le pressioni sul tech e guardando ai dati Usa.",
+    "perSymbol": {
+      "BTC": "In rialzo del 4,07% grazie alla ricerca crittografica di Anthropic che offre nuove difese ai portafogli digitali contro il rischio quantistico, riportando gli acquisti sulla criptovaluta.",
+      "SWDA": "In rialzo dello 0,50% nella seduta, sostenuto dal clima favorevole dei listini europei che puntano ad allungare il rally di Natale ignorando le pressioni sul tech e guardando ai dati Usa.",
+      "CSPX": "In rialzo dello 0,52% nella seduta, in linea con l'andamento positivo dei mercati occidentali e in attesa dei dati macroeconomici chiave sull'inflazione e sul PCE Usa.",
+      "CNDX": "In rialzo dello 0,69% nella seduta, muovendosi in territorio positivo nonostante le pressioni e le tensioni registrate sul settore tecnologico a livello globale."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1099,
+    "assigned": 263,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
