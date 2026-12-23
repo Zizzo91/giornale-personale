@@ -1,0 +1,582 @@
+{
+  "editionId": "2026-12-23-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-23",
+  "dateLong": "Mercoledì 23 dicembre",
+  "dateShort": "mer 23 dic",
+  "generatedAt": "2026-12-23T21:32:52.136Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 3.3,
+    "feels": 1.1,
+    "min": 2.9,
+    "max": 7.9,
+    "rain": 0,
+    "icon": "🌦️",
+    "label": "pioviggine"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 43958,
+        "change": -1.8193600551322031,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,10.9 L11.1,22.5 L15.7,26.0 L20.3,20.8 L24.9,19.6 L29.4,19.8 L34.0,15.2 L38.6,19.7 L43.1,19.8 L47.7,18.7 L52.3,18.8 L56.9,21.4 L61.4,23.7 L66.0,23.6 L70.6,22.7 L75.1,20.9 L79.7,18.8 L84.3,19.9 L88.9,22.2 L93.4,17.6 L98.0,19.2"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.21,
+        "change": 0.71,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-23"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 742.52,
+        "change": 0.66,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-23"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1489.6,
+        "change": 1.18,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-23"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "20:00",
+        "event": "Coppa Italia, Quarti: Reale Mutua Fenera Chieri '76 - Igor Gorgonzola Novara",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Coppa Italia, Quarti: Megabox Ond. Savio Vallefoglia - Savino Del Bene Scandicci",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "GP Canada: Sprint F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "fcabaa3e",
+    "title": "Fondo 0-6, quasi 289 milioni per nidi e scuole dell’infanzia. Ecco quanto spetta a ogni Regione. Decreto",
+    "url": "https://www.orizzontescuola.it/fondo-0-6-quasi-289-milioni-per-nidi-e-scuole-dellinfanzia-ecco-quanto-spetta-a-ogni-regione-decreto/",
+    "source": "Orizzonte Scuola",
+    "time": "2026-12-23T08:45:00.000Z",
+    "summary": "Firmato il decreto di riparto del Fondo 0-6 per il 2026: stanziati quasi 289 milioni di euro per nidi e scuole dell'infanzia.",
+    "why": "Riguarda i fondi per i servizi educativi dei figli. Verifica l'applicazione regionale e comunale.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Firmato il riparto del Fondo 0-6 con quasi 289 milioni per nidi e scuole dell'infanzia regionali.",
+    "A Lissone la chiesa prepositurale ospita l'opera gratuita La Forza del Destino di Verdi.",
+    "Il Comune di Monza cerca un unico gestore per coordinare i teatri Manzoni e Binario 7.",
+    "Wall Street apre contrastata per l'indice PCE sopra le attese e la pressione su Nvidia.",
+    "Debutta il portale Flowais per semplificare i rimborsi sui pedaggi autostradali multisocietà."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Lissone: l’opera gratis in prepositurale, c’è la Forza del Destino di Verdi",
+          "url": "https://www.ilcittadinomb.it/news/cultura-e-tempo-libero/lissone-lopera-gratis-in-prepositurale-ce-la-forza-del-destino-di-verdi/",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-22T00:50:00.000Z",
+          "summary": "Lunedì 28 dicembre la chiesa prepositurale di Lissone ospita la rappresentazione gratuita dell'opera La Forza del Destino di Verdi.",
+          "why": "Un evento culturale gratuito in città. Segna la data in agenda se vuoi partecipare."
+        },
+        {
+          "title": "Lascia il tuo voto:",
+          "url": "https://www.ilmeteo.it/meteo/lissone",
+          "source": "IL METEO",
+          "time": "2026-12-23T12:35:00.000Z",
+          "summary": "A Lissone oggi sarà una giornata caratterizzata da nuvolosità di passaggio, min 2°C, max 7°C. In particolare avremo foschia anche densa al mattino, nuvolosità sparsa al pomeriggio e alla sera. Durante ...",
+          "why": ""
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Il comune di Monza cerca chi gestirà (insieme) i teatri Manzoni e Binario 7",
+          "url": "https://www.monzatoday.it/attualita/teatro-manzoni-binario-7-monza-avviso-pubblico.html",
+          "source": "MonzaToday",
+          "time": "2026-12-23T07:25:00.000Z",
+          "summary": "Il Comune di Monza ha avviato la ricerca di un gestore per un progetto culturale coordinato tra il teatro Manzoni e il Binario 7.",
+          "why": "Riguarda l'offerta culturale e teatrale cittadina a Monza. Monitora i bandi comunali."
+        },
+        {
+          "title": "Le 10 cose da fare (anche gratis) nel weekend di Natale a Monza e in Brianza",
+          "url": "https://www.monzatoday.it/eventi/cosa-fare-gratis-weekend-brianza-25-26-27-dicembre.html",
+          "source": "MonzaToday",
+          "time": "2026-12-23T06:14:00.000Z",
+          "summary": "A Villa Mazenta in piazza San Giacomo a Monza è allestita la 25esima edizione della mostra dei presepi artistici.",
+          "why": "Un'attività gratuita per il weekend natalizio in zona. Utile per il tempo libero."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Monza, chi per il dopo Varela? Occhi in Premier League",
+          "url": "https://www.fantamaster.it/sostituto-varela-monza-calciomercato-ultime-notizie-2026-2027/",
+          "source": "FantaMaster",
+          "time": "2026-12-23T09:58:00.000Z"
+        },
+        {
+          "title": "Natale dal sapore elettorale: a Monza i big di Noi Moderati mettono nel mirino il 2027",
+          "url": "https://www.mbnews.it/2026/12/monza-elezioni-2027-noi-moderati-sassoli-gelmini-colucci/",
+          "source": "MBNews",
+          "time": "2026-12-23T04:37:00.000Z"
+        },
+        {
+          "title": "Incendio in casa all’alba: due morti e tre feriti. Vigili del Fuoco al lavoro dalle 5",
+          "url": "https://www.mbnews.it/2026/12/incendio-in-casa-allalba-due-morti-e-tre-feriti-vigili-del-fuoco-al-lavoro-dalle-5/",
+          "source": "MBNews",
+          "time": "2026-12-23T02:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Fondo 0-6, quasi 289 milioni per nidi e scuole dell’infanzia. Ecco quanto spetta a ogni Regione. Decreto",
+          "url": "https://www.orizzontescuola.it/fondo-0-6-quasi-289-milioni-per-nidi-e-scuole-dellinfanzia-ecco-quanto-spetta-a-ogni-regione-decreto/",
+          "source": "Orizzonte Scuola",
+          "time": "2026-12-23T08:45:00.000Z",
+          "summary": "Firmato il decreto di riparto del Fondo 0-6 per il 2026: stanziati quasi 289 milioni di euro per nidi e scuole dell'infanzia.",
+          "why": "Riguarda i fondi per i servizi educativi dei figli. Verifica l'applicazione regionale e comunale."
+        },
+        {
+          "title": "Lombardia, 90 milioni per le famiglie e disabilità: ecco i quattro bandi e a chi si rivolgono",
+          "url": "https://milanopavia.news/news-milano/lombardia-90-milioni-per-le-famiglie-e-disabilita-ecco-i-quattro-bandi-e-a-chi-si-rivolgono/",
+          "source": "Milano Pavia TV",
+          "time": "2026-12-23T06:52:00.000Z",
+          "summary": "La Regione Lombardia stanzia 90 milioni di euro suddivisi in quattro bandi per asili nido, caregiver e disabilità.",
+          "why": "Opportunità di contributo economico diretto in Lombardia. Controlla i requisiti dei bandi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Famiglia, Inps: crescono del 21% i padri che utilizzano il congedo parentale, 683 mila i lavoratori che assistono familiari con disabilità",
+          "url": "https://www.ildiariodellavoro.it/famiglia-inps-crescono-del-21-i-padri-che-utilizzano-il-congedo-parentale-683-mila-i-lavoratori-che-assistono-familiari-con-disabilita/",
+          "source": "Il Diario del Lavoro",
+          "time": "2026-12-23T05:48:00.000Z"
+        },
+        {
+          "title": "INPS, nel 2025 più papà in congedo parentale (+21,2%). Il bonus nido raggiunge quasi 540mila bambini",
+          "url": "https://www.primapaginanews.it/adi-news/inps-nel-2025-piu-papa-in-congedo-parentale-212-il-bonus-nido-raggiunge-quasi-540mila-bambini-24733/",
+          "source": "Prima Pagina News",
+          "time": "2026-12-23T05:15:00.000Z"
+        },
+        {
+          "title": "Bonus in scadenza il 31 dicembre: cosa fare per non perdere le agevolazioni",
+          "url": "https://www.msn.com/it-it/notizie/other/bonus-in-scadenza-il-31-dicembre-cosa-fare-per-non-perdere-le-agevolazioni/ar-AA2kbXdq",
+          "source": "LaPresse Italy",
+          "time": "2026-12-23T01:56:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Chiedere i rimborsi autostradali sarà più facile",
+          "url": "https://www.msn.com/it-it/motori/generale/chiedere-i-rimborsi-autostradali-sar%C3%A0-pi%C3%B9-facile/ar-AA2k76pJ",
+          "source": "motor1.com",
+          "time": "2026-12-22T02:30:00.000Z",
+          "summary": "Arriva il portale Flowais per la gestione dei rimborsi dei pedaggi autostradali, con registrazione dal 2027 e richieste da febbraio.",
+          "why": "Semplifica i rimborsi autostradali. Segna la scadenza per registrare le richieste."
+        },
+        {
+          "title": "Lavoro, Cnel: crescono occupazione femminile e contratti stabili, ma il Sud resta indietro. Quattro occupati su dieci hanno tra 50 e 64 anni",
+          "url": "https://www.ildiariodellavoro.it/lavoro-cnel-crescono-occupazione-femminile-e-contratti-stabili-ma-il-sud-resta-indietro-quattro-occupati-su-dieci-hanno-tra-50-e-64-anni/",
+          "source": "Il Diario del Lavoro",
+          "time": "2026-12-21T05:52:00.000Z",
+          "summary": "Il Cnel fotografa un mercato del lavoro in trasformazione, con crescita dell'occupazione femminile e dei contratti stabili.",
+          "why": "Aggiornamento sull'andamento dell'occupazione e dei contratti in Italia."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Asta Terna per accumuli, Cip si aggiudica contratti per 1,2 Gw di potenza",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/asta-terna-per-accumuli-cip-si-aggiudica-contratti-per-12-gw-di-potenza_1df34799-de52-43f5-a2d7-2a32759f0860.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-23T17:00:12.000Z"
+        },
+        {
+          "title": "Contratti a termine fino a 24 mesi con causale individuale, arriva la proroga",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/contratti-a-termine-fino-a-24-mesi-con-causale-individuale-arriva-la-proroga_71fcdb14-ada7-40e3-965d-87b84703721a.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-23T15:40:46.000Z"
+        },
+        {
+          "title": "Il gas di nuovo sui livelli dello scorso mese di agosto a 67 euro",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/il-gas-di-nuovo-sui-livelli-dello-scorso-mese-di-agosto-a-67-euro_208c1125-bb13-4af1-a506-b69fe3c38cd8.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-23T13:53:40.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Scherma, Cosenza domina in regione: 4 ori, 4 argenti e 7 bronzi, con 18 qualificati ai nazionali",
+          "url": "https://www.corrieredellacalabria.it/2026/12/23/scherma-cosenza-domina-in-regione-4-ori-4-argenti-e-7-bronzi-con-18-qualificati-ai-nazionali/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-23T21:00:00.000Z",
+          "summary": "I risultati confermano la crescita del vivaio cosentino e aprono la strada alle prossime tappe nazionali L'articolo Scherma, Cosenza domina in regione: 4 ori, 4 argenti e 7 bronzi, con 18 qualificati ai nazionali…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Preserre vibonesi, la mappa del sangue: così la faida tra clan ha riscritto i confini del potere (NOMI)",
+          "url": "https://www.zoom24.it/news/443543358982/preserre-vibonesi-la-mappa-del-sangue-cos-la-faida-tra-clan-ha-riscritto-i-confini-del-potere-nomi",
+          "source": "Zoom24",
+          "time": "2026-12-23T20:53:00.000Z"
+        },
+        {
+          "title": "Calabria in lutto per la morte del partigiano \"Fieramosca\": aveva 101 anni (NOME)",
+          "url": "https://www.zoom24.it/news/168665452038/calabria-in-lutto-per-la-morte-del-partigiano-fieramosca-aveva-101-anni-nome",
+          "source": "Zoom24",
+          "time": "2026-12-23T20:25:00.000Z"
+        },
+        {
+          "title": "Elisabetta Treccozzi entra a far parte del M5S Catanzaro",
+          "url": "https://www.corrieredellacalabria.it/2026/12/23/elisabetta-treccozzi-entra-a-far-parte-del-m5s-catanzaro/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-23T20:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Località Pineta, al BarLume la comicità ti mette le ali",
+          "url": "https://www.repubblica.it/spettacoli/rubriche/multischermo/2026/12/23/news/localita_pineta_al_barlume_la_comicitati_mette_le_ali-425822296/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-23T17:45:59.000Z",
+          "summary": "Arrivano le nuove puntate della serie al BarLume con l'ingresso nel cast di Caterina Guzzanti, Stefano Fresi e Pietro Sermonti.",
+          "why": "Segnala le novità in uscita sulle piattaforme streaming per il tempo libero."
+        },
+        {
+          "title": "Give Me Some Sugah: la recensione del film Netflix tra fede, rivalsa e buoni sentimenti",
+          "url": "https://movieplayer.it/articoli/give-me-some-sugah-recensione-film-netflix_38374/",
+          "source": "Movieplayer",
+          "time": "2026-12-23T16:20:00.000Z",
+          "summary": "Disponibile su Netflix il film Give Me Some Sugah, diretto da Tasha Smith e interpretato da Taraji P. Henson.",
+          "why": "Nuova uscita cinematografica sulle piattaforme di streaming."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Improvvisamente a Natale mi sposo, come finisce il film con Diego Abatantuono: la verità su Serena e il destino delle nozze",
+          "url": "https://www.badtaste.it/articoli/improvvisamente-a-natale-mi-sposo-come-finisce-il-film-con-diego-abatantuono-la-verita-su-serena-e-il-destino-delle-nozze",
+          "source": "BadTaste",
+          "time": "2026-12-23T20:00:51.000Z"
+        },
+        {
+          "title": "Avengers: Doomsday, esiste una versione estesa del film? I fratelli Russo svelano la verità sul montaggio",
+          "url": "https://www.badtaste.it/articoli/avengers-doomsday-esiste-una-versione-estesa-del-film-i-fratelli-russo-svelano-la-verita-sul-montaggio",
+          "source": "BadTaste",
+          "time": "2026-12-23T19:30:34.000Z"
+        },
+        {
+          "title": "Rai e Mediaset, la televisione cambia durante le feste: palinsesti, ascolti e nuove strategie per conquistare il pubblico",
+          "url": "https://www.tvblog.it/post/rai-e-mediaset-la-televisione-cambia-durante-le-feste-palinsesti-ascolti-e-nuove-strategie-per-conquistare-il-pubblico",
+          "source": "TvBlog",
+          "time": "2026-12-23T19:00:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Scontri dopo la partita di calcio Gela-Reggina: sette arresti",
+          "url": "https://www.virgilio.it/sport/scontri-dopo-la-partita-di-calcio-gela-reggina-sette-arresti-985535",
+          "source": "Virgilio",
+          "time": "2026-12-23T04:26:00.000Z",
+          "summary": "Scontri e disordini si sono verificati dopo la partita di calcio Gela-Reggina, con il lancio di oggetti e bombe carta vicino allo stadio.",
+          "why": "Riporta gli incidenti legati alla partita di Gela-Reggina."
+        },
+        {
+          "title": "Reggina, in attacco i conti non tornano",
+          "url": "https://reggio.gazzettadelsud.it/articoli/calcio/2026/12/23/reggina-in-attacco-i-conti-non-tornano-fdb4f1d9-f7e2-4f33-9a7a-7aa0af3b6a93/",
+          "source": "Gazzetta del Sud - Reggio Calabria",
+          "time": "2026-12-23T00:54:00.000Z",
+          "summary": "La Reggina affronta problemi realizzativi in attacco nella prima parte del campionato e necessita di rinforzi adeguati.",
+          "why": "Analizza la situazione sportiva della Reggina."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Calcio: Lotito 'blocco mercato da commissione non ha presupposto giuridico'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/calcio-lotito-blocco-mercato-da-commissione-non-ha-presupposto-giuridico_0b950ec6-a48c-4952-abb1-36048f3cdf97.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-23T16:10:19.000Z"
+        },
+        {
+          "title": "Il Consiglio federale rinvia il voto sui vicepresidenti della Federcalcio",
+          "url": "https://www.calcioefinanza.it/2026/12/23/consiglio-federale-nuovi-vicepresidenti-figc/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-23T15:43:18.000Z"
+        },
+        {
+          "title": "De Siervo, 'grazie Lazio, con telecamera Lotito calcio narrato come cinema'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/de-siervo-grazie-lazio-con-telecamera-lotito-calcio-narrato-come-cinema_54de81df-b360-490d-a536-631518f00a01.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-23T15:06:31.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Trackhouse signs Moto2 champion Gonzalez to complete 2027 MotoGP grid",
+          "url": "https://www.autosport.com/motogp/news/trackhouse-signs-moto2-champion-manu-gonzalez-to-complete-2027-motogp-grid/10884644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-23T15:30:25.000Z",
+          "summary": "Trackhouse ha ingaggiato Manuel Gonzalez per completare la griglia della MotoGP 2027, sostituendo Raul Fernandez.",
+          "why": "Ufficialità di mercato e composizione della griglia MotoGP."
+        },
+        {
+          "title": "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-23T17:04:41.000Z",
+          "summary": "Il pilota della McLaren Oscar Piastri si gode la pausa invernale guidando una vettura da rally sulla neve.",
+          "why": "Notizia di attualità sui piloti di Formula 1 durante la sosta."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-23T21:00:02.000Z"
+        },
+        {
+          "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
+          "url": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-23T20:00:03.000Z"
+        },
+        {
+          "title": "Former NFL star Delanie Walker is looking for funding to pursue racing career",
+          "url": "https://www.motorsport.com/arca/news/former-nfl-star-delanie-walker-is-looking-for-funding-to-pursue-racing-career/10884687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-23T19:42:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Wall Street apre contrastata: Pce sopra le attese, Nvidia sotto pressione",
+          "url": "https://www.wallstreetitalia.com/news/wall-street-apre-contrastata-pce-sopra-le-attese-nvidia-sotto-pressione/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-23T15:09:56.000Z",
+          "summary": "Wall Street apre in ordine sparso dopo dati economici con l'indice PCE oltre le previsioni e Nvidia sotto pressione.",
+          "why": "Influisce direttamente sull'andamento dei mercati finanziari e dei tuoi investimenti."
+        },
+        {
+          "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+          "source": "The Block",
+          "time": "2026-12-23T21:12:47.000Z",
+          "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+          "source": "The Block",
+          "time": "2026-12-23T19:31:02.000Z"
+        },
+        {
+          "title": "Bitcoin’s Attention Vacuum",
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+          "source": "The Block",
+          "time": "2026-12-23T17:27:00.000Z"
+        },
+        {
+          "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+          "source": "The Block",
+          "time": "2026-12-23T14:55:49.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in calo dell'1,82% in un contesto di pressioni normative e venti contrari politici sulle agenzie di regolamentazione degli asset digitali come SEC e CFTC.",
+    "etf": "MSCI World in rialzo dello 0,71% nonostante Wall Street abbia aperto in ordine sparso a causa di dati macroeconomici con un indice PCE superiore alle attese.",
+    "perSymbol": {
+      "BTC": "Bitcoin in calo dell'1,82% in un contesto di pressioni normative e venti contrari politici sulle agenzie di regolamentazione degli asset digitali come SEC e CFTC.",
+      "SWDA": "MSCI World in rialzo dello 0,71% nonostante Wall Street abbia aperto in ordine sparso a causa di dati macroeconomici con un indice PCE superiore alle attese.",
+      "CSPX": "S&P 500 sale dello 0,66% nella seduta odierna, muovendosi in controtendenza rispetto a un'apertura contrastata di Wall Street condizionata dal PCE sopra le attese.",
+      "CNDX": "Nasdaq 100 registra un progresso dell'1,18% durante la seduta, ignorando la pressione iniziale registrata da Wall Street e i dati macroeconomici sull'inflazione."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1042,
+    "assigned": 270,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
