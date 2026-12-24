@@ -1,0 +1,582 @@
+{
+  "editionId": "2026-12-24-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-24",
+  "dateLong": "Giovedì 24 dicembre",
+  "dateShort": "gio 24 dic",
+  "generatedAt": "2026-12-24T08:45:27.098Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 0.5,
+    "feels": -2.3,
+    "min": 0.1,
+    "max": 8.5,
+    "rain": 0,
+    "icon": "🌦️",
+    "label": "pioviggine"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 44991,
+        "change": 1.7472597281672397,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,20.4 L11.1,26.0 L15.7,17.8 L20.3,15.9 L24.9,16.1 L29.4,8.8 L34.0,16.0 L38.6,16.1 L43.1,14.4 L47.7,14.6 L52.3,18.7 L56.9,22.4 L61.4,22.1 L66.0,20.8 L70.6,17.9 L75.1,14.6 L79.7,16.3 L84.3,20.0 L88.9,12.6 L93.4,14.8 L98.0,12.3"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.75,
+        "change": 0.41,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-24"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 745.74,
+        "change": 0.43,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-24"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.5,
+        "change": -0.48,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-24"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "10:10",
+        "event": "Sci alpino: Coppa del Mondo, slalom a Madonna di Campiglio",
+        "league": "prima manche",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "GP Austria: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "f35e6ee6",
+    "title": "Scadenze scuola entro il 31 dicembre 2026: concorso, ricostruzione carriera e bonus da richiedere",
+    "url": "https://www.scuolainforma.news/scadenze-scuola-entro-il-31-dicembre-2026-concorso-ricostruzione-carriera-e-bonus-da-richiedere/",
+    "source": "scuolainforma",
+    "time": "2026-12-23T14:00:00.000Z",
+    "summary": "Ultimi giorni per le scadenze scolastiche e fiscali entro il 31 dicembre 2026, inclusi concorsi, ricostruzione carriera e bonus nido.",
+    "why": "Impatto diretto su tasse, bonus e scadenze fiscali. Verificare i requisiti e presentare le domande entro fine anno.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Scadenze scuola e bonus famiglia fissati al 31 dicembre 2026: da verificare le domande per nido e bonus mamme.",
+    "Borse USA in rialzo con il Dow Jones a +0,7% e il Nasdaq a +1,1% spinti dai dati sull'inflazione PCE.",
+    "L'INPS registra un aumento del 21% dei padri che utilizzano il congedo parentale e crescita del bonus nido.",
+    "Il Consiglio regionale della Lombardia boccia la proposta sul corridoio verde avanzata da Gigi Ponti.",
+    "Il Milan anticipa il rientro di quattro rossoneri in vista della sfida di campionato contro il Monza del 2 stycznia."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Il comune brianzolo che investe nell'infanzia: formazione gratis per educatori, insegnanti e famiglie",
+          "url": "https://www.monzatoday.it/attualita/corsi-gratis-genitori-educatori-lissone-cattolica-zerosei.html",
+          "source": "MonzaToday",
+          "time": "2026-12-24T00:18:00.000Z",
+          "summary": "Il comune di Lissone promuove percorsi di formazione gratuiti per educatori, insegnanti e famiglie in collaborazione con l'Università Cattolica.",
+          "why": "Interessa la vita cittadina e i servizi formativi locali. Si possono verificare le modalità di iscrizione ai corsi."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Corridoio verde. No del Pirellone alla proposta di Gigi Ponti",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/corridoio-verde-no-del-pirellone-610d1674",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-24T04:45:35.000Z",
+          "summary": "Il Consiglio regionale della Lombardia ha bocciato la proposta sul corridoio verde presentata da Gigi Ponti.",
+          "why": "Riguarda la viabilità e le decisioni urbanistiche che incidono sul territorio di Monza. Nessuna azione richiesta."
+        },
+        {
+          "title": "Verso il Monza, quattro rossoneri anticipano il rientro: ecco chi sono",
+          "url": "https://www.pianetamilan.it/news-milan/ultime-notizie/verso-il-monza-quattro-rossoneri-anticipano-il-rientro-ecco-chi-sono/",
+          "source": "Pianeta Milan",
+          "time": "2026-12-23T08:24:00.000Z",
+          "summary": "In vista della sfida contro il Monza, quattro giocatori del Milan anticipano il rientro in campo.",
+          "why": "Utile per seguire la preparazione della squadra in vista del prossimo match ufficiale. Nessuna azione richiesta."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "L’arte bianca e del cioccolato tra prezzi alti e famiglie fluide",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/larte-bianca-e-del-cioccolato-7e929409",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-24T06:12:43.000Z"
+        },
+        {
+          "title": "Matteo Trapasso, chi è il monzese che a Milano sforna di tutto in meno di 9 metri quadrati: \"Non so se anche a Monza avrebbe funzionato\"",
+          "url": "https://www.monzatoday.it/attualita/trama-micro-panificio-matteo-trapasso.html",
+          "source": "MonzaToday",
+          "time": "2026-12-23T22:50:00.000Z"
+        },
+        {
+          "title": "Monza, chi per il dopo Varela? Occhi in Premier League",
+          "url": "https://www.fantamaster.it/sostituto-varela-monza-calciomercato-ultime-notizie-2026-2027/",
+          "source": "FantaMaster",
+          "time": "2026-12-23T09:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Scadenze scuola entro il 31 dicembre 2026: concorso, ricostruzione carriera e bonus da richiedere",
+          "url": "https://www.scuolainforma.news/scadenze-scuola-entro-il-31-dicembre-2026-concorso-ricostruzione-carriera-e-bonus-da-richiedere/",
+          "source": "scuolainforma",
+          "time": "2026-12-23T14:00:00.000Z",
+          "summary": "Ultimi giorni per le scadenze scolastiche e fiscali entro il 31 dicembre 2026, inclusi concorsi, ricostruzione carriera e bonus nido.",
+          "why": "Impatto diretto su tasse, bonus e scadenze fiscali. Verificare i requisiti e presentare le domande entro fine anno."
+        },
+        {
+          "title": "INPS, nel 2025 più papà in congedo parentale (+21,2%). Il bonus nido raggiunge quasi 540mila bambini",
+          "url": "https://www.primapaginanews.it/adi-news/inps-nel-2025-piu-papa-in-congedo-parentale-212-il-bonus-nido-raggiunge-quasi-540mila-bambini-24733/",
+          "source": "Prima Pagina News",
+          "time": "2026-12-23T05:15:00.000Z",
+          "summary": "L'INPS certifica nel 2025 una crescita del 21,2% dei padri in congedo parentale e quasi 540mila bambini raggiunti dal bonus nido.",
+          "why": "Utile per monitorare l'accesso ai sussidi familiari e ai congedi disponibili per i lavoratori."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dichiarazione dei redditi 2027, dai modelli alle scadenze: tutte le novità",
+          "url": "https://tg24.sky.it/economia/2026/12/24/dichiarazione-redditi-2027-modelli-scadenze-novita",
+          "source": "Sky TG24",
+          "time": "2026-12-23T22:30:00.000Z"
+        },
+        {
+          "title": "Congedo parentale e bonus nido: i nuovi dati INPS",
+          "url": "https://www.cemform.it/notizie/congedo-parentale-e-bonus-nido-i-nuovi-dati-inps",
+          "source": "cemform.it",
+          "time": "2026-12-23T22:24:00.000Z"
+        },
+        {
+          "title": "Bonus INPS dicembre: spunta una data di accredito a sorpresa",
+          "url": "https://www.msn.com/it-it/notizie/other/bonus-inps-dicembre-spunta-una-data-di-accredito-a-sorpresa/ar-AA2keH5y",
+          "source": "TuttoLavoro24",
+          "time": "2026-12-23T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "OCCUPAZIONE RECORD | 1,4 milioni di posti in più, ma ne mancano 2,5 milioni per raggiungere la media Ue",
+          "url": "https://www.ilsussidiario.net/news/occupazione-record-14-milioni-di-posti-in-piu-ma-ne-mancano-25-milioni-per-raggiungere-la-media-ue/3033939/",
+          "source": "IlSussidiario.net",
+          "time": "2026-12-23T22:14:00.000Z",
+          "summary": "Registrati 1,4 milioni di posti di lavoro in più, ma restano 2,5 milioni di posti vacanti per raggiungere la media europea.",
+          "why": "Fornisce il quadro aggiornato dell'andamento dell'occupazione e del mercato del lavoro in Italia."
+        },
+        {
+          "title": "L’evoluzione del lavoro in un Paese che cambia",
+          "url": "https://www.interris.it/sociale/levoluzione-del-lavoro-in-un-paese-che-cambia/",
+          "source": "In Terris",
+          "time": "2026-12-23T16:00:00.000Z",
+          "summary": "Crescono i dipendenti nelle imprese private italiane, con un lavoratore su quattro concentrato in Lombardia.",
+          "why": "Offre dati concreti sull'evoluzione dell'occupazione regionale e nazionale nel settore privato."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-apre-in-lieve-aumento-londra-03_227c186f-e1b8-41f7-8600-0855690ea2ad.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-24T08:12:08.000Z"
+        },
+        {
+          "title": "Asta Terna per accumuli, Cip si aggiudica contratti per 1,2 Gw di potenza",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/asta-terna-per-accumuli-cip-si-aggiudica-contratti-per-12-gw-di-potenza_1df34799-de52-43f5-a2d7-2a32759f0860.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-23T17:00:12.000Z"
+        },
+        {
+          "title": "Contratti a termine fino a 24 mesi con causale individuale, arriva la proroga",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/contratti-a-termine-fino-a-24-mesi-con-causale-individuale-arriva-la-proroga_71fcdb14-ada7-40e3-965d-87b84703721a.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-23T15:40:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Oltre 3,6 milioni al Vibonese con la “legge mancia”: ecco chi si appresta a incassare tra associazioni ed enti. E Mangialavori finisce nel mirino",
+          "url": "https://www.ilvibonese.it/politica/oltre-3-6-milioni-al-vibonese-con-la-legge-mancia-ecco-chi-si-appresta-a-incassare-tra-associazioni-ed-enti-e-mangialavori-finisce-nel-mirino-rzibrdn1",
+          "source": "Il Vibonese",
+          "time": "2026-12-23T21:15:00.000Z",
+          "summary": "Assegnati oltre 3,6 milioni di euro al Vibonese tramite la legge mancia, con fondi destinati anche al turismo e agli enti locali.",
+          "why": "Riguarda i finanziamenti e lo sviluppo del territorio di origine e della provincia di Vibo Valentia."
+        },
+        {
+          "title": "«Dio non è lontano, è accanto», il messaggio di Natale del Vescovo di Gerace Cesare Di Pietro – VIDEO",
+          "url": "https://www.corrieredellacalabria.it/2026/12/24/dio-non-e-lontano-e-accanto-il-messaggio-di-natale-del-vescovo-di-gerace-cesare-di-pietro-video/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-24T08:44:16.000Z",
+          "summary": "Il Vescovo richiama il mistero di Dio che si fa uomo e viene ad abitare in mezzo a noi L'articolo «Dio non è lontano, è accanto», il messaggio di Natale del Vescovo di Gerace Cesare Di Pietro – VIDEO proviene da…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Pino Piromalli, l’intervista concessa a Klaus Davi: «Abbiamo votato per tutti i partiti»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/24/pino-piromalli-lintervista-concessa-a-klaus-davi-abbiamo-votato-per-tutti-i-partiti/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-24T08:34:17.000Z"
+        },
+        {
+          "title": "Da Betlemme a Gaza: la luce scomoda di un Dio che non si arrende alle tenebre",
+          "url": "https://www.corrieredellacalabria.it/2026/12/24/da-betlemme-a-gaza-la-luce-scomoda-di-un-dio-che-non-si-arrende-alle-tenebre/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-24T08:09:42.000Z"
+        },
+        {
+          "title": "Dalla ricerca internazionale alla Calabria, Anna Mastroberardino: «Che sfida tornare qui»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/24/dalla-ricerca-internazionale-alla-calabria-anna-mastroberardino-che-sfida-tornare-qui/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-24T07:51:48.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Natale 2026 in TV: tutti i film da guardare fino al 6 gennaio",
+          "url": "https://movieplayer.it/articoli/film-natale-2026-in-tv-programmazione-24-dicembre-6-gennaio_38375/",
+          "source": "Movieplayer",
+          "time": "2026-12-24T07:00:28.000Z",
+          "summary": "La guida completa ai film e ai programmi in TV e streaming da guardare fino all'Epifania, con date e canali.",
+          "why": "Permette di scegliere i contenuti da seguire durante le festività sulle varie piattaforme e canali."
+        },
+        {
+          "title": "“RockShow – Gli Occhi del Musicista”, Enrico Ruggeri torna con sei nuove puntate",
+          "url": "https://www.sorrisi.com/tv/news-e-anticipazioni/rockshow-gli-occhi-del-musicista-enrico-ruggeri-torna-con-sei-nuove-puntate/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-24T08:05:00.000Z",
+          "summary": "Enrico Ruggeri torna su Rai2 dal 5 gennaio con sei nuove puntate di RockShow dedicate alla musica e agli autori.",
+          "why": "Segnala l'arrivo di un nuovo programma di approfondimento musicale in TV."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "“Forbidden fruit”: chi è Kumru, la donna che porta la tempesta",
+          "url": "https://www.sorrisi.com/tv/soap/forbidden-fruit-chi-e-kumru-la-donna-che-porta-la-tempesta/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-24T08:20:00.000Z"
+        },
+        {
+          "title": "Avengers: Doomsday, c’è un Joe Russo che da anni riceve le critiche dei fan Marvel per colpe non sue",
+          "url": "https://www.badtaste.it/articoli/avengers-doomsday-ce-un-joe-russo-che-da-anni-riceve-le-critiche-dei-fan-marvel-per-colpe-non-sue",
+          "source": "BadTaste",
+          "time": "2026-12-24T08:15:16.000Z"
+        },
+        {
+          "title": "Emily in Paris 6, recensione: tra amore e carriera, la serie cerca il gran finale",
+          "url": "https://movieplayer.it/articoli/emily-in-paris-6-recensione-stagione-finale_38369/",
+          "source": "Movieplayer",
+          "time": "2026-12-24T08:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Reggina, la squadra a riposo fino al 28 dicembre",
+          "url": "https://reggio.gazzettadelsud.it/articoli/calcio/2026/12/24/reggina-la-squadra-a-riposo-fino-al-28-dicembre-0c0028b3-ac3e-4229-b98a-00267e33c84b/",
+          "source": "Gazzetta del Sud - Reggio Calabria",
+          "time": "2026-12-24T00:20:00.000Z",
+          "summary": "Pausa natalizia per la Reggina, che riprenderà gli allenamenti il 28 dicembre in vista del prossimo impegno in campionato previsto per il 6 gennaio a Licata.",
+          "why": "Aggiornamento ufficiale sul calendario e sulla ripresa degli allenamenti della squadra."
+        },
+        {
+          "title": "L’azione più bella di Mota. La punta del Monza calcio a fianco dei senzatetto",
+          "url": "https://www.msn.com/it-it/notizie/other/l-azione-pi%C3%B9-bella-di-mota-la-punta-del-monza-calcio-a-fianco-dei-senzatetto/ar-AA2keUYW",
+          "source": "Il Giorno",
+          "time": "2026-12-23T22:10:00.000Z",
+          "summary": "L'attaccante del Monza Mota ha affiancato i volontari del Corpo italiano di soccorso dell'Ordine di Malta nella distribuzione di cibo e indumenti ai senzatetto.",
+          "why": "Notizia di rilievo che riguarda un giocatore di Serie A e un'iniziativa benefica."
+        },
+        {
+          "title": "Scontri Gela-Reggina: convalidati tutti gli arresti. Divieto di dimora e obbligo di firma. Due Daspo per altrettanti arrestati",
+          "url": "https://www.giornalecentrosicilia.it/2026/12/24/scontri-gela-reggina-convalidati-tutti-gli-arresti-divieto-di-dimora-e-obbligo-di-firma-due-daspo-per-altrettanti-arrestati/",
+          "source": "giornalecentrosicilia",
+          "time": "2026-12-23T16:00:00.000Z",
+          "summary": "Convalidati tutti gli arresti dal Tribunale di Gela in seguito agli scontri del 20 dicembre, con l'applicazione di divieto di dimora, obbligo di firma e due Daspo.",
+          "why": "Aggiornamento giudiziario ufficiale sugli incidenti legati a una partita di calcio."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Scontri Gela-Reggina: arresti convalidati, divieto di dimora ed emessi due Daspo",
+          "url": "https://www.edacommunication.it/scontri-gela-reggina-arresti-convalidati-divieto-di-dimora-ed-emessi-due-daspo/",
+          "source": "edacommunication.it",
+          "time": "2026-12-24T00:10:00.000Z"
+        },
+        {
+          "title": "Calcio: Lotito 'blocco mercato da commissione non ha presupposto giuridico'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/calcio-lotito-blocco-mercato-da-commissione-non-ha-presupposto-giuridico_0b950ec6-a48c-4952-abb1-36048f3cdf97.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-23T16:10:19.000Z"
+        },
+        {
+          "title": "Il Consiglio federale rinvia il voto sui vicepresidenti della Federcalcio",
+          "url": "https://www.calcioefinanza.it/2026/12/23/consiglio-federale-nuovi-vicepresidenti-figc/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-23T15:43:18.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
+          "url": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T08:39:51.000Z",
+          "summary": "Analisi sulle attività ancora consentite alle squadre di Formula 1 durante la pausa invernale tra Natale e Capodanno all'interno delle fabbriche.",
+          "why": "Approfondimento ufficiale sulle attività dei team in regime di pausa invernale."
+        },
+        {
+          "title": "Arvid Lindblad and family volunteer at London homelessness charity",
+          "url": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-23T19:00:04.000Z",
+          "summary": "Il rookie della Racing Bulls, Arvid Lindblad, ha partecipato come volontario in una cucina di beneficenza a Londra insieme alla sua famiglia.",
+          "why": "Iniziativa benefica che coinvolge un pilota ufficiale di Formula 1."
+        },
+        {
+          "title": "Max Verstappen's sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase",
+          "url": "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-23T16:00:02.000Z",
+          "summary": "Rivelazioni e retroscena sui team radio e sul rapporto di lavoro tra Max Verstappen e Gianpiero Lambiase nel corso della loro esperienza in Red Bull Racing.",
+          "why": "Curiosità ufficiale e retroscena sul mondo dei piloti di Formula 1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Full 2027 Bathurst 12 Hour entry list",
+          "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/full-2027-bathurst-12-hour-entry-list-10884708/10884708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T07:55:25.000Z"
+        },
+        {
+          "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
+          "url": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-23T23:53:00.000Z"
+        },
+        {
+          "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-23T21:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "La diretta da Wall Street | Borse Usa chiudono in rialzo: Dow Jones +0,7% e Nasdaq +1,1%",
+          "url": "https://www.milanofinanza.it/news/la-diretta-da-wall-street-futures-sulle-borse-usa-in-rialzo-dow-jones-0-4-rallenta-l-inflazione-202612231446054682",
+          "source": "Milano Finanza",
+          "time": "2026-12-23T14:32:00.000Z",
+          "summary": "Chiusura in rialzo per le borse di Wall Street con il Dow Jones a +0,7% e il Nasdaq a +1,1% dopo i dati sull'inflazione PCE.",
+          "why": "Indica l'andamento dei principali indici azionari mondiali e i fattori macroeconomici che muovono i mercati."
+        },
+        {
+          "title": "Mutui Usa, domande in calo del 6% nella settimana al 18 dicembre",
+          "url": "https://www.wallstreetitalia.com/news/mutui-usa-domande-in-calo-del-6-nella-settimana-al-18-dicembre/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-23T13:22:54.000Z",
+          "summary": "Le richieste di mutuo ipotecario negli Stati Uniti registrano un calo del 6% nella settimana al 18 dicembre.",
+          "why": "Fornisce un indicatore sull'andamento dei tassi e del credito immobiliare nei mercati esteri."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+          "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+          "source": "The Block",
+          "time": "2026-12-24T08:25:11.000Z"
+        },
+        {
+          "title": "SALDI DI NATALE: ti manca ancora un regalo? InvestingPro a 7,95€ (risparmia 120€)",
+          "url": "https://it.investing.com/news/most-popular-news/saldi-di-natale-ti-manca-ancora-un-regalo-investingpro-a-795--risparmia-120-3697901",
+          "source": "Investing.com Italia",
+          "time": "2026-12-24T01:30:51.000Z"
+        },
+        {
+          "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+          "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+          "source": "The Block",
+          "time": "2026-12-23T23:31:02.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo dell'1,75% a 44.991 euro. Il movimento si inserisce in un contesto di forte attenzione sui mercati crypto e previsioni di crescita per il settore nel prossimo anno, senza notizie di singole scosse odierne.",
+    "etf": "In rialzo dello 0,41% a 131,75 euro. Listino sostenuto dal clima positivo di Wall Street, dove le borse hanno chiuso in rialzo grazie all'indice dei prezzi PCE statunitense salito solo dello 0,1% su base mensile.",
+    "perSymbol": {
+      "BTC": "In rialzo dell'1,75% a 44.991 euro. Il movimento si inserisce in un contesto di forte attenzione sui mercati crypto e previsioni di crescita per il settore nel prossimo anno, senza notizie di singole scosse odierne.",
+      "SWDA": "In rialzo dello 0,41% a 131,75 euro. Listino sostenuto dal clima positivo di Wall Street, dove le borse hanno chiuso in rialzo grazie all'indice dei prezzi PCE statunitense salito solo dello 0,1% su base mensile.",
+      "CSPX": "In rialzo dello 0,43% a 745,74 euro. L'S&P 500 beneficia della chiusura in positivo di Wall Street trainata dal rallentamento della crescita dell'indice PCE, la più contenuta degli ultimi quattro mesi.",
+      "CNDX": "In calo dello 0,48% a 1482,5 euro. Il Nasdaq 100 registra una seduta contrastata rispetto al resto di Wall Street, muovendosi in controtendenza nonostante i dati macro favorevoli sull'inflazione PCE."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1078,
+    "assigned": 259,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
