@@ -1,0 +1,606 @@
+{
+  "editionId": "2026-12-24-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-24",
+  "dateLong": "Giovedì 24 dicembre",
+  "dateShort": "gio 24 dic",
+  "generatedAt": "2026-12-24T21:29:45.308Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 6.2,
+    "feels": 3.8,
+    "min": -0.1,
+    "max": 6.2,
+    "rain": 0,
+    "icon": "🌦️",
+    "label": "pioviggine"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 45276,
+        "change": 3.1418974195950913,
+        "currency": "EUR",
+        "spark": "M2.0,2.0 L6.6,20.4 L11.1,26.0 L15.7,17.8 L20.3,15.9 L24.9,16.1 L29.4,8.8 L34.0,16.0 L38.6,16.1 L43.1,14.4 L47.7,14.6 L52.3,18.7 L56.9,22.4 L61.4,22.1 L66.0,20.8 L70.6,17.9 L75.1,14.6 L79.7,16.3 L84.3,20.0 L88.9,12.6 L93.4,14.8 L98.0,11.1"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.75,
+        "change": 0.41,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-24"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 745.74,
+        "change": 0.43,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-24"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.5,
+        "change": -0.48,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-24"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "10:10",
+        "event": "Sci alpino: Coppa del Mondo, slalom a Madonna di Campiglio",
+        "league": "prima manche",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "GP Austria: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "bba14b83",
+    "title": "Bonus asilo nido 2026: domanda entro il 31 dicembre, importi e documenti",
+    "url": "https://www.scuolainforma.news/bonus-asilo-nido-2026-domanda-entro-il-31-dicembre-importi-e-documenti/",
+    "source": "scuolainforma",
+    "time": "2026-12-24T07:42:00.000Z",
+    "summary": "È fissata al 31 dicembre la scadenza per presentare la domanda INPS per il bonus asilo nido 2026, con importi fino a 3.600 euro.",
+    "why": "Scadenza imminente per ottenere il contributo economico. Verifica i requisiti e invia la domanda all'INPS.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Scade il 31 dicembre la domanda per il bonus asilo nido 2026, con importi fino a 3.600 euro.",
+    "Aperta la piattaforma Flowais di AISCAT per la gestione centralizzata dei rimborsi autostradali.",
+    "Pescato al largo di Pizzo un esemplare di pesce balestra maculato, specie tropicale mai vista prima nel Mediterraneo.",
+    "Dal 28 al 31 dicembre il Museo d'arte contemporanea di Lissone offre visite e laboratori gratuiti.",
+    "Analisi dei flussi degli ETF crypto nel 2026 con il dominio di XRP e SOL tra le altcoin."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Brianza, festa al museo: visite guidate e laboratori senza costi aggiuntivi",
+          "url": "https://www.monzatoday.it/attualita/mac-lissone-porte-aperte-visite-laboratori.html",
+          "source": "MonzaToday",
+          "time": "2026-12-24T03:56:00.000Z",
+          "summary": "Dal 28 al 31 dicembre il Museo d'arte contemporanea di Lissone aderisce all'iniziativa nazionale per visite e laboratori gratuiti.",
+          "why": "Opportunità culturale gratuita a Lissone. Verifica gli orari e prenota la visita."
+        },
+        {
+          "title": "Natale Lissonese",
+          "url": "https://www.mbnews.it/evento/natale-lissonese-programma/",
+          "source": "MBNews",
+          "time": "2026-12-23T16:00:00.000Z",
+          "summary": "Un ricco calendario di eventi natalizi anima le strade e le piazze del centro cittadino di Lissone fino all'Epifania.",
+          "why": "Aggiornamento sugli eventi in corso a Lissone per le festività."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Il Comune ha lanciato il sito Monza conta",
+          "url": "https://www.mbnews.it/2026/12/il-comune-ha-lanciato-il-sito-monza-conta/",
+          "source": "MBNews",
+          "time": "2026-12-24T03:01:00.000Z",
+          "summary": "Il Comune di Monza ha lanciato il sito Monza conta per consultare dati e descrizioni dei progetti realizzati dalla giunta.",
+          "why": "Permette di monitorare direttamente i progetti e i lavori pubblici della giunta a Monza."
+        },
+        {
+          "title": "Nuova vita per la palestra della scuola: lavori per oltre 1,2 milioni di euro",
+          "url": "https://www.monzatoday.it/attualita/monza-riapre-palestra-scuola-da-vinci-triante-lavori.html",
+          "source": "MonzaToday",
+          "time": "2026-12-24T02:58:00.000Z",
+          "summary": "Conclusi a Monza i lavori di riqualificazione per oltre 1,2 milioni di euro della palestra della scuola di via Monte Amiata a Triante.",
+          "why": "Interesse sui servizi scolastici e sportivi nel quartiere Triante a Monza."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "L’arte bianca e del cioccolato tra prezzi alti e famiglie fluide",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/larte-bianca-e-del-cioccolato-7e929409",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-24T06:12:43.000Z"
+        },
+        {
+          "title": "A Monza arrivano le fioriere pet friendly (e sono anche opere d'arte)",
+          "url": "https://www.monzatoday.it/social/monza-fioriere-pet-friendly.html",
+          "source": "MonzaToday",
+          "time": "2026-12-24T05:03:00.000Z"
+        },
+        {
+          "title": "Feste tra arte e cultura in Brianza: i musei aperti da Santo Stefano all'Epifania",
+          "url": "https://www.monzatoday.it/eventi/musei-aperti-natale-capodanno-epifania-monza-brianza-vimercate.html",
+          "source": "MonzaToday",
+          "time": "2026-12-24T00:43:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Bonus asilo nido 2026: domanda entro il 31 dicembre, importi e documenti",
+          "url": "https://www.scuolainforma.news/bonus-asilo-nido-2026-domanda-entro-il-31-dicembre-importi-e-documenti/",
+          "source": "scuolainforma",
+          "time": "2026-12-24T07:42:00.000Z",
+          "summary": "È fissata al 31 dicembre la scadenza per presentare la domanda INPS per il bonus asilo nido 2026, con importi fino a 3.600 euro.",
+          "why": "Scadenza imminente per ottenere il contributo economico. Verifica i requisiti e invia la domanda all'INPS."
+        },
+        {
+          "title": "Bonus in scadenza il 31 dicembre: cosa fare per non perdere le agevolazioni",
+          "url": "https://www.msn.com/it-it/notizie/other/bonus-in-scadenza-il-31-dicembre-cosa-fare-per-non-perdere-le-agevolazioni/ar-AA2kbXdq",
+          "source": "LaPresse Italy",
+          "time": "2026-12-23T01:56:00.000Z",
+          "summary": "Diverse agevolazioni e bonus nazionali e locali arrivano alla scadenza del 31 dicembre.",
+          "why": "Promemoria sulle scadenze fiscali e di bilancio di fine anno da non perdere."
+        },
+        {
+          "title": "ISEE 2027: i documenti da preparare prima di gennaio",
+          "url": "https://www.msn.com/it-it/notizie/other/isee-2027-i-documenti-da-preparare-prima-di-gennaio/ar-AA2k7vyy",
+          "source": "LaPresse",
+          "time": "2026-12-22T03:31:00.000Z",
+          "summary": "Mancano pochi giorni alla scadenza dell'ISEE e occorre preparare la documentazione necessaria prima di gennaio.",
+          "why": "Adempimento fiscale necessario per accedere ai bonus futuri. Prepara i documenti richiesti."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Congedo parentale, nel 2025 crescono i padri: i dati INPS",
+          "url": "https://www.lsdi.it/9195/congedo-parentale-nel-2025-crescono-i-padri-i-dati-inps/",
+          "source": "LSDI Libert&#224; di Stampa - Diritto all'Informazione",
+          "time": "2026-12-24T03:36:00.000Z"
+        },
+        {
+          "title": "Dichiarazione dei redditi 2027, dai modelli alle scadenze: tutte le novità",
+          "url": "https://tg24.sky.it/economia/2026/12/24/dichiarazione-redditi-2027-modelli-scadenze-novita",
+          "source": "Sky TG24",
+          "time": "2026-12-23T22:30:00.000Z"
+        },
+        {
+          "title": "Congedo parentale e bonus nido: i nuovi dati INPS",
+          "url": "https://www.cemform.it/notizie/congedo-parentale-e-bonus-nido-i-nuovi-dati-inps",
+          "source": "cemform.it",
+          "time": "2026-12-23T22:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "AISCAT: nasce Flowais, piattaforma unica rimborsi",
+          "url": "https://www.motorionline.com/aiscat-nasce-flowais-piattaforma-unica-rimborsi/",
+          "source": "Motorionline",
+          "time": "2026-12-21T03:17:00.000Z",
+          "summary": "Nasce Flowais, la nuova piattaforma unica di AISCAT e concessionarie autostradali per semplificare le informazioni e i rimborsi.",
+          "why": "Utile per la gestione dei pedaggi e dei rimborsi autostradali. Visita il portale dedicato."
+        },
+        {
+          "title": "Autostrade: da gennaio un portale unico per le richieste di rimborso",
+          "url": "https://www.metropolitano.it/autostrade-da-gennaio-un-portale-unico-per-le-richieste-di-rimborso/",
+          "source": "Metropolitano.it",
+          "time": "2026-12-21T01:19:00.000Z",
+          "summary": "Da gennaio sarà attivo il portale unico Flowais dedicato a cittadini e imprese per le richieste di rimborso autostradale.",
+          "why": "Novità operativa per chi viaggia in autostrada. Prepara la registrazione al nuovo portale."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-24T13:30:31.000Z"
+        },
+        {
+          "title": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-apre-in-lieve-aumento-londra-03_227c186f-e1b8-41f7-8600-0855690ea2ad.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-24T08:12:08.000Z"
+        },
+        {
+          "title": "Calderone: \"Lavoro, salari e sicurezza: così modernizziamo il mercato italiano\"",
+          "url": "https://finanza.repubblica.it/News/2026/12/24/calderone_lavoro_salari_e_sicurezza_cosi_modernizziamo_il_mercato_italiano_-35/",
+          "source": "Economia e Finanza - Repubblica.it",
+          "time": "2026-12-24T02:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Un pesce dei mari tropicali, mai visto prima nel Mediterraneo, pescato al largo di Pizzo",
+          "url": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/territorio-e-ambiente/2026/12/24/un-pesce-dei-mari-tropicali-mai-visto-prima-nel-mediterraneo-pescato-al-largo-di-pizzo",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-24T17:16:18.000Z",
+          "summary": "Un esemplare di pesce balestra maculato, specie tropicale mai vista prima nel Mediterraneo, è stato pescato al largo di Pizzo.",
+          "why": "Notizia di cronaca locale e marina riguardante le acque di Pizzo."
+        },
+        {
+          "title": "Guardia medica a Natale nel Vibonese, solo dodici sedi garantite al 100% (ELENCO)",
+          "url": "https://www.zoom24.it/news/346772377094/guardia-medica-a-natale-nel-vibonese-solo-dodici-sedi-garantite-al-100-elenco",
+          "source": "Zoom24",
+          "time": "2026-12-24T20:21:00.000Z",
+          "summary": "Nel Vibonese la guardia medica a Natale garantisce il servizio al 100% in sole dodici sedi su trentotto.",
+          "why": "Informazione essenziale sui servizi sanitari attivi nel territorio di origine."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Natale al ristorante per 5,7 milioni di italiani:",
+          "url": "https://www.corrieredellacalabria.it/2026/12/24/natale-2026-pranzo-ristorante-italiani-spesa/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-24T21:15:00.000Z"
+        },
+        {
+          "title": "Sulle tracce di Babbo Natale",
+          "url": "https://www.corrieredellacalabria.it/2026/12/24/babbo-natale-norad-viaggio-slitta-tempo-reale/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-24T20:00:00.000Z"
+        },
+        {
+          "title": "Preserre vibonesi, la mappa del sangue: così la faida tra clan ha riscritto i confini del potere (NOMI)",
+          "url": "https://www.zoom24.it/news/415491853830/preserre-vibonesi-la-mappa-del-sangue-cos-la-faida-tra-clan-ha-riscritto-i-confini-del-potere-nomi",
+          "source": "Zoom24",
+          "time": "2026-12-24T19:51:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Le vacanze di Natale sono il momento perfetto per recuperare queste 15 serie TV",
+          "url": "https://movieplayer.it/articoli/15-serie-tv-da-recuperare-perfette-vacanze-natalizie_38376/",
+          "source": "Movieplayer",
+          "time": "2026-12-24T18:30:06.000Z",
+          "summary": "Quindici consigli tra novità in streaming e nuove stagioni da recuperare durante le vacanze di Natale.",
+          "why": "Idee e spunti per la visione di serie TV durante il periodo di pausa."
+        },
+        {
+          "title": "Emily in Paris, non è ancora finita? Le star della serie Netflix accendono le speranze dei fan",
+          "url": "https://www.bestmovie.it/news/emily-in-paris-non-e-ancora-finita-le-star-della-serie-netflix-accendono-le-speranze-dei-fan/985375/",
+          "source": "Bestmovie",
+          "time": "2026-12-24T18:08:21.000Z",
+          "summary": "Le star di Emily in Paris alimentano le speranze dei fan sul possibile proseguimento della serie dopo la stagione finale.",
+          "why": "Aggiornamento sul futuro della serie TV Netflix."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Una poltrona per due, Jamie Lee Curtis doveva fingersi austriaca: perché sul treno diventò svedese",
+          "url": "https://www.badtaste.it/articoli/una-poltrona-per-due-jamie-lee-curtis-doveva-fingersi-austriaca-perche-sul-treno-divento-svedese",
+          "source": "BadTaste",
+          "time": "2026-12-24T20:00:50.000Z"
+        },
+        {
+          "title": "Una poltrona per due, che fine hanno fatto gli attori? C’è chi ha vinto l’Oscar e chi ha lasciato il cinema",
+          "url": "https://www.badtaste.it/articoli/una-poltrona-per-due-che-fine-hanno-fatto-gli-attori-ce-chi-ha-vinto-loscar-e-chi-ha-lasciato-il-cinema",
+          "source": "BadTaste",
+          "time": "2026-12-24T20:00:18.000Z"
+        },
+        {
+          "title": "Una poltrona per due, il Natale di Louis finisce malissimo: la scena del salmone è indimenticabile",
+          "url": "https://www.badtaste.it/articoli/una-poltrona-per-due-il-natale-di-louis-finisce-malissimo-la-scena-del-salmone-e-indimenticabile",
+          "source": "BadTaste",
+          "time": "2026-12-24T19:45:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Cristiano Ronaldo vince Supercoppa saudita e vola a quota 37 trofei",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/calcio-cristiano-ronaldo-vince-supercoppa-saudita-e-vola-a-quota-37-trofei_48683512-ff36-45a5-b935-e218ac9f4620.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-24T11:33:19.000Z",
+          "summary": "Cristiano Ronaldo vince la Supercoppa saudita e sale a quota 37 trofei in carriera, arrivando a otto marcature dal millesimo centro.",
+          "why": "Aggiornamento sui trofei e gol di un giocatore di primo piano."
+        },
+        {
+          "title": "L'Inter vuole Varela per giugno, il Napoli a gennaio: chi è la favorita e le condizioni del Monza",
+          "url": "https://www.msn.com/it-it/notizie/other/linter-vuole-varela-per-giugno-il-napoli-a-gennaio-chi-%C3%A8-la-favorita-e-le-condizioni-del-monza/ar-AA2kgMld",
+          "source": "Calciomercato.com",
+          "time": "2026-12-24T03:33:18.000Z",
+          "summary": "L'Inter punta Varela per giugno mentre il Napoli lo segue per gennaio. Il Monza valuta le condizioni per la cessione del proprio attaccante.",
+          "why": "Notizie di mercato sulle trattative di Serie A."
+        },
+        {
+          "title": "Calcio: Lotito 'blocco mercato da commissione non ha presupposto giuridico'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/calcio-lotito-blocco-mercato-da-commissione-non-ha-presupposto-giuridico_0b950ec6-a48c-4952-abb1-36048f3cdf97.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-23T16:10:19.000Z",
+          "summary": "Il presidente della Lazio Claudio Lotito commenta la questione del blocco mercato della commissione, definendolo privo di presupposto giuridico.",
+          "why": "Dichiarazioni ufficiali di un presidente di Serie A."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Torna album 'Calciatrici', per terzo anno Panini dedica collezione al calcio femminile",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/torna-album-calciatrici-per-terzo-anno-panini-dedica-collezione-al-calcio_faf1876a-8b5c-4fb4-8aba-efd0e2a519eb.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-24T13:38:55.000Z"
+        },
+        {
+          "title": "Reggina, campionato al giro di boa: vietato sbagliare",
+          "url": "https://www.ntacalabria.it/sport-calabrese/calcio/reggina-campionato-al-giro-di-boa-vietato-sbagliare.html",
+          "source": "Nt&#224; Calabria",
+          "time": "2026-12-24T02:48:00.000Z"
+        },
+        {
+          "title": "Dove può andare Varela, le condizioni del Monza per la cessione: Inter e Napoli favorite nella corsa al bomber portoghese, l'opzione del Benfica",
+          "url": "https://www.goal.com/it/notizie/dove-puo-andare-varela-le-condizioni-del-monza-per-la-cessione-inter-e-napoli-favorite-nella-corsa-al-bomber-portoghese-l-opzione-del-benfica/blt313ec03c966839c5",
+          "source": "GOAL",
+          "time": "2026-12-24T00:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
+          "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T17:30:03.000Z",
+          "summary": "Secondo l'analista Bernie Collins, i rivali della Red Bull si sono mossi abilmente a livello politico per assicurarsi extra aggiornamenti ai motori nel 2026.",
+          "why": "Analisi tecnica e politica sulla F1 2026."
+        },
+        {
+          "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first",
+          "url": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T16:00:02.000Z",
+          "summary": "Karun Chandhok ha rivisto le sue classifiche piloti per il 2026, posizionando Max Verstappen al primo posto dopo una riflessione approfondita.",
+          "why": "Aggiornamenti sulle valutazioni dei piloti di F1."
+        },
+        {
+          "title": "Why Haas's seventh place tells only half the story of its 2026 season",
+          "url": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T13:00:03.000Z",
+          "summary": "Il settimo posto finale della Haas nella stagione 2026 di Formula 1 racconta solo in parte un'annata ricca di significati, suggellata dal piazzamento di Oliver Bearman ad Abu Dhabi.",
+          "why": "Resoconto ufficiale della stagione di un team di F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T18:00:03.000Z"
+        },
+        {
+          "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T17:11:07.000Z"
+        },
+        {
+          "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
+          "url": "https://www.motorsport.com/motogp/news/motogp-all-teams-agree-transfer-window-ezpeleta/10884762/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T15:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "The year in data: 5 charts that show how crypto changed in 2026",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+          "source": "The Block",
+          "time": "2026-12-24T20:01:02.000Z",
+          "summary": "Un'analisi dettagliata traccia i principali cambiamenti delle criptovalute nel 2026, tra deflussi dagli ETF e stabilità delle stablecoin.",
+          "why": "Panoramica sull'andamento macro del mercato crypto e degli ETF."
+        },
+        {
+          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+          "source": "The Block",
+          "time": "2026-12-24T17:01:02.000Z",
+          "summary": "Nel 2026 gli ETF sulle altcoin vedono il dominio di XRP e SOL, con l'emergere di nuovi contendenti come ZEC e HYPE.",
+          "why": "Monitoraggio specifico dei flussi sugli ETF delle principali altcoin."
+        },
+        {
+          "title": "S&P 500 e titoli chip in calo dopo l’annuncio di Trump sulla legge export",
+          "url": "https://it.investing.com/news/stock-market-news/sp-500-e-titoli-chip-in-calo-dopo-lannuncio-di-trump-sulla-legge-export-3698900",
+          "source": "Investing.com Italia",
+          "time": "2026-12-24T18:05:13.000Z",
+          "summary": "S&P 500 e titoli dei semiconduttori in calo dopo l'annuncio di Trump sulle nuove leggi per l'export.",
+          "why": "Impatto diretto sui mercati azionari internazionali e sui titoli tech."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "One Token Is a Third of Tokenized Commodities",
+          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+          "source": "The Block",
+          "time": "2026-12-24T17:00:00.000Z"
+        },
+        {
+          "title": "Il titolo di Anthropic supera i 2.000 miliardi di dollari grazie agli agenti AI",
+          "url": "https://it.investing.com/news/stock-market-news/il-titolo-di-anthropic-supera-i-2000-miliardi-di-dollari-grazie-agli-agenti-ai-3698876",
+          "source": "Investing.com Italia",
+          "time": "2026-12-24T16:32:59.000Z"
+        },
+        {
+          "title": "Moderna e Recordati annunciano risultati positivi per un raro disturbo metabolico",
+          "url": "https://it.investing.com/news/assorted/moderna-e-recordati-annunciano-risultati-positivi-per-un-raro-disturbo-metabolico-432SI-3698870",
+          "source": "Investing.com Italia",
+          "time": "2026-12-24T16:09:01.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in rialzo del 3,14% nelle 24h, sostenuto dal bilancio annuale positivo del settore crypto, tra flussi record sugli ETF altcoin, adozione istituzionale e maturazione normativa in Asia.",
+    "etf": "MSCI World in rialzo dello 0,41% in seduta, trainato dalla tenuta dei mercati azionari globali nonostante le tensioni geopolitiche e commerciali e le notizie sul fronte farmaceutico e tecnologico.",
+    "perSymbol": {
+      "BTC": "Bitcoin in rialzo del 3,14% nelle 24h, sostenuto dal bilancio annuale positivo del settore crypto, tra flussi record sugli ETF altcoin, adozione istituzionale e maturazione normativa in Asia.",
+      "SWDA": "MSCI World in rialzo dello 0,41% in seduta, trainato dalla tenuta dei mercati azionari globali nonostante le tensioni geopolitiche e commerciali e le notizie sul fronte farmaceutico e tecnologico.",
+      "CSPX": "S&P 500 in rialzo dello 0,43% in seduta, in controtendenza rispetto ai titoli dei semiconduttori penalizzati dall'annuncio di Trump sulla legge export.",
+      "CNDX": "Nasdaq 100 in calo dello 0,48% in seduta, condizionato dal ribasso dei titoli dei chip in seguito all'annuncio di Trump sulla nuova legge export."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1024,
+    "assigned": 245,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
