@@ -1,0 +1,621 @@
+{
+  "editionId": "2026-12-25-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-25",
+  "dateLong": "Venerdì 25 dicembre",
+  "dateShort": "ven 25 dic",
+  "generatedAt": "2026-12-25T21:34:53.632Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 3.5,
+    "feels": 0.7,
+    "min": -0.6,
+    "max": 11.2,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 46400,
+        "change": 2.5221817187842674,
+        "currency": "EUR",
+        "spark": "M2.0,18.4 L6.6,26.0 L11.1,14.8 L15.7,12.2 L20.3,12.5 L24.9,2.6 L29.4,12.3 L34.0,12.5 L38.6,10.2 L43.1,10.4 L47.7,16.0 L52.3,21.1 L56.9,20.7 L61.4,18.9 L66.0,15.0 L70.6,10.5 L75.1,12.7 L79.7,17.8 L84.3,7.7 L88.9,10.7 L93.4,3.9 L98.0,2.0"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.75,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 745.74,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.5,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "11:30",
+        "event": "Campionato Argentino River Plate-Rosario Central",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:00",
+        "event": "New York Knicks – San Antonio Spurs",
+        "league": "",
+        "channel": "Sky Sport Uno e Sky Sport Basket",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Boston Celtics – Miami Heat",
+        "league": "NBA",
+        "channel": "Sky Sport Uno e Sky Sport Basket",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "23:00",
+        "event": "Los Angeles Lakers – Philadelphia 76ers",
+        "league": "",
+        "channel": "Sky Sport Uno e Sky Sport Basket",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "GP Ungheria: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "07:00",
+        "event": "GP Monaco: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Rally Dreamer",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "ea04a118",
+    "title": "Asilo nido gratis: come funziona il contributo e quali famiglie possono beneficiarne",
+    "url": "https://www.webnews.it/asilo-nido-gratis-come-funziona-il-contributo-e-quali-famiglie-possono-beneficiarne/",
+    "source": "Webnews",
+    "time": "2026-12-25T08:59:00.000Z",
+    "summary": "Il contributo Nidi Gratis Plus in Lombardia copre la quota di retta rimasta dopo il bonus INPS.",
+    "why": "Permette di risparmiare sulle rette degli asili nido. Verifica requisiti, soglie e scadenze per presentare domanda.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Il contributo Nidi Gratis Plus in Lombardia copre la retta residua dopo il bonus INPS.",
+    "Gli ETF spot su Bitcoin negli Stati Uniti registrano 282 milioni di dollari di afflussi.",
+    "A Monza spuntano cappotti sugli alberi e arrivano fioriere artistiche pet friendly.",
+    "A Lissone il MAC definisce il calendario delle aperture straordinarie per le feste.",
+    "A Vibo Valentia è fissato per domenica 27 dicembre il voto per il nuovo presidente."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Natale Lissonese 2026",
+          "url": "https://www.comune.lissone.mb.it/novita/natale-lissonese-2026/",
+          "source": "Comune di Lissone",
+          "time": "2026-12-23T07:58:06.000Z",
+          "summary": "Programma degli eventi del Natale 2026 a Lissone tra concerti, mercatini, spettacoli e presepi.",
+          "why": "Aggiorna sugli eventi cittadini delle festività. Controlla il calendario per scegliere le iniziative a cui partecipare."
+        },
+        {
+          "title": "Il MAC durante le feste: scopri le giornate di apertura",
+          "url": "https://www.comune.lissone.mb.it/novita/il-mac-durante-le-feste-scopri-le-giornate-di-apertura-2026-2027/",
+          "source": "Comune di Lissone",
+          "time": "2026-12-21T12:09:24.000Z",
+          "summary": "Il MAC – Museo d'Arte Contemporanea comunica le giornate di apertura e chiusura durante le festività natalizie.",
+          "why": "Utile per pianificare una visita al museo nei giorni di festa senza rischiare di trovare chiuso."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Artistica: Gal Lissone brilla ai nazionali Gold e nel ranking della federazione",
+          "url": "https://www.msn.com/it-it/notizie/other/artistica-gal-lissone-brilla-ai-nazionali-gold-e-nel-ranking-della-federazione/ar-AA2kgGIF",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-24T07:30:00.000Z"
+        },
+        {
+          "title": "Cosa fare quando il medico termina l’attività",
+          "url": "https://www.comune.lissone.mb.it/novita/cosa-fare-quando-il-medico-termina-lattivita/",
+          "source": "Comune di Lissone",
+          "time": "2026-12-17T13:12:05.000Z"
+        },
+        {
+          "title": "Giornalino Fili Bianchi",
+          "url": "https://www.comune.lissone.mb.it/novita/giornalino-fili-bianchi-centro-ricreativo-anziani-colori-della-vita/",
+          "source": "Comune di Lissone",
+          "time": "2026-12-16T12:08:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Che cosa ci fanno quei cappotti appesi sugli alberi in giro per la città",
+          "url": "https://www.monzatoday.it/attualita/cappotto-sospeso-appeso-monza-salvagente.html",
+          "source": "MonzaToday",
+          "time": "2026-12-25T09:23:00.000Z",
+          "summary": "Sugli alberi di piazza Carrobiolo a Monza sono apparsi cappotti appesi per iniziativa nel centro storico.",
+          "why": "Racconta un'iniziativa di solidarietà e cittadinanza attiva nel centro di Monza."
+        },
+        {
+          "title": "A Monza arrivano le fioriere pet friendly (e sono anche opere d'arte)",
+          "url": "https://www.monzatoday.it/social/monza-fioriere-pet-friendly.html",
+          "source": "MonzaToday",
+          "time": "2026-12-24T05:03:00.000Z",
+          "summary": "In centro a Monza arrivano nuove fioriere pet friendly concepite come opere d'arte.",
+          "why": "Segnala una novità di arredo urbano e le regole per l'accesso con animali nelle aree interessate."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Matteo Trapasso, chi è il monzese che a Milano sforna di tutto in meno di 9 metri quadrati: \"Non so se anche a Monza avrebbe funzionato\"",
+          "url": "https://www.monzatoday.it/attualita/trama-micro-panificio-matteo-trapasso.html",
+          "source": "MonzaToday",
+          "time": "2026-12-23T22:50:00.000Z"
+        },
+        {
+          "title": "Monza, chi per il dopo Varela? Occhi in Premier League",
+          "url": "https://www.fantamaster.it/sostituto-varela-monza-calciomercato-ultime-notizie-2026-2027/",
+          "source": "FantaMaster",
+          "time": "2026-12-23T09:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Asilo nido gratis: come funziona il contributo e quali famiglie possono beneficiarne",
+          "url": "https://www.webnews.it/asilo-nido-gratis-come-funziona-il-contributo-e-quali-famiglie-possono-beneficiarne/",
+          "source": "Webnews",
+          "time": "2026-12-25T08:59:00.000Z",
+          "summary": "Il contributo Nidi Gratis Plus in Lombardia copre la quota di retta rimasta dopo il bonus INPS.",
+          "why": "Permette di risparmiare sulle rette degli asili nido. Verifica requisiti, soglie e scadenze per presentare domanda."
+        },
+        {
+          "title": "Bonus nido entro il 31 dicembre: gli aiuti alle famiglie ancora aperti",
+          "url": "https://www.quotidianodiragusa.it/2026/12/25/economia/bonus-famiglie-2026-nido-nuovi-nati/",
+          "source": "Quotidiano di Ragusa",
+          "time": "2026-12-25T02:19:00.000Z",
+          "summary": "Il bonus nido per il 2026 prevede importi legati all'Isee e scadenze specifiche gestite da Inps.",
+          "why": "Fondamentale per ottenere il supporto economico statale per i figli. Verifica le scadenze e i canali Inps."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dichiarazione dei redditi 2027, dai modelli alle scadenze: tutte le novità",
+          "url": "https://tg24.sky.it/economia/2026/12/24/dichiarazione-redditi-2027-modelli-scadenze-novita",
+          "source": "Sky TG24",
+          "time": "2026-12-23T22:30:00.000Z"
+        },
+        {
+          "title": "Congedo parentale e bonus nido: i nuovi dati INPS",
+          "url": "https://www.cemform.it/notizie/congedo-parentale-e-bonus-nido-i-nuovi-dati-inps",
+          "source": "cemform.it",
+          "time": "2026-12-23T22:24:00.000Z"
+        },
+        {
+          "title": "Famiglia, Inps: crescono del 21% i padri che utilizzano il congedo parentale, 683 mila i lavoratori che assistono familiari con disabilità",
+          "url": "https://www.ildiariodellavoro.it/famiglia-inps-crescono-del-21-i-padri-che-utilizzano-il-congedo-parentale-683-mila-i-lavoratori-che-assistono-familiari-con-disabilita/",
+          "source": "Il Diario del Lavoro",
+          "time": "2026-12-23T05:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "In Abruzzo le imprese cercano personale. Perché tante donne restano fuori dal mercato del lavoro?",
+          "url": "https://www.abruzzonews.eu/in-abruzzo-le-imprese-cercano-personale-perche-tante-donne-restano-fuori-dal-mercato-del-lavoro-699517.html",
+          "source": "Abruzzo News",
+          "time": "2026-12-25T01:53:00.000Z",
+          "summary": "Calabria e Abruzzo guidano il Mezzogiorno per fabbisogno di personale in rapporto agli occupati. In Abruzzo quasi otto posizioni su dieci riguardano il ricambio del personale. Quante si apriranno alle ...",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "PAT * «LA BUSSOLA DEL LAVORO, IL 41° RAPPORTO SULL’OCCUPAZIONE»",
+          "url": "https://www.agenziagiornalisticaopinione.it/lancio-dagenzia-tn-aa/pat-la-bussola-del-lavoro-il-41-rapporto-sulloccupazione/",
+          "source": "Agenzia giornalistica Opinione",
+          "time": "2026-12-23T08:35:00.000Z"
+        },
+        {
+          "title": "Senegal: in Italia 113.758 residenti regolari, in aumento del 9,6 per cento in un anno",
+          "url": "https://www.agenzianova.com/news/senegal-in-italia-113-758-residenti-regolari-in-aumento-del-96-per-cento-in-un-anno/",
+          "source": "Agenzia Nova",
+          "time": "2026-12-23T04:29:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Provincia di Vibo, domenica 27 dicembre il voto per il nuovo presidente: è sfida a tre",
+          "url": "https://www.zoom24.it/news/132024012294/provincia-di-vibo-domenica-27-dicembre-il-voto-per-il-nuovo-presidente-sfida-a-tre",
+          "source": "Zoom24",
+          "time": "2026-12-25T20:21:00.000Z",
+          "summary": "Domenica 27 dicembre 2026 si vota nella sede di via Cesare Pavese per il rinnovo della presidenza della Provincia di Vibo.",
+          "why": "Segnala il rinnovo dei vertici istituzionali locali nel Vibonese."
+        },
+        {
+          "title": "Sanità vibonese: solo dodici sedi di Guardia medica garantite al 100% (ELENCO)",
+          "url": "https://www.zoom24.it/news/509981134342/sanit-vibonese-solo-dodici-sedi-di-guardia-medica-garantite-al-100-elenco",
+          "source": "Zoom24",
+          "time": "2026-12-25T19:58:00.000Z",
+          "summary": "Nel Vibonese solo dodici postazioni su trentotto garantiscono al 100% il servizio di Guardia medica.",
+          "why": "Rilevante per la salute pubblica sul territorio. Verifica quali sedi sono pienamente operative in caso di necessità."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Finlandia, un aereo militare russo sospettato di aver violato lo spazio aereo",
+          "url": "https://www.corrieredellacalabria.it/2026/12/25/finlandia-un-aereo-militare-russo-sospettato-di-aver-violato-lo-spazio-aereo/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-25T21:03:09.000Z"
+        },
+        {
+          "title": "Emergenza sanitaria in Calabria: influenze e polmoniti, aumentano i ricoveri in terapia intensiva",
+          "url": "https://www.zoom24.it/news/63304535558/emergenza-sanitaria-in-calabria-influenze-e-polmoniti-aumentano-i-ricoveri-in-terapia-intensiva",
+          "source": "Zoom24",
+          "time": "2026-12-25T20:25:00.000Z"
+        },
+        {
+          "title": "Natale imbiancato in Sila, fiocchi di neve intensi tra Lorica e Camigliatello – VIDEO",
+          "url": "https://www.corrieredellacalabria.it/2026/12/25/natale-imbiancato-in-sila-fiocchi-di-neve-intensi-tra-lorica-e-camigliatello-video/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-25T19:29:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "“Bridgerton”, la quinta stagione, a maggio su Netflix",
+          "url": "https://www.sorrisi.com/tv/news-e-anticipazioni/bridgerton-francesca-e-michaela-protagoniste-della-quinta-stagione/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-25T17:13:24.000Z",
+          "summary": "Netflix conferma l'uscita della quinta stagione di Bridgerton per il mese di maggio con Hannah Dodd protagonista.",
+          "why": "Utile per gli appassionati di serie TV che seguono la piattaforma per programmare la visione."
+        },
+        {
+          "title": "“Last Christmas” dei Wham! fa il record: per la terza volta canzone di Natale n.1 nel Regno Unito",
+          "url": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/last_christmas_dei_wham_batte_il_record_per_la_terza_volta_numero_uno_a_natale_nel_regno_unito-425825767/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-25T16:40:35.000Z",
+          "summary": "Last Christmas dei Wham! stabilisce il record diventando per la terza volta la canzone di Natale numero uno nel Regno Unito.",
+          "why": "Notizia di costume e musicale legata alle classifiche natalizie internazionali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La cena di Natale, come finisce il film con Riccardo Scamarcio: cosa accade dopo la Vigilia",
+          "url": "https://www.badtaste.it/articoli/la-cena-di-natale-come-finisce-il-film-con-riccardo-scamarcio-cosa-accade-dopo-la-vigilia",
+          "source": "BadTaste",
+          "time": "2026-12-25T20:00:50.000Z"
+        },
+        {
+          "title": "La cena di Natale, dove è stato girato il film con Riccardo Scamarcio: la Puglia sembra una cartolina da sogno a dicembre",
+          "url": "https://www.badtaste.it/articoli/la-cena-di-natale-dove-e-girato-il-film-con-riccardo-scamarcio-la-puglia-sembra-una-cartolina-da-sogno-a-dicembre",
+          "source": "BadTaste",
+          "time": "2026-12-25T19:30:45.000Z"
+        },
+        {
+          "title": "Streaming gratis e legale in Italia: la guida alle piattaforme per film e serie tv senza abbonamento",
+          "url": "https://www.tvblog.it/post/streaming-gratis-e-legale-in-italia-la-guida-alle-piattaforme-per-film-e-serie-tv-senza-abbonamento",
+          "source": "TvBlog",
+          "time": "2026-12-25T19:00:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Monza, la rivincita di Juric e Varela come ‘regalo’ di Natale | CM",
+          "url": "https://www.calciomercato.it/2026/12/25/monza-la-rivincita-di-juric-e-varela-come-regalo-di-natale-cm/",
+          "source": "Calciomercato.it",
+          "time": "2026-12-25T12:38:00.000Z",
+          "summary": "Il Monza vola sotto la guida di Ivan Juric, tecnico che sta riscattando le ultime delusioni e spera nella permanenza di Varela.",
+          "why": "Notizia ufficiale sulla situazione tecnica del Monza."
+        },
+        {
+          "title": "Saverio Spanò: pausa dalla Reggina per dare priorità alla scuola",
+          "url": "https://www.ntacalabria.it/sport-calabrese/calcio/saverio-spano-pausa-dalla-reggina-per-dare-priorita-alla-scuola.html",
+          "source": "Nt&#224; Calabria",
+          "time": "2026-12-25T13:30:00.000Z",
+          "summary": "Saverio Spanò decide di prendersi una pausa dalla Reggina 1914 per dare priorità alla scuola, approdando alla Polisportiva Melitese.",
+          "why": "Aggiornamento ufficiale di mercato e rosa della Reggina."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Inter, Marotta: 'Non possiamo subire così tanti gol'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/calcio-marotta-sul-rinnovo-di-calhanoglu-vogliamo-proseguire-con-lui_4ba018b2-2b71-42b9-b917-1d0b1e656fa6.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-25T17:09:03.000Z"
+        },
+        {
+          "title": "'Stessa Fermata', auguri di Natale della Serie B Femminile diventano un cortometraggio",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/stessa-fermata-auguri-di-natale-della-serie-b-femminile-diventano-un-cortometraggio_0efba526-f792-4dcf-a8a5-f6ad84411611.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-25T14:44:21.000Z"
+        },
+        {
+          "title": "Monza, 15 milioni da ripianare ma no problem: ecco perché (e non è obbligatorio cedere Varela)",
+          "url": "https://www.msn.com/it-it/notizie/other/monza-15-milioni-da-ripianare-ma-no-problem-ecco-perch%C3%A9-e-non-%C3%A8-obbligatorio-cedere-varela/ar-AA2kk1uF",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-25T04:00:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
+          "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T16:00:03.000Z",
+          "summary": "Martin Brundle analizza la situazione di Lewis Hamilton in Ferrari, definendolo come una one-man show senza un team proprio.",
+          "why": "Analisi sul pilota Ferrari in vista della stagione di F1."
+        },
+        {
+          "title": "Oscar Piastri: First time in my career I had to adapt so much",
+          "url": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T15:30:05.000Z",
+          "summary": "Oscar Piastri spiega come le vetture di Formula 1 del 2026 abbiano richiesto un fondamentale cambiamento e adattamento nello stile di guida.",
+          "why": "Dichiarazioni ufficiali di un pilota sulla F1."
+        },
+        {
+          "title": "FIA reflects on F1 2026 rules: \"Far more complex than we would like it to be\"",
+          "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T09:00:02.000Z",
+          "summary": "La FIA riflette sulle regole della Formula 1 2026, ammettendo che il regolamento è risultato ben più complesso del previsto.",
+          "why": "Comunicazione ufficiale della FIA sul regolamento tecnico."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T14:00:04.000Z"
+        },
+        {
+          "title": "Full 2027 Rolex 24 at Daytona entry list",
+          "url": "https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T12:46:30.000Z"
+        },
+        {
+          "title": "The only six riders to have won MotoGP titles with multiple manufacturers",
+          "url": "https://www.motorsport.com/motogp/news/the-only-six-riders-to-have-won-motogp-titles-with-more-than-one-manufacturer/10884782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T12:30:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Gli ETF su Bitcoin attirano 282 milioni di dollari alla vigilia di Natale, invertendo i deflussi settimanali",
+          "url": "https://it.tradingview.com/news/cointelegraph:54aa874a16c55:0/",
+          "source": "it.tradingview",
+          "time": "2026-12-24T16:44:00.000Z",
+          "summary": "Gli ETF spot su Bitcoin negli Stati Uniti registrano afflussi netti per 281,7 milioni di dollari alla vigilia di Natale.",
+          "why": "Mostra il sentiment istituzionale e i flussi di capitale sugli ETF crypto alla vigilia della festività."
+        },
+        {
+          "title": "Wall Street chiude in rialzo, Dj +0,86%, Nasdaq +0,63%",
+          "url": "https://it.marketscreener.com/notizie/wall-street-apre-in-rialzo-dow-jones-0-33-nasdaq-0-37-ce7959dbdb89f620",
+          "source": "MarketScreener",
+          "time": "2026-12-24T11:41:00.000Z",
+          "summary": "Wall Street chiude la seduta in territorio positivo con rialzi per Dow Jones, Nasdaq e S&P 500.",
+          "why": "Fornisce il quadro di chiusura dei principali indici azionari statunitensi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Coinbase: un bug ha causato il furto di una piccola somma di denaro aziendale",
+          "url": "https://it.investing.com/news/company-news/coinbase-un-bug-ha-causato-il-furto-di-una-piccola-somma-di-denaro-aziendale-3698961",
+          "source": "Investing.com Italia",
+          "time": "2026-12-25T21:16:09.000Z"
+        },
+        {
+          "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+          "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+          "source": "The Block",
+          "time": "2026-12-25T19:01:02.000Z"
+        },
+        {
+          "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+          "source": "The Block",
+          "time": "2026-12-25T15:01:03.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo del 2,52% a 46.400 euro. Bitcoin si avvicina alla soglia dei 50.000 dollari trainato dal rimbalzo natalizio e dagli afflussi netti di 281,7 milioni di dollari registrati dagli ETF spot USA alla vigilia di Natale.",
+    "etf": "Seduta piatta a 131,75 euro (+0,00%). Nessuna variazione di rilievo nelle notizie odierne, in un contesto di mercati condizionati dalle festività natalizie e in attesa di ulteriori sviluppi macroeconomici.",
+    "perSymbol": {
+      "BTC": "In rialzo del 2,52% a 46.400 euro. Bitcoin si avvicina alla soglia dei 50.000 dollari trainato dal rimbalzo natalizio e dagli afflussi netti di 281,7 milioni di dollari registrati dagli ETF spot USA alla vigilia di Natale.",
+      "SWDA": "Seduta piatta a 131,75 euro (+0,00%). Nessuna variazione di rilievo nelle notizie odierne, in un contesto di mercati condizionati dalle festività natalizie e in attesa di ulteriori sviluppi macroeconomici.",
+      "CSPX": "Seduta piatta a 745,74 euro (+0,00%). Gli scambi risentono delle chiusure e delle festività di Natale, con i listini azionari globali privi di nuovi driver direzionali significativi nella seduta odierna.",
+      "CNDX": "Seduta piatta a 1.482,50 euro (+0,00%). L'indice azionario tecnologico rimane invariato nella sessione festiva odierna, in assenza di nuove notizie specifiche di settore capaci di muovere i corsi."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "2 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 65,
+    "sourcesFail": 2,
+    "fetched": 953,
+    "assigned": 177,
+    "errors": [
+      {
+        "source": "Bestmovie",
+        "error": "fetch failed"
+      },
+      {
+        "source": "Calcio e Finanza",
+        "error": "fetch failed"
+      }
+    ]
+  }
+}
