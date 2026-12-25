@@ -1,0 +1,601 @@
+{
+  "editionId": "2026-12-25-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-25",
+  "dateLong": "Venerdì 25 dicembre",
+  "dateShort": "ven 25 dic",
+  "generatedAt": "2026-12-25T08:55:45.264Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 1.5,
+    "feels": -1.1,
+    "min": -0.6,
+    "max": 9.7,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 46682,
+        "change": 3.8061347018215543,
+        "currency": "EUR",
+        "spark": "M2.0,18.6 L6.6,26.0 L11.1,15.2 L15.7,12.6 L20.3,12.9 L24.9,3.3 L29.4,12.8 L34.0,12.9 L38.6,10.7 L43.1,10.9 L47.7,16.3 L52.3,21.2 L56.9,20.9 L61.4,19.2 L66.0,15.3 L70.6,11.0 L75.1,13.2 L79.7,18.1 L84.3,8.3 L88.9,11.2 L93.4,4.6 L98.0,2.0"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.75,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 745.74,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.5,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "11:30",
+        "event": "Campionato Argentino River Plate-Rosario Central",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:00",
+        "event": "New York Knicks – San Antonio Spurs",
+        "league": "",
+        "channel": "Sky Sport Uno e Sky Sport Basket",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Boston Celtics – Miami Heat",
+        "league": "NBA",
+        "channel": "Sky Sport Uno e Sky Sport Basket",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:00",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "23:00",
+        "event": "Los Angeles Lakers – Philadelphia 76ers",
+        "league": "",
+        "channel": "Sky Sport Uno e Sky Sport Basket",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "GP Ungheria: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "07:00",
+        "event": "GP Monaco: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Rally Dreamer",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "25d2cbc8",
+    "title": "Una lettera, un gufo e un sogno mai dimenticato: la nuova serie che riapre finalmente le porte alla magia",
+    "url": "https://www.badtaste.it/articoli/una-lettera-un-gufo-e-un-sogno-mai-dimenticato-la-nuova-serie-che-riapre-finalmente-le-porte-alla-magia",
+    "source": "BadTaste",
+    "time": "2026-12-25T07:00:55.000Z",
+    "summary": "La nuova serie televisiva di Harry Potter debutta oggi su HBO Max con la prima stagione dedicata alle origini della saga.",
+    "why": "Un'importante uscita in streaming per gli appassionati della serie.",
+    "section": "Cinema e serie TV",
+    "sectionId": "cinema"
+  },
+  "tl_dr": [
+    "La nuova serie TV di Harry Potter debutta oggi su HBO Max con la prima stagione dedicata alle origini.",
+    "L'INPS registra nel 2025 una forte crescita dei padri in congedo parentale e dei bambini col bonus nido.",
+    "A Monza il Teatro Manzoni ospita il concerto gospel di fine anno giovedì 31 dicembre.",
+    "Arriva Flowais, il nuovo portale per richiedere in modo semplice il rimborso dei pedaggi autostradali.",
+    "Doppia scossa di terremoto nella notte sulla costa vibonese e nel Cosentino, registrata dai sismografi."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Auguri dal Cittadino di Monza e Brianza: le date in edicola durante le feste",
+          "url": "https://www.msn.com/it-it/notizie/other/auguri-dal-cittadino-di-monza-e-brianza-le-date-in-edicola-durante-le-feste/ar-AA2kijPY",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-24T22:00:00.000Z",
+          "summary": "Il Cittadino di Monza e Brianza comunica le date di apertura in edicola durante il periodo delle feste.",
+          "why": "Utile per sapere quando trovare il giornale locale in edicola."
+        },
+        {
+          "title": "Monza. Capodanno a ritmo di gospel al Teatro Manzoni",
+          "url": "https://www.mbnews.it/evento/monza-capodanno-a-ritmo-di-gospel-al-teatro-manzoni/",
+          "source": "MBNews",
+          "time": "2026-12-23T08:29:00.000Z",
+          "summary": "Giovedì 31 dicembre il Teatro Manzoni di Monza ospita un concerto con le sonorità gospel del South Carolina.",
+          "why": "Un evento cittadino per il Capodanno a Monza; verifica i biglietti se vuoi partecipare."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "L’arte bianca e del cioccolato tra prezzi alti e famiglie fluide",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/larte-bianca-e-del-cioccolato-7e929409",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-24T06:12:43.000Z"
+        },
+        {
+          "title": "A Monza arrivano le fioriere pet friendly (e sono anche opere d'arte)",
+          "url": "https://www.monzatoday.it/social/monza-fioriere-pet-friendly.html",
+          "source": "MonzaToday",
+          "time": "2026-12-24T05:03:00.000Z"
+        },
+        {
+          "title": "Feste tra arte e cultura in Brianza: i musei aperti da Santo Stefano all'Epifania",
+          "url": "https://www.monzatoday.it/eventi/musei-aperti-natale-capodanno-epifania-monza-brianza-vimercate.html",
+          "source": "MonzaToday",
+          "time": "2026-12-24T00:43:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Congedo parentale, nel 2025 crescono i padri: i dati INPS",
+          "url": "https://www.lsdi.it/9195/congedo-parentale-nel-2025-crescono-i-padri-i-dati-inps/",
+          "source": "LSDI Libert&#224; di Stampa - Diritto all'Informazione",
+          "time": "2026-12-24T03:36:00.000Z",
+          "summary": "I dati INPS 2025 mostrano 456mila dipendenti in congedo parentale, con un aumento dei padri, e oltre 530mila bonus nido erogati.",
+          "why": "Fotografa l'andamento dei sussidi per la famiglia a cui potresti accedere."
+        },
+        {
+          "title": "Bonus INPS dicembre: spunta una data di accredito a sorpresa",
+          "url": "https://www.msn.com/it-it/notizie/other/bonus-inps-dicembre-spunta-una-data-di-accredito-a-sorpresa/ar-AA2keH5y",
+          "source": "TuttoLavoro24",
+          "time": "2026-12-23T18:00:00.000Z",
+          "summary": "Arriva un aggiornamento sui pagamenti INPS di dicembre per il rimborso delle rette dell'asilo nido.",
+          "why": "Controlla il tuo conto se benefici del bonus nido per verificare l'accredito."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dichiarazione dei redditi 2027, dai modelli alle scadenze: tutte le novità",
+          "url": "https://tg24.sky.it/economia/2026/12/24/dichiarazione-redditi-2027-modelli-scadenze-novita",
+          "source": "Sky TG24",
+          "time": "2026-12-23T22:30:00.000Z"
+        },
+        {
+          "title": "Congedo parentale e bonus nido: i nuovi dati INPS",
+          "url": "https://www.cemform.it/notizie/congedo-parentale-e-bonus-nido-i-nuovi-dati-inps",
+          "source": "cemform.it",
+          "time": "2026-12-23T22:24:00.000Z"
+        },
+        {
+          "title": "Famiglia, Inps: crescono del 21% i padri che utilizzano il congedo parentale, 683 mila i lavoratori che assistono familiari con disabilità",
+          "url": "https://www.ildiariodellavoro.it/famiglia-inps-crescono-del-21-i-padri-che-utilizzano-il-congedo-parentale-683-mila-i-lavoratori-che-assistono-familiari-con-disabilita/",
+          "source": "Il Diario del Lavoro",
+          "time": "2026-12-23T05:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Arriva Flowais, un unico portale per chiedere il rimborso dei pedaggi autostradali",
+          "url": "https://techprincess.it/flowais-app-rimborso-pedaggi-autostradali/",
+          "source": "techprincess",
+          "time": "2026-12-22T04:14:00.000Z",
+          "summary": "Nasce Flowais, un portale unico dedicato alla richiesta di rimborso dei pedaggi autostradali.",
+          "why": "Semplifica le procedure di rimborso per chi viaggia spesso in autostrada."
+        },
+        {
+          "title": "Pedaggi autostradali, novità Flowais: come richiedere i rimborsi",
+          "url": "https://www.virgilio.it/motori/notizie/pedaggi-autostradali-flowais-richiesta-rimborsi/361230/",
+          "source": "Virgilio",
+          "time": "2026-12-22T02:57:00.000Z",
+          "summary": "Il portale Flowais introduce nuove modalità digitali per richiedere il rimborso dei pedaggi autostradali.",
+          "why": "Utile per recuperare i soldi dei pedaggi in modo rapido."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-24T13:30:31.000Z"
+        },
+        {
+          "title": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-apre-in-lieve-aumento-londra-03_227c186f-e1b8-41f7-8600-0855690ea2ad.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-24T08:12:08.000Z"
+        },
+        {
+          "title": "Il modello Meloni alla prova dei numeri: spread a quota 100, export in crescita e turismo da record. L’Italia alle porte del 2027",
+          "url": "https://www.secoloditalia.it/2026/12/il-modello-meloni-alla-prova-dei-numeri-spread-a-quota-100-export-in-crescita-e-turismo-da-record-litalia-alle-porte-del-2027/",
+          "source": "Secolo d'Italia",
+          "time": "2026-12-22T02:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Doppia scossa di terremoto nella notte sulla costa vibonese e nel Cosentino",
+          "url": "https://www.zoom24.it/news/209333423622/doppia-scossa-di-terremoto-nella-notte-sulla-costa-vibonese-e-nel-cosentino",
+          "source": "Zoom24",
+          "time": "2026-12-25T05:57:39.000Z",
+          "summary": "Registrata una doppia scossa di terremoto nella notte sul Tirreno, vicino alla costa vibonese e catanzarese.",
+          "why": "Notizia di cronaca locale rilevante per il territorio d'origine a Pizzo."
+        },
+        {
+          "title": "Diabete, in Italia bene l’assistenza ma ci sono ancora lacune nell’organizzazione",
+          "url": "https://www.corrieredellacalabria.it/2026/12/25/diabete-in-italia-bene-lassistenza-ma-ci-sono-ancora-lacune-nellorganizzazione/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-25T08:45:20.000Z",
+          "summary": "Quintavalle: molte esperienze di successo, disseminare le buone pratiche L'articolo Diabete, in Italia bene l’assistenza ma ci sono ancora lacune nell’organizzazione proviene da Corriere della Calabria .",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "«Abbiamo il compito e la responsabilità di vincere, puntando anche sull’unità». L’accordo nel centrosinistra secondo Irto",
+          "url": "https://www.corrieredellacalabria.it/2026/12/25/abbiamo-il-compito-e-la-responsabilita-di-vincere-puntando-anche-sullunita-laccordo-nel-centrosinistra-secondo-irto/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-25T08:13:29.000Z"
+        },
+        {
+          "title": "Il Papa: «Servire l’umanità dove è ferita e umiliata»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/25/il-papa-servire-lumanita-dove-e-ferita-e-umiliata/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-25T07:45:16.000Z"
+        },
+        {
+          "title": "Sciame sismico all’alba sulla Calabria: oltre dieci scosse all’alba",
+          "url": "https://www.zoom24.it/news/449851592198/sciame-sismico-all-alba-sulla-calabria-oltre-dieci-scosse-all-alba",
+          "source": "Zoom24",
+          "time": "2026-12-25T06:59:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Una lettera, un gufo e un sogno mai dimenticato: la nuova serie che riapre finalmente le porte alla magia",
+          "url": "https://www.badtaste.it/articoli/una-lettera-un-gufo-e-un-sogno-mai-dimenticato-la-nuova-serie-che-riapre-finalmente-le-porte-alla-magia",
+          "source": "BadTaste",
+          "time": "2026-12-25T07:00:55.000Z",
+          "summary": "La nuova serie televisiva di Harry Potter debutta oggi su HBO Max con la prima stagione dedicata alle origini della saga.",
+          "why": "Un'importante uscita in streaming per gli appassionati della serie."
+        },
+        {
+          "title": "Salute!, tra risate e resistenza: Riccardo Milani, Virginia Raffaele e Antonio Albanese raccontano la sanità",
+          "url": "https://movieplayer.it/articoli/salute-riccardo-milani-guida-film-antonio-albanese-virginia-raffaele_38364/",
+          "source": "Movieplayer",
+          "time": "2026-12-25T08:00:00.000Z",
+          "summary": "Esce al cinema Salute!, la commedia di Riccardo Milani con Antonio Albanese e Virginia Raffaele sulla sanità pubblica.",
+          "why": "Un suggerimento per una nuova uscita cinematografica in sala durante le feste."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Harry Potter, dalla stazione di King's Cross alla Cornovaglia: il viaggio nei luoghi della nuova serie HBO",
+          "url": "https://www.badtaste.it/articoli/harry-potter-dalla-stazione-di-kings-cross-alla-cornovaglia-il-viaggio-nei-luoghi-della-nuova-serie-hbo",
+          "source": "BadTaste",
+          "time": "2026-12-25T08:21:30.000Z"
+        },
+        {
+          "title": "Mika, dove vive oggi l’ospite de Il Volo: la dimora di 650 anni e il suo legame speciale con l’Italia",
+          "url": "https://www.badtaste.it/articoli/mika-dove-vive-oggi-lospite-de-il-volo-la-dimora-di-650-anni-e-il-suo-legame-speciale-con-litalia",
+          "source": "BadTaste",
+          "time": "2026-12-25T08:15:54.000Z"
+        },
+        {
+          "title": "Panettone, parenti serpenti e crisi esistenziali: il Natale de I Cani, Calcutta, Skiantos & Co.",
+          "url": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/panettone_parenti_serpenti_e_crisi_esistenziali_il_natale_de_i_cani_calcutta_skiantos__co-425825051/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-25T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Reggina, pausa natalizia fino al 28 dicembre: ripresa degli allenamenti in vista della trasferta di Licata",
+          "url": "https://www.telemia.it/reggina-pausa-natalizia-fino-al-28-dicembre-ripresa-degli-allenamenti-in-vista-della-trasferta-di-licata/",
+          "source": "Telemia",
+          "time": "2026-12-24T14:31:00.000Z",
+          "summary": "La Reggina è in pausa natalizia fino al 28 dicembre, con la ripresa degli allenamenti fissata in vista della trasferta di Licata. Gli amaranto torneranno in campo il 6 gennaio, mentre la squadra si trova al secondo posto in classifica a tre punti dalla…",
+          "why": "Aggiornamento ufficiale sulla ripresa degli allenamenti della Reggina."
+        },
+        {
+          "title": "NBA oggi in tv a Natale: orari partite 25 dicembre, canali e streaming",
+          "url": "https://www.oasport.it/2026/12/nba-oggi-in-tv-orari-partite-25-dicembre-canali-e-streaming/",
+          "source": "OA Sport",
+          "time": "2026-12-24T19:59:00.000Z",
+          "summary": "E’ uno degli appuntamenti più attesi dagli appassionati e soprattutto dagli statutinensi: arriva anche quest’anno il Christmas Day della NBA, un’autentica ...",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Torna album 'Calciatrici', per terzo anno Panini dedica collezione al calcio femminile",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/torna-album-calciatrici-per-terzo-anno-panini-dedica-collezione-al-calcio_faf1876a-8b5c-4fb4-8aba-efd0e2a519eb.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-24T13:38:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T17:11:07.000Z",
+          "summary": "Analisi della stagione 2026 di Formula 1 con il bilancio del team Cadillac, che ha debuttato quest'anno affrontando grandi sfide per competere nella massima categoria motoristica.",
+          "why": "Recipocità e bilancio ufficiale della stagione di F1 per il team Cadillac."
+        },
+        {
+          "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner",
+          "url": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T11:00:02.000Z",
+          "summary": "Guenther Steiner commenta il recente trasferimento di Charles Leclerc vicino a Maranello, evidenziando come la vicinanza alla fabbrica non ridurrà automaticamente il distacco tecnico della Ferrari rispetto ai rivali.",
+          "why": "Commento di rilievo sulle prospettive tecniche e logistiche della Ferrari in F1."
+        },
+        {
+          "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
+          "url": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T13:30:02.000Z",
+          "summary": "L'ex pilota e opinionista Karun Chandhok ha elogiato il ritmo in qualifica di Isack Hadjar durante la stagione 2026, sollevando tuttavia interrogativi sul suo rendimento nelle gare domenicali.",
+          "why": "Valutazione tecnica sulle prestazioni del pilota di F1 Isack Hadjar."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T18:00:03.000Z"
+        },
+        {
+          "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
+          "url": "https://www.motorsport.com/motogp/news/motogp-all-teams-agree-transfer-window-ezpeleta/10884762/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T15:00:02.000Z"
+        },
+        {
+          "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
+          "url": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-24T14:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Bitcoin si avvicina a $50.000 con il rimbalzo natalizio delle crypto",
+          "url": "https://it.investing.com/news/cryptocurrency-news/bitcoin-si-avvicina-a-50000-con-il-rimbalzo-natalizio-delle-crypto-3698937",
+          "source": "Investing.com Italia",
+          "time": "2026-12-25T07:33:18.000Z",
+          "summary": "Bitcoin si avvicina alla soglia dei 50.000 dollari in concomitanza con il rimbalzo natalizio delle criptovalute.",
+          "why": "Monitora l'andamento del mercato crypto e i movimenti di prezzo del Bitcoin."
+        },
+        {
+          "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+          "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+          "source": "The Block",
+          "time": "2026-12-25T02:01:02.000Z",
+          "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "One Token Is a Third of Tokenized Commodities",
+          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+          "source": "The Block",
+          "time": "2026-12-24T17:00:00.000Z"
+        },
+        {
+          "title": "Il titolo di Anthropic supera i 2.000 miliardi di dollari grazie agli agenti AI",
+          "url": "https://it.investing.com/news/stock-market-news/il-titolo-di-anthropic-supera-i-2000-miliardi-di-dollari-grazie-agli-agenti-ai-3698876",
+          "source": "Investing.com Italia",
+          "time": "2026-12-24T16:32:59.000Z"
+        },
+        {
+          "title": "Perché il titolo NVIDIA è in rialzo oggi?",
+          "url": "https://it.investing.com/news/stock-market-news/perche-il-titolo-nvidia-e-in-rialzo-oggi-93CH-3698830",
+          "source": "Investing.com Italia",
+          "time": "2026-12-24T15:09:40.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo del 3,81% a 46.682 euro, spinto dal rimbalzo natalizio delle criptovalute che avvicina la soglia dei 50.000 dollari.",
+    "etf": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per i listini azionari globali.",
+    "perSymbol": {
+      "BTC": "In rialzo del 3,81% a 46.682 euro, spinto dal rimbalzo natalizio delle criptovalute che avvicina la soglia dei 50.000 dollari.",
+      "SWDA": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per i listini azionari globali.",
+      "CSPX": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per l'indice azionario americano.",
+      "CNDX": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per l'indice tecnologico."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1008,
+    "assigned": 201,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
