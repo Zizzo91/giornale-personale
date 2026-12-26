@@ -1,0 +1,657 @@
+{
+  "editionId": "2026-12-26-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-26",
+  "dateLong": "Sabato 26 dicembre",
+  "dateShort": "sab 26 dic",
+  "generatedAt": "2026-12-26T19:41:16.493Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 1.6,
+    "feels": -0.5,
+    "min": -0.6,
+    "max": 6.5,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 46174,
+        "change": 0.049642070798238555,
+        "currency": "EUR",
+        "spark": "M2.0,26.0 L6.6,14.8 L11.1,12.2 L15.7,12.5 L20.3,2.6 L24.9,12.3 L29.4,12.5 L34.0,10.2 L38.6,10.4 L43.1,16.0 L47.7,21.1 L52.3,20.7 L56.9,18.9 L61.4,15.0 L66.0,10.5 L70.6,12.7 L75.1,17.8 L79.7,7.7 L84.3,10.7 L88.9,3.9 L93.4,2.0 L98.0,3.5"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.75,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 745.74,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.5,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "13:30",
+        "event": "Aston Villa – Leeds United",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno e Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Eastleigh - Worthing",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Aldershot - Woking",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Club Brugge - Sporting Charleroi",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:30",
+        "event": "Calcio Mercato Live Weekend",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:55",
+        "event": "17ga Diretta Gol",
+        "league": "",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Tottenham – Bournemouth",
+        "league": "Premier League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Barrow - Fylde",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Scunthorpe - Altrincham",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Solihull Moors - Tamworth",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Boreham Wood - Wealdstone",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Yeovil - Sutton",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "GP Italia: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "08:55",
+        "event": "GP Azerbaijan: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "10:55",
+        "event": "GP San Paolo: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "32e735e2",
+    "title": "La Cina accelera le regole sull’IA e costruisce un mercato dati nazionale",
+    "url": "https://it.investing.com/news/economy-news/la-cina-accelera-le-regole-sullia-e-costruisce-un-mercato-dati-nazionale-3698970",
+    "source": "Investing.com Italia",
+    "time": "2026-12-26T04:09:58.000Z",
+    "summary": "La Cina accelera l'implementazione delle regole sull'intelligenza artificiale e la creazione di un mercato dati nazionale.",
+    "why": "Mossa strategica che influenza i mercati globali e il settore tecnologico.",
+    "section": "Mercati e Bitcoin",
+    "sectionId": "mercati"
+  },
+  "tl_dr": [
+    "A Monza e in Brianza i saldi invernali inizieranno martedì 5 gennaio 2027.",
+    "Il bonus nido 2026 richiede la domanda entro il 31 dicembre e le ricevute entro aprile.",
+    "Il film Bentornati al sud risulta il più visto al cinema lo scorso 25 dicembre.",
+    "La Cina accelera la regolamentazione sull'intelligenza artificiale e crea un mercato dati nazionale.",
+    "Bitcoin registra un bilancio difficile per il 2026 con deflussi dagli ETF e calo del 45,2%."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Quando iniziano i saldi invernali a Monza e in Brianza",
+          "url": "https://www.monzatoday.it/attualita/saldi-invernali-2027-brianza-quando-iniziano.html",
+          "source": "MonzaToday",
+          "time": "2026-12-26T08:51:00.000Z",
+          "summary": "I saldi invernali a Monza e in Brianza prenderanno il via martedì 5 gennaio 2027, alla vigilia dell'Epifania.",
+          "why": "Utile per pianificare gli acquisti in zona. Segna in agenda la data di inizio."
+        },
+        {
+          "title": "Il Natale del Monza fuori dal campo: oltre 600 panettoni e pandori per chi è in difficoltà",
+          "url": "https://www.monzatoday.it/sport/calcio/natale-solidale-giocatori-regali-bambini.html",
+          "source": "MonzaToday",
+          "time": "2026-12-26T03:00:00.000Z",
+          "summary": "Il Monza ha distribuito oltre 600 panettoni e pandori a persone in difficoltà grazie a un'iniziativa solidale.",
+          "why": "Aggiornamento sulle attività extracalcistiche della squadra cittadina."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Regali di Natale, la Lombardia batte tutti (e ora a scegliere ci pensa anche l'intelligenza artificiale)",
+          "url": "https://www.monzatoday.it/social/regali-natale-spesa-costi-brianza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-26T04:02:00.000Z"
+        },
+        {
+          "title": "Due coppe di vino per due re: la storia di Teodolinda, regina di Monza",
+          "url": "https://www.mbnews.it/2026/12/due-coppe-di-vino-per-due-re-la-storia-di-teodolinda-regina-di-monza/",
+          "source": "MBNews",
+          "time": "2026-12-26T02:37:00.000Z"
+        },
+        {
+          "title": "Monza, chi per il dopo Varela? Occhi in Premier League",
+          "url": "https://www.fantamaster.it/sostituto-varela-monza-calciomercato-ultime-notizie-2026-2027/",
+          "source": "FantaMaster",
+          "time": "2026-12-23T09:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Manovra 2027, bonus baby-sitter o nido per i lavoratori autonomi: 500 euro per tre mesi",
+          "url": "https://www.msn.com/it-it/money/generale/manovra-2027-bonus-baby-sitter-o-nido-per-i-lavoratori-autonomi-500-euro-per-tre-mesi/ar-AA2kmlUQ",
+          "source": "Quotidiano.Net",
+          "time": "2026-12-26T08:24:00.000Z",
+          "summary": "La manovra 2027 introduce un bonus nido o baby-sitter per i lavoratori autonomi fino a 500 euro per tre mesi.",
+          "why": "Verifica i requisiti se sei un professionista o un lavoratore autonomo con figli."
+        },
+        {
+          "title": "Il Terzo Reggimento compie 165 anni, mostra e concerti a Milano",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/26/il-terzo-reggimento-bersaglieri-compie-165-anni-mostra-e-concerti-a-milano_8d44563a-c19f-4dab-8997-4093b2358b30.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-26T09:43:21.000Z",
+          "summary": "Lunedì a Palazzo Cusani la cerimonia di accolgienza della Bandiera di Guerra",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Welfare, 456mila congedi parentali (+10,1%) e 683.600 permessi 104 (+11%). I dati INPS",
+          "url": "https://www.orizzontescuola.it/welfare-456mila-congedi-parentali-101-e-683-600-permessi-104-11-i-dati-inps/",
+          "source": "Orizzonte Scuola",
+          "time": "2026-12-26T07:32:00.000Z"
+        },
+        {
+          "title": "Bonus nido, domanda entro il 31 dicembre: per le ricevute del 2026 c’è tempo fino ad aprile",
+          "url": "https://www.romait.it/bonus-nido-domanda-entro-il-31-dicembre-per-le-ricevute-del-2026-ce-tempo-fino-ad-aprile.html",
+          "source": "RomaIT",
+          "time": "2026-12-25T21:42:00.000Z"
+        },
+        {
+          "title": "Dichiarazione dei redditi 2027, dai modelli alle scadenze: tutte le novità",
+          "url": "https://tg24.sky.it/economia/2026/12/24/dichiarazione-redditi-2027-modelli-scadenze-novita",
+          "source": "Sky TG24",
+          "time": "2026-12-23T22:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "PAT * «LA BUSSOLA DEL LAVORO, IL 41° RAPPORTO SULL’OCCUPAZIONE»",
+          "url": "https://www.agenziagiornalisticaopinione.it/lancio-dagenzia-tn-aa/pat-la-bussola-del-lavoro-il-41-rapporto-sulloccupazione/",
+          "source": "Agenzia giornalistica Opinione",
+          "time": "2026-12-23T08:35:00.000Z",
+          "summary": "Pubblicato il 41esimo rapporto sull'occupazione per comprendere le trasformazioni del mercato del lavoro.",
+          "why": "Fornisce il quadro aggiornato sulle tendenze occupazionali e le prospettive future."
+        },
+        {
+          "title": "Senegal: in Italia 113.758 residenti regolari, in aumento del 9,6 per cento in un anno",
+          "url": "https://www.agenzianova.com/news/senegal-in-italia-113-758-residenti-regolari-in-aumento-del-96-per-cento-in-un-anno/",
+          "source": "Agenzia Nova",
+          "time": "2026-12-23T04:29:00.000Z",
+          "summary": "I residenti regolari senegalesi in Italia salgono a 113.758, registrando un aumento del 9,6 per cento in un anno.",
+          "why": "Dato demografico e statistico sul mercato del lavoro e la popolazione straniera residente."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Rimborso pedaggio autostradale: Flowais unifica le richieste",
+          "url": "https://www.tecnoandroid.it/news/rimborso-pedaggio-autostradale-flowais-unifica-le-richieste-2039097/",
+          "source": "TecnoAndroid",
+          "time": "2026-12-26T05:49:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Elisoccorso, 500mila euro per realizzare un’elisuperficie operativa h24 a Capistrano",
+          "url": "https://www.corrieredellacalabria.it/2026/12/26/capistrano-elisuperficie-h24-finanziamento-500mila-euro/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-26T18:15:24.000Z",
+          "summary": "Il Comune di Capistrano ottiene un finanziamento di 500mila euro per realizzare un'elisuperficie operativa h24.",
+          "why": "Potenziamento dei servizi di emergenza e soccorso nel territorio vibonese."
+        },
+        {
+          "title": "“Le vie del Baratto”, un successo la tre giorni tra Pizzoni e Brognaturo",
+          "url": "https://www.quotidianodelsud.it/calabria/vibo-valentia/societa-e-cultura/liniziativa/2026/12/26/le-vie-del-baratto-un-successo-la-tre-giorni-tra-pizzoni-e-brognaturo",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-26T17:15:16.000Z",
+          "summary": "Grande successo per la tre giorni 'Le vie del Baratto' che si è svolta tra Pizzoni e Brognaturo.",
+          "why": "Iniziativa locale di riscoperta delle radici e delle tradizioni dell'entroterra vibonese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Terremoto: trema la terra tra il Vibonese e il Catanzarese",
+          "url": "https://www.zoom24.it/news/213628390918/terremoto-trema-la-terra-tra-il-vibonese-e-il-catanzarese",
+          "source": "Zoom24",
+          "time": "2026-12-26T19:33:00.000Z"
+        },
+        {
+          "title": "Fa cadere ciclista e fugge, individuato grazie a videosorveglianza del bus",
+          "url": "https://www.ansa.it/calabria/notizie/2026/12/26/fa-cadere-ciclista-e-fugge-individuato-grazie-a-videosorveglianza-del-bus_c2a4e834-59f1-4119-83f4-a7a4a97f4e6f.html",
+          "source": "ANSA Calabria",
+          "time": "2026-12-26T18:53:16.000Z"
+        },
+        {
+          "title": "«Ma tu sei ancora in vacanza?». A Lamezia anche il “fortino” della cocaina chiude per ferie",
+          "url": "https://www.corrieredellacalabria.it/2026/12/26/lamezia-fortino-cocaina-chiude-per-ferie-iannazzo-vacanza/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-26T18:28:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "\"Bentornati al sud\" è il film più visto del 25 dicembre",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/bentornati-al-sud-e-il-film-piu-visto-del-25-dicembre_61df391a-1510-44fd-8dca-60d162af3d73.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-26T19:04:28.000Z",
+          "summary": "Il film Bentornati al sud, con Claudio Bisio e Alessandro Siani, è risultato il più visto del 25 dicembre.",
+          "why": "Segnala le preferenze del pubblico nelle sale cinematografiche durante le festività."
+        },
+        {
+          "title": "Anthony Ippolito, 'Stallone mi ha raccontato gli anni più bui della sua vita'",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/anthony-ippolito-stallone-mi-ha-raccontato-gli-anni-piu-bui-della-sua_5da17e87-9d39-4627-b29d-6ef29516aa22.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-26T19:03:51.000Z",
+          "summary": "Anthony Ippolito è protagonista del film Rocky sono io, in uscita nelle sale dal 31 dicembre.",
+          "why": "Nuova uscita cinematografica da considerare per le proiezioni in sala."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Fatman, dove è stato girato il film con Mel Gibson: il Natale più insolito prende vita tra i paesaggi innevati",
+          "url": "https://www.badtaste.it/articoli/fatman-dove-e-stato-girato-il-film-con-mel-gibson-il-natale-piu-insolito-prende-vita-tra-i-paesaggi-innevati",
+          "source": "BadTaste",
+          "time": "2026-12-26T19:30:21.000Z"
+        },
+        {
+          "title": "Harry Potter, fermi tutti: ora sappiamo chi è l’interprete di Lord Voldermort (per ora)",
+          "url": "https://www.bestmovie.it/news/harry-potter-fermi-tutti-ora-sappiamo-chi-e-linterprete-di-lord-voldermort-per-ora/985437/",
+          "source": "Bestmovie",
+          "time": "2026-12-26T19:01:08.000Z"
+        },
+        {
+          "title": "2 Fast 2 Furious, le auto più iconiche del film con Paul Walker: tutti i modelli protagonisti del cult",
+          "url": "https://www.badtaste.it/articoli/2-fast-2-furious-le-auto-piu-iconiche-del-film-con-paul-walker-tutti-i-modelli-protagonisti-del-cult",
+          "source": "BadTaste",
+          "time": "2026-12-26T19:00:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Antonio Calabro nuovo tecnico Lecce, si attende l'ufficialità da parte club",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/calcio-antonio-calabro-nuovo-tecnico-lecce-si-attende-lufficialita-da-parte-club_aa32962a-3c6f-4df6-bf36-55c9b33d5438.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-26T15:39:15.000Z",
+          "summary": "Antonio Calabro è il nuovo tecnico del Lecce: si attende l'ufficialità da parte del club con un contratto pronto fino a giugno 2028 e Del Rosso come vice.",
+          "why": "Ufficialità del nuovo allenatore del Lecce."
+        },
+        {
+          "title": "Walter Mazzarri esonerato dall'Iraklis in Grecia",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/walter-mazzarri-esonerato-dalliraklis-in-grecia_ba059e64-4bc7-46b6-8587-9dbd5af751ef.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-26T11:50:16.000Z",
+          "summary": "Walter Mazzarri è stato esonerato dall'Iraklis in Grecia a causa delle ultime tre sconfitte consecutive che hanno lasciato la squadra al decimo posto.",
+          "why": "Esonero dell'allenatore italiano in Grecia."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Serie B: Avellino travolge Juve Stabia 6-0",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/serie-b-il-derby-campano-avellino-juve-stabia-apre-il-19mo-turno_ad0d44f0-a065-44f4-ac80-e4c31b846e42.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-26T18:25:16.000Z"
+        },
+        {
+          "title": "Premier League: Aston Villa-Leeds 2-0, autogol surreale di Gruev da 30 metri",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/calcio-aston-villa-leeds-2-0-autogol-surreale-di-gruev-da-30-metri_3e8bace3-24a2-4504-88a0-ef47a1b869cb.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-26T17:34:07.000Z"
+        },
+        {
+          "title": "Il costo degli infortuni in Serie A nel 2025/26: per i club impatto da 125 milioni",
+          "url": "https://www.calcioefinanza.it/2026/12/26/serie-a-costo-infortuni-2025-2026/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-26T11:55:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
+          "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-26T15:00:02.000Z",
+          "summary": "Sergio Perez svela la portata dei problemi infrastrutturali della Cadillac F1, evidenziando le difficoltà con i freni durante la stagione 2026.",
+          "why": "Analisi delle difficoltà tecniche della Cadillac in F1."
+        },
+        {
+          "title": "F1 2026 recap: Williams fails to deliver",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-26T12:00:05.000Z",
+          "summary": "Bilancio negativo per la Williams nella stagione F1 2026, con la squadra che ha chiuso al nono posto nel campionato costruttori con soli 16 punti.",
+          "why": "Riepilogo della stagione deludente della Williams."
+        },
+        {
+          "title": "Honda details the reasons behind its struggles in F1 2026",
+          "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-26T09:35:49.000Z",
+          "summary": "La Honda spiega i motivi delle difficoltà incontrate nel primo anno di partnership con l'Aston Martin nel campionato di Formula 1 2026.",
+          "why": "Analisi delle problematiche tecniche tra Honda e Aston Martin."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-26T17:48:12.000Z"
+        },
+        {
+          "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
+          "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-26T15:00:02.000Z"
+        },
+        {
+          "title": "How much did MotoGP’s 1000cc bikes improve between 2012 and 2026?",
+          "url": "https://www.motorsport.com/motogp/news/how-much-motogps-1000cc-bikes-improved-between-2012-and-2026/10884792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-26T14:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Bitcoin 2027, il bilancio di un anno difficile: ETF in fuga, Strategy sotto pressione e rischio quantistico",
+          "url": "https://www.matricedigitale.it/2026/12/26/bitcoin-2027-bilancio-2026-etf-strategy-fed-rischio-quantistico/",
+          "source": "Matrice Digitale",
+          "time": "2026-12-26T03:02:00.000Z",
+          "summary": "Bitcoin chiude il 2026 con un calo del 45,2% a causa di deflussi dagli ETF e pressioni normative.",
+          "why": "Panoramica essenziale sull'andamento della criptovaluta e sui fattori macroeconomici."
+        },
+        {
+          "title": "La Cina accelera le regole sull’IA e costruisce un mercato dati nazionale",
+          "url": "https://it.investing.com/news/economy-news/la-cina-accelera-le-regole-sullia-e-costruisce-un-mercato-dati-nazionale-3698970",
+          "source": "Investing.com Italia",
+          "time": "2026-12-26T04:09:58.000Z",
+          "summary": "La Cina accelera l'implementazione delle regole sull'intelligenza artificiale e la creazione di un mercato dati nazionale.",
+          "why": "Mossa strategica che influenza i mercati globali e il settore tecnologico."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+          "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+          "source": "The Block",
+          "time": "2026-12-26T19:09:56.000Z"
+        },
+        {
+          "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "source": "The Block",
+          "time": "2026-12-26T18:12:39.000Z"
+        },
+        {
+          "title": "Le petroliere russe di GNL corrono verso i porti UE prima del divieto del 1° gennaio",
+          "url": "https://it.investing.com/news/commodities-news/le-petroliere-russe-di-gnl-corrono-verso-i-porti-ue-prima-del-divieto-del-1-gennaio-3698996",
+          "source": "Investing.com Italia",
+          "time": "2026-12-26T16:04:27.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo dello 0,05% in una giornata segnata da notizie critiche sul settore, tra cui violazioni di sicurezza informatica su exchange e dirigenti, e il bilancio di un anno difficile.",
+    "etf": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi a causa della chiusura festiva dei mercati tradizionali.",
+    "perSymbol": {
+      "BTC": "In rialzo dello 0,05% in una giornata segnata da notizie critiche sul settore, tra cui violazioni di sicurezza informatica su exchange e dirigenti, e il bilancio di un anno difficile.",
+      "SWDA": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi a causa della chiusura festiva dei mercati tradizionali.",
+      "CSPX": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per l'indice azionario USA, fermo per le festività.",
+      "CNDX": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per il listino tecnologico, in pausa per il fine settimana festivo."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 903,
+    "assigned": 212,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
