@@ -1,0 +1,671 @@
+{
+  "editionId": "2026-12-26-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-26",
+  "dateLong": "Sabato 26 dicembre",
+  "dateShort": "sab 26 dic",
+  "generatedAt": "2026-12-26T08:34:36.800Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 0,
+    "feels": -2.7,
+    "min": -0.6,
+    "max": 5.2,
+    "rain": 0,
+    "icon": "🌦️",
+    "label": "pioviggine"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 45787,
+        "change": -1.6278099108569093,
+        "currency": "EUR",
+        "spark": "M2.0,26.0 L6.6,14.8 L11.1,12.2 L15.7,12.5 L20.3,2.6 L24.9,12.3 L29.4,12.5 L34.0,10.2 L38.6,10.4 L43.1,16.0 L47.7,21.1 L52.3,20.7 L56.9,18.9 L61.4,15.0 L66.0,10.5 L70.6,12.7 L75.1,17.8 L79.7,7.7 L84.3,10.7 L88.9,3.9 L93.4,2.0 L98.0,4.4"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.75,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 745.74,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.5,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "13:30",
+        "event": "Aston Villa – Leeds United",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno e Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Eastleigh - Worthing",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Aldershot - Woking",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Club Brugge - Sporting Charleroi",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:30",
+        "event": "Calcio Mercato Live Weekend",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:55",
+        "event": "17ga Diretta Gol",
+        "league": "",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Tottenham – Bournemouth",
+        "league": "Premier League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Barrow - Fylde",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Scunthorpe - Altrincham",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Solihull Moors - Tamworth",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Boreham Wood - Wealdstone",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Yeovil - Sutton",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "GP Italia: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "08:55",
+        "event": "GP Azerbaijan: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "10:55",
+        "event": "GP San Paolo: Gara F1",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "d13b0297",
+    "title": "Autobus, cambiano gli orari in Brianza: il calendario fino all'Epifania",
+    "url": "https://www.monzatoday.it/attualita/autobusi-orari-calendario-feste-brianza.html",
+    "source": "MonzaToday",
+    "time": "2026-12-26T00:25:00.000Z",
+    "summary": "Autoguidovie modifica gli orari degli autobus a Monza e in Brianza: festivo il 26 dicembre, sabato non scolastico dal 28.",
+    "why": "Incide direttamente sui trasporti e sugli spostamenti quotidiani in città e Brianza. Verifica la linea prima di uscire.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Cambiano gli orari degli autobus di Autoguidovie a Monza e in Brianza fino all'Epifania.",
+    "L'Agenzia delle Entrate pubblica le bozze del nuovo 730 con le novità per il 2027.",
+    "Gli ETF su Bitcoin chiudono la settimana in rialzo grazie a un afflusso di 282 milioni.",
+    "Il Comune di Vibo Marina avanza verso la gara d'appalto per l'Acquario comunale.",
+    "Arrivano nuovi episodi della serie spinoff di Orgoglio e pregiudizio su Sky e Now."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Un giovanissimo sbarca nel Monza, il suo ex club: 'Continua a divertirti'",
+          "url": "https://www.monza-news.it/news/38861180422/un-giovanissimo-sbarca-nel-monza-il-suo-ex-club-continua-a-divertirti",
+          "source": "Monza-News",
+          "time": "2026-12-25T06:28:00.000Z",
+          "summary": "Un giovanissimo calciatore classe 2020 della società lissonese si trasferisce nel settore giovanile del Monza.",
+          "why": "Riguarda il vivaio e i giovani talenti del territorio lissonese legati alla squadra cittadina."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Autobus, cambiano gli orari in Brianza: il calendario fino all'Epifania",
+          "url": "https://www.monzatoday.it/attualita/autobusi-orari-calendario-feste-brianza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-26T00:25:00.000Z",
+          "summary": "Autoguidovie modifica gli orari degli autobus a Monza e in Brianza: festivo il 26 dicembre, sabato non scolastico dal 28.",
+          "why": "Incide direttamente sui trasporti e sugli spostamenti quotidiani in città e Brianza. Verifica la linea prima di uscire."
+        },
+        {
+          "title": "Oltre il Gran Premio e non solo hotel: a Monza sta cambiando l'accoglienza tra affitti a 30 notti e un nuovo ostello",
+          "url": "https://www.monzatoday.it/dossier/economia/turismo-hotel-affitti-brevi-nuovo-ostello.html",
+          "source": "MonzaToday",
+          "time": "2026-12-25T22:21:00.000Z",
+          "summary": "A Monza crescono gli affitti brevi a 30 notti e si sviluppa una nuova offerta di accoglienza oltre ai tradizionali hotel.",
+          "why": "Modifica il mercato immobiliare e la ricezione turistica e studentesca in città."
+        },
+        {
+          "title": "Monza, blitz di Juventus e Napoli per Varela: pronto l'assalto per gennaio. L'Inter lo vuole a giugno",
+          "url": "https://www.msn.com/it-it/notizie/other/monza-blitz-di-juventus-e-napoli-per-varela-pronto-lassalto-per-gennaio-linter-lo-vuole-a-giugno/ar-AA2kjua1",
+          "source": "Calciomercato.com",
+          "time": "2026-12-25T01:35:00.000Z",
+          "summary": "Juventus e Napoli si muovono concretamente per Gustavo Varela del Monza in vista del mercato di gennaio.",
+          "why": "Aggiornamenti sulle strategie della squadra del cuore. Nessuna azione richiesta se non seguire gli sviluppi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Matteo Trapasso, chi è il monzese che a Milano sforna di tutto in meno di 9 metri quadrati: \"Non so se anche a Monza avrebbe funzionato\"",
+          "url": "https://www.monzatoday.it/attualita/trama-micro-panificio-matteo-trapasso.html",
+          "source": "MonzaToday",
+          "time": "2026-12-23T22:50:00.000Z"
+        },
+        {
+          "title": "Monza, chi per il dopo Varela? Occhi in Premier League",
+          "url": "https://www.fantamaster.it/sostituto-varela-monza-calciomercato-ultime-notizie-2026-2027/",
+          "source": "FantaMaster",
+          "time": "2026-12-23T09:58:00.000Z"
+        },
+        {
+          "title": "Incendio in casa all’alba: due morti e tre feriti. Vigili del Fuoco al lavoro dalle 5",
+          "url": "https://www.mbnews.it/2026/12/incendio-in-casa-allalba-due-morti-e-tre-feriti-vigili-del-fuoco-al-lavoro-dalle-5/",
+          "source": "MBNews",
+          "time": "2026-12-23T02:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Rimborso 730 con Assegno Vidimato Spedito a Casa: Ecco in Quanto Tempo Arriva",
+          "url": "https://www.msn.com/it-it/notizie/other/rimborso-730-con-assegno-vidimato-spedito-a-casa-ecco-in-quanto-tempo-arriva/ar-AA2klqG8",
+          "source": "TuttoLavoro24",
+          "time": "2026-12-25T22:30:00.000Z",
+          "summary": "Chi presenta il 730 senza sostituto d'imposta potrebbe ricevere il rimborso Irpef tramite assegno vidimato a domicilio.",
+          "why": "Utile per capire come e quando si riceveranno i rimborsi fiscali spettanti senza sostituto."
+        },
+        {
+          "title": "Online le bozze del nuovo 730, tutte le novità del 2027",
+          "url": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2026/12/26/news/online_le_bozze_del_nuovo_730_tutte_le_novita_del_2027-425826196/",
+          "source": "la Repubblica",
+          "time": "2026-12-25T21:17:00.000Z",
+          "summary": "L'Agenzia delle Entrate rende disponibili le bozze del nuovo 730 con le novità e le aliquote fiscali del 2027.",
+          "why": "Permette di anticipare le novità fiscali e prepararsi alle future scadenze della dichiarazione dei redditi."
+        },
+        {
+          "title": "Assegno unico, gli aumenti con la rivalutazione e le nuove fasce Isee: importi e tabelle (e quando arrivano)",
+          "url": "https://www.ilmessaggero.it/economia/schede/assegno_unico_aumenti_rivalutazione_nuove_fasce_isee_come_cambia-quando_arrivano_gli_aumenti-2-9971085.html",
+          "source": "Il Messaggero",
+          "time": "2026-12-25T01:08:00.000Z",
+          "summary": "In arrivo l'adeguamento automatico dell'Assegno Unico con la rivalutazione e le nuove fasce Isee per il nuovo anno.",
+          "why": "Interessa direttamente il sostegno economico per la famiglia. Controlla la tua fascia Isee."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Rimborsi pedaggi autostradali: dal 2027 si chiedono su Flowais",
+          "url": "https://www.tecnoandroid.it/news/rimborsi-pedaggi-autostradali-dal-2027-si-chiedono-su-flowais-2037705/",
+          "source": "TecnoAndroid",
+          "time": "2026-12-25T23:30:00.000Z",
+          "summary": "A partire dal 2027 la gestione dei rimborsi per i pedaggi autostradali passerà attraverso il portale unico Flowais di Aiscat.",
+          "why": "Rilevante per chi gestisce transiti e rimborsi autostradali. Da annotare in vista del 2027."
+        },
+        {
+          "title": "Imprese, nel 2025 calano quelle attive ma cresce l’occupazione. L’Inps: oltre 16 milioni di posizioni lavorative",
+          "url": "https://ladiscussione.com/479378/economia/imprese-occupazione-inps/",
+          "source": "ladiscussione",
+          "time": "2026-12-25T15:06:00.000Z",
+          "summary": "L'Inps registra nel 2025 una diminuzione delle imprese attive a fronte di un aumento complessivo dell'occupazione.",
+          "why": "Fornisce il polso sull'andamento generale del mercato del lavoro e dell'occupazione in Italia."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "PAT * «LA BUSSOLA DEL LAVORO, IL 41° RAPPORTO SULL’OCCUPAZIONE»",
+          "url": "https://www.agenziagiornalisticaopinione.it/lancio-dagenzia-tn-aa/pat-la-bussola-del-lavoro-il-41-rapporto-sulloccupazione/",
+          "source": "Agenzia giornalistica Opinione",
+          "time": "2026-12-23T08:35:00.000Z"
+        },
+        {
+          "title": "Senegal: in Italia 113.758 residenti regolari, in aumento del 9,6 per cento in un anno",
+          "url": "https://www.agenzianova.com/news/senegal-in-italia-113-758-residenti-regolari-in-aumento-del-96-per-cento-in-un-anno/",
+          "source": "Agenzia Nova",
+          "time": "2026-12-23T04:29:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Acquario di Vibo Marina verso la gara d’appalto: incarico da oltre 134mila euro per la verifica del progetto da 8 milioni di euro",
+          "url": "https://www.ilvibonese.it/economia-e-lavoro/acquario-di-vibo-marina-verso-la-gara-dappalto-incarico-da-oltre-134mila-euro-per-la-verifica-del-progetto-da-8-milioni-di-euro-p4e3vew4",
+          "source": "Il Vibonese",
+          "time": "2026-12-25T21:16:00.000Z",
+          "summary": "Affidato l'incarico per la verifica del progetto da 8 milioni dell'Acquario di Vibo Marina in vista della gara d'appalto.",
+          "why": "Opera pubblica rilevante per il territorio vibonese e lo sviluppo turistico locale."
+        },
+        {
+          "title": "Prestigioso riconoscimento a chirurgo vibonese (NOME-FOTO)",
+          "url": "https://www.zoom24.it/news/355362311686/prestigioso-riconoscimento-chirurgo-vibonese-nome-foto",
+          "source": "Zoom24",
+          "time": "2026-12-26T08:02:00.000Z",
+          "summary": "Il chirurgo vibonese Bruno Nardo riceve un prestigioso riconoscimento per la sua attività nella sanità calabrese.",
+          "why": "Notizia di eccellenza locale che valorizza le competenze professionali del territorio di Vibo."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Calabria, Occhiuto: «La rotta si può invertire»",
+          "url": "https://www.quotidianodelsud.it/calabria/catanzaro/politica/regionale/2026/12/26/calabria-occhiuto-la-rotta-si-puo-invertire",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-26T08:11:11.000Z"
+        },
+        {
+          "title": "E-commerce, la Calabria fanalino di coda in Italia. Il 34,7% dei residenti acquista online",
+          "url": "https://www.corrieredellacalabria.it/2026/12/26/e-commerce-la-calabria-fanalino-di-coda-in-italia-il-347-dei-residenti-acquista-online/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-26T08:02:57.000Z"
+        },
+        {
+          "title": "Abuso di alcol, in Calabria una quarantina di giovanissimi al pronto soccorso",
+          "url": "https://www.zoom24.it/news/149203881478/abuso-alcol-calabria-quarantina-giovanissimi-pronto-soccorso",
+          "source": "Zoom24",
+          "time": "2026-12-26T07:39:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Gatti, mogli anticonformiste e avambracci sexy: torna “The Other Bennet Sister”",
+          "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/26/news/the_other_bennet_sister_speciale_di_natale_ella_bruccoleri_mary_moglie_contro_le_regole-425826009/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-26T04:00:00.000Z",
+          "summary": "Debuttano su Sky e in streaming su Now tre nuovi episodi della serie spinoff dedicata alla sorella di Orgoglio e pregiudizio.",
+          "why": "Segnala le nuove uscite del giorno sulle piattaforme di streaming da guardare nel weekend."
+        },
+        {
+          "title": "Taken al femminile: su Prime Video, il nuovo film in cui una madre diventa un'arma letale",
+          "url": "https://www.badtaste.it/articoli/mad-max-incontra-il-far-west-su-prime-video-un-film-brutale-tra-corse-mortali-e-guerre-per-la-sopravvivenza",
+          "source": "BadTaste",
+          "time": "2026-12-26T07:00:14.000Z",
+          "summary": "Arriva su Prime Video un nuovo film d'azione con Milla Jovovich nei panni di una madre pronta a tutto.",
+          "why": "Nuova uscita cinematografica disponibile in streaming per la serata."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Harry Potter, J.K. Rowling promuove la serie HBO e punge i film: “Stavolta abbiamo fatto le cose bene”",
+          "url": "https://www.badtaste.it/articoli/harry-potter-jk-rowling-promuove-la-serie-hbo-e-punge-i-film-stavolta-abbiamo-fatto-le-cose-bene",
+          "source": "BadTaste",
+          "time": "2026-12-26T08:30:21.000Z"
+        },
+        {
+          "title": "La serie su Harry Potter convince, J.K. Rowling al veleno: “Stavolta abbiamo fatto le cose per bene”",
+          "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/26/news/harry_potter_serie_jk_rowling_polemica_stavolta_abbiamo_fatto_le_cose_per_bene-425826300/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-26T08:26:47.000Z"
+        },
+        {
+          "title": "Chi è Laura Barth, la conduttrice del Circo di Monte Carlo su Rai 1: la laurea e il legame con la Juventus",
+          "url": "https://www.badtaste.it/articoli/chi-e-laura-barth-la-conduttrice-del-circo-di-monte-carlo-su-rai-1-la-laurea-e-il-legame-con-la-juventus",
+          "source": "BadTaste",
+          "time": "2026-12-26T08:15:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Avellino-Juve Stabia: dove vedere la partita di Serie B 2026/27 in tv e streaming",
+          "url": "https://www.calcioefinanza.it/2026/12/26/avellino-juve-stabia-serie-b-tv-streaming/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-26T07:21:04.000Z",
+          "summary": "Informazioni e dettagli sulla programmazione tv e streaming per la partita di Serie B Avellino-Juve Stabia della stagione 2026/27.",
+          "why": "Utile per i tifosi che vogliono seguire la partita in tv."
+        },
+        {
+          "title": "Calcio Serie A, per il Monza la prima dell’anno nuovo sarà contro il Diavolo",
+          "url": "https://www.msn.com/it-it/notizie/other/calcio-serie-a-per-il-monza-la-prima-dell-anno-nuovo-sar%C3%A0-contro-il-diavolo/ar-AA2kmTMQ",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-26T00:00:08.000Z",
+          "summary": "Il Monza si prepara ad affrontare il Milan per la prima partita dell'anno nuovo nel campionato di Serie A.",
+          "why": "Tratta la prossima sfida di Serie A per il Monza."
+        },
+        {
+          "title": "Inter, Marotta: 'Non possiamo subire così tanti gol'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/calcio-marotta-sul-rinnovo-di-calhanoglu-vogliamo-proseguire-con-lui_4ba018b2-2b71-42b9-b917-1d0b1e656fa6.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-25T17:09:03.000Z",
+          "summary": "Dichiarazioni del presidente dell'Inter Marotta sulla fase difensiva della squadra e sui rapporti istituzionali con il Milan e la presidenza Figc.",
+          "why": "Riporta dichiarazioni ufficiali dei vertici societari dell'Inter."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Sport in tv oggi (sabato 26 dicembre): orari e programma. Dove vedere gli eventi in streaming",
+          "url": "https://www.oasport.it/2026/12/sport-in-tv-oggi-sabato-26-dicembre-orari-e-programma-completo-come-vedere-gli-eventi-in-streaming-2/",
+          "source": "OA Sport",
+          "time": "2026-12-25T21:59:00.000Z"
+        },
+        {
+          "title": "'Stessa Fermata', auguri di Natale della Serie B Femminile diventano un cortometraggio",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/stessa-fermata-auguri-di-natale-della-serie-b-femminile-diventano-un-cortometraggio_0efba526-f792-4dcf-a8a5-f6ad84411611.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-25T14:44:21.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T14:00:04.000Z",
+          "summary": "Un bilancio sulla difficile stagione d'esordio della partnership tra Aston Martin e Honda nel campionato di Formula 1 2026.",
+          "why": "Analizza i risultati sportivi di un team di F1."
+        },
+        {
+          "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
+          "url": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T12:00:04.000Z",
+          "summary": "Guenther Steiner analizza la ristrutturazione della leadership di Red Bull in vista della stagione di Formula 1 del 2027.",
+          "why": "Approfondisce le novità manageriali e sportive in ottica futura."
+        },
+        {
+          "title": "Audi’s best and worst moments from 2026",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
+          "source": "Formula 1",
+          "time": null,
+          "summary": "Un resoconto dei momenti migliori e peggiori vissuti dal team Audi nella loro stagione d'esordio in Formula 1 nel 2026.",
+          "why": "Riassume la prima storica stagione del team Audi in F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Full 2027 Rolex 24 at Daytona entry list",
+          "url": "https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T12:46:30.000Z"
+        },
+        {
+          "title": "The only six riders to have won MotoGP titles with multiple manufacturers",
+          "url": "https://www.motorsport.com/motogp/news/the-only-six-riders-to-have-won-motogp-titles-with-more-than-one-manufacturer/10884782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T12:30:03.000Z"
+        },
+        {
+          "title": "Verstappen protégé leaves Emil Frey: DTM future with Red Bull partner brand?",
+          "url": "https://www.motorsport.com/dtm/news/verstappen-protege-leaves-emil-frey-dtm-future-with-red-bull-partner-brand/10884921/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-25T12:29:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Gli ETF su Bitcoin chiudono la settimana festiva in rialzo dopo un afflusso di 282 milioni di dollari",
+          "url": "https://www.cryptopolitan.com/it/bitcoin-etfs-holiday-week-green-282m-inflow/",
+          "source": "Cryptopolitan",
+          "time": "2026-12-25T15:08:00.000Z",
+          "summary": "Gli ETF su Bitcoin registrano un forte recupero con un afflusso di 282 milioni di dollari guidato da BlackRock e Fidelity.",
+          "why": "Segnala l'inversione di tendenza e l'andamento degli investimenti in ETF crypto a fine anno."
+        },
+        {
+          "title": "Wall Street, salgono i futures: gli investitori puntano sul rally di Natale",
+          "url": "https://www.msn.com/it-it/money/mercati/wall-street-salgono-i-futures-gli-investitori-puntano-sul-rally-di-natale/ar-AA2khhYv",
+          "source": "Milano Finanza",
+          "time": "2026-12-24T11:13:00.000Z",
+          "summary": "I mercati di Wall Street chiudono in rialzo puntando sul tradizionale rally natalizio grazie anche alla tregua commerciale USA-Cina.",
+          "why": "Offre una panoramica sull'andamento dei mercati azionari e degli ETF di riferimento."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Previsioni Citi per USD/JPY al 2027: tassi e target valutari",
+          "url": "https://it.investing.com/news/forex-news/previsioni-citi-per-usdjpy-nel-2027-tassi-e-obiettivi-valutari-3698976",
+          "source": "Investing.com Italia",
+          "time": "2026-12-26T07:33:52.000Z"
+        },
+        {
+          "title": "Coinbase: un bug ha causato il furto di una piccola somma di denaro aziendale",
+          "url": "https://it.investing.com/news/company-news/coinbase-un-bug-ha-causato-il-furto-di-una-piccola-somma-di-denaro-aziendale-3698961",
+          "source": "Investing.com Italia",
+          "time": "2026-12-25T21:16:09.000Z"
+        },
+        {
+          "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+          "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+          "source": "The Block",
+          "time": "2026-12-25T19:01:02.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù dell'1,63% a 45.787 euro. Il mercato sconta una fase mista tra i deflussi registrati dagli ETF spot guidati da BlackRock e Fidelity e i nuovi afflussi festivi di fine settimana.",
+    "etf": "Seduta piatta in concomitanza con la chiusura dei listini globali per le festività natalizie e l'attesa dei mercati per il calendario di fine anno.",
+    "perSymbol": {
+      "BTC": "Giù dell'1,63% a 45.787 euro. Il mercato sconta una fase mista tra i deflussi registrati dagli ETF spot guidati da BlackRock e Fidelity e i nuovi afflussi festivi di fine settimana.",
+      "SWDA": "Seduta piatta in concomitanza con la chiusura dei listini globali per le festività natalizie e l'attesa dei mercati per il calendario di fine anno.",
+      "CSPX": "Seduta piatta a 745,74 euro per l'indice S&P 500, bloccato dalle chiusure festive dei mercati finanziari nella sessione di fine anno.",
+      "CNDX": "Seduta piatta a 1.482,5 euro per il Nasdaq 100, privo di direzionalità a causa della chiusura delle borse per le festività natalizie."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 920,
+    "assigned": 157,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
