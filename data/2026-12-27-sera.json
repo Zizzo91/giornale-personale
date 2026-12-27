@@ -1,0 +1,633 @@
+{
+  "editionId": "2026-12-27-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-27",
+  "dateLong": "Domenica 27 dicembre",
+  "dateShort": "dom 27 dic",
+  "generatedAt": "2026-12-27T21:25:28.864Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 0.9,
+    "feels": -1.4,
+    "min": -1.3,
+    "max": 6.4,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 46340,
+        "change": 0.7131261766507758,
+        "currency": "EUR",
+        "spark": "M2.0,18.1 L6.6,14.8 L11.1,15.2 L15.7,2.7 L20.3,15.0 L24.9,15.2 L29.4,12.4 L34.0,12.6 L38.6,19.6 L43.1,26.0 L47.7,25.5 L52.3,23.3 L56.9,18.3 L61.4,12.7 L66.0,15.5 L70.6,21.9 L75.1,9.2 L79.7,12.9 L84.3,4.4 L88.9,2.0 L93.4,3.8 L98.0,2.7"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.75,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 745.74,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.5,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "10:30",
+        "event": "LaLiga Futures Gran Canaria: Giorno 1, Sessione 1",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:30",
+        "event": "Live match",
+        "league": "Serie B",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:30",
+        "event": "Modena - Palermo",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Anderlecht - Sint-Truiden",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:55",
+        "event": "Coventry City - Chelsea",
+        "league": "Premier League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Arezzo - L.R. Vicenza",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Cremonese - Ascoli",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Mantova - Padova",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Catanzaro - Empoli",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Virtus Entella - Benevento",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Südtirol - Carrarese",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "17:00",
+        "event": "LaLiga Futures Gran Canaria: Giorno 1, Sessione 2",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "18:30",
+        "event": "Le Mans - Cholet",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "6fafae8c",
+    "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+    "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+    "source": "The Block",
+    "time": "2026-12-27T18:59:19.000Z",
+    "summary": "I fondi ETF su Bitcoin ed Ethereum registrano un rimbalzo di 282 milioni di dollari nella seduta della Vigilia di Natale.",
+    "why": "Monitora i flussi di capitale istituzionale e l'andamento dei principali ETF crypto.",
+    "section": "Mercati e Bitcoin",
+    "sectionId": "mercati"
+  },
+  "tl_dr": [
+    "I fondi ETF su Bitcoin registrano un rimbalzo di 282 milioni di dollari alla vigilia di Natale.",
+    "La difficolta di mining del Bitcoin cala del 5,9%, segnando il primo anno in negativo per i miner.",
+    "Crescono i dati sui papà in congedo parentale e sui bambini coperti dal bonus asilo nido secondo l'INPS.",
+    "Nicola Brosio, esponente di Noi Moderati e sindaco di San Calogero, è il nuovo presidente della Provincia di Vibo Valentia.",
+    "Arriva la nuova serie evento in tre episodi dedicata a Oswald, il primo storico personaggio di Walt Disney."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Lissone. Cross per Tutti: 3 tappa",
+          "url": "https://www.mbnews.it/evento/lissone-cross-per-tutti-3-tappa/",
+          "source": "MBNews",
+          "time": "2026-12-26T16:00:00.000Z",
+          "summary": "Domenica 8 febbraio 2026 si correrà la terza tappa del circuito Cross per Tutti 2026, 15° edizione del circuito di corsa campestre più partecipato d’Italia. Cinque le tappe totali che si svolgeranno ...",
+          "why": ""
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Ecco “La natività der Carrobiolo” tra credo e spiritualità",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/ecco-la-nativita-der-9efbc6ef",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-27T05:12:12.000Z",
+          "summary": "Da diciotto anni l'ex bancario Osvaldo Riglioni allestisce una natività speciale per i frati Barnabiti nel cuore di Monza.",
+          "why": "Un appuntamento della tradizione cittadina a Monza, utile da conoscere per una visita locale."
+        },
+        {
+          "title": "Concerti, eventi e una città in rosa: Monza si prepara ad accogliere il Giro d'Italia",
+          "url": "https://www.monzatoday.it/sport/giro-italia-2027-autodromo-eventi-concerti-sponsor.html",
+          "source": "MonzaToday",
+          "time": "2026-12-26T10:34:00.000Z",
+          "summary": "Monza si prepara all'arrivo del Giro d'Italia con eventi, una città in rosa e un'edizione speciale del periodico comunale Tua Monza.",
+          "why": "Interessa la viabilità e gli eventi cittadini a Monza, con impatto sui servizi locali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Monza, Corsini, direttore della Reggia: «Vorrei accompagnare Mattarella e Kimi Antonelli tra le sale di Villa Reale»",
+          "url": "https://milano.corriere.it/notizie/cronaca/26_dicembre_27/monza-corsini-direttore-della-reggia-vorrei-accompagnare-mattarella-e-kimi-antonelli-tra-le-sale-di-villa-reale-79c42db9-aa77-449e-aac9-f390fe733xlk.shtml",
+          "source": "Corriere Milano",
+          "time": "2026-12-26T22:00:00.000Z"
+        },
+        {
+          "title": "Due coppe di vino per due re: la storia di Teodolinda, regina di Monza",
+          "url": "https://www.mbnews.it/2026/12/due-coppe-di-vino-per-due-re-la-storia-di-teodolinda-regina-di-monza/",
+          "source": "MBNews",
+          "time": "2026-12-26T02:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Nel 2025 crescono del +21,2% i papà in congedo parentale. Bonus nido per quasi 540 mila bambini",
+          "url": "https://www.italpress.com/nel-2025-crescono-del-212-i-papa-in-congedo-parentale-bonus-nido-per-quasi-540-mila-bambini/",
+          "source": "Italpress",
+          "time": "2026-12-27T05:43:00.000Z",
+          "summary": "Crescono del 21,2% i padri che usano il congedo parentale e aumentano i bambini che beneficiano del bonus asilo nido.",
+          "why": "Offre aggiornamenti concreti sull'accesso al bonus nido e sui congedi per la gestione familiare."
+        },
+        {
+          "title": "Congedo parentale e bonus nido: i nuovi dati INPS",
+          "url": "https://www.cemform.it/notizie/congedo-parentale-e-bonus-nido-i-nuovi-dati-inps",
+          "source": "cemform.it",
+          "time": "2026-12-23T22:24:00.000Z",
+          "summary": "L'Osservatorio INPS fotografa il boom dei padri in congedo parentale e la crescita costante del bonus asilo nido.",
+          "why": "Fornisce dati utili sulle agevolazioni per le famiglie e sui sussidi statali disponibili."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Bonus scuole paritarie 2027 fino a 1.500 euro: gli importi per fasce ISEE",
+          "url": "https://www.scuolainforma.news/bonus-scuole-paritarie-2027-fino-a-1-500-euro-gli-importi-per-fasce-isee/",
+          "source": "scuolainforma",
+          "time": "2026-12-27T07:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-27T15:41:54.000Z",
+          "summary": "Panoramica sulla manovra che tocca famiglie, imprese, lavoro, sanità, dal bollo auto al credito d'imposta per l'intelligenza artificiale.",
+          "why": "Contiene novità fiscali e lavorative che incidono direttamente sul bilancio personale e professionale."
+        },
+        {
+          "title": "Chi traina davvero l'occupazione in Italia secondo i dati INPS di settembre",
+          "url": "https://www.businesscommunity.it/blog/leggi.php?fileb=/27Dic2026chi-traina-davvero-l-039-occupazione-in-italia-secondo-i-dati-inps-di-settembre.txt",
+          "source": "BusinessCommunity.it",
+          "time": "2026-12-27T04:12:00.000Z",
+          "summary": "L'INPS ha pubblicato le ultime rilevazioni sulle dinamiche occupazionali e sullo stato di salute del mercato del lavoro italiano.",
+          "why": "Permette di monitorare l'andamento dell'occupazione e del mercato del lavoro in Italia."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Elezioni Provincia di Vibo, Nicola Brosio eletto presidente",
+          "url": "https://www.quotidianodelsud.it/calabria/vibo-valentia/politica/locale/2026/12/27/elezioni-provincia-di-vibo-nicola-brosio-eletto-presidente",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-27T20:15:33.000Z",
+          "summary": "Nicola Brosio, sindaco di San Calogero e candidato del centrodestra, è stato eletto presidente della Provincia di Vibo Valentia.",
+          "why": "Aggiornamento politico fondamentale per il territorio d'origine e la provincia di Vibo Valentia."
+        },
+        {
+          "title": "Provinciali a Vibo, Brosio vince il testa a testa con Condello. Ultimo Romeo",
+          "url": "https://www.zoom24.it/news/247988129286/provincia-brosio-vittoria-vibo-romeo-ultimo",
+          "source": "Zoom24",
+          "time": "2026-12-27T18:58:00.000Z",
+          "summary": "Nicola Brosio vince il testa a testa con Condello e diventa il nuovo presidente della Provincia di Vibo Valentia.",
+          "why": "Rilevante per seguire gli equilibri amministrativi e istituzionali dell'area vibonese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "«Vogliamo continuare il lavoro, mai avuto riserve sulla ricandidatura». Fiorita guarda al 2027 e “sfida” il centrosinistra",
+          "url": "https://www.corrieredellacalabria.it/2026/12/27/vogliamo-continuare-il-lavoro-mai-avuto-riserve-sulla-ricandidatura-fiorita-guarda-al-2027-e-sfida-il-centrosinistra/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-27T21:01:51.000Z"
+        },
+        {
+          "title": "Alle provinciali di Vibo Valentia vince il centrodestra, Brosio presidente",
+          "url": "https://www.ansa.it/calabria/notizie/2026/12/27/alle-provinciali-di-vibo-valentia-vince-il-centrodestra-brosio-presidente_5c010b56-46b6-4ed8-83b8-f50f1587f90a.html",
+          "source": "ANSA Calabria",
+          "time": "2026-12-27T19:59:07.000Z"
+        },
+        {
+          "title": "Vibo, Galati: «Brosio presidente della Provincia risultato storico per Noi Moderati»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/27/vibo-galati-brosio-presidente-della-provincia-risultato-storico-per-noi-moderati/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-27T19:31:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Oswald, una nuova serie riporta in vita lo storico personaggio di Walt Disney. Il trailer",
+          "url": "https://www.bestmovie.it/news/oswald-una-nuova-serie-riporta-in-vita-lo-storico-personaggio-di-walt-disney-il-trailer/985506/",
+          "source": "Bestmovie",
+          "time": "2026-12-27T18:48:23.000Z",
+          "summary": "Una serie evento in tre episodi intitolata Oswald riporta in schermo il primo storico personaggio creato da Walt Disney.",
+          "why": "Segnala una nuova uscita di animazione di interesse storico sulle piattaforme."
+        },
+        {
+          "title": "Far Away 2 su Canale 5, quante puntate sono e quando finisce: il ritorno di Alya e Cihan",
+          "url": "https://www.badtaste.it/articoli/far-away-2-su-canale-5-quante-puntate-sono-e-quando-finisce-il-ritorno-di-alya-e-cihan",
+          "source": "BadTaste",
+          "time": "2026-12-27T18:00:14.000Z",
+          "summary": "Annunciati i dettagli sulla programmazione e sul numero di puntate della seconda stagione della serie turca Far Away su Canale 5.",
+          "why": "Utile se segui le fiction in onda sulle reti televisive generaliste."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La serie di Harry Potter ha già corretto un errore dei film, e forse non ve ne siete nemmeno accorti",
+          "url": "https://www.bestmovie.it/news/la-serie-di-harry-potter-ha-gia-corretto-un-errore-dei-film-e-forse-non-ve-ne-siete-nemmeno-accorti/985516/",
+          "source": "Bestmovie",
+          "time": "2026-12-27T21:05:58.000Z"
+        },
+        {
+          "title": "Non è il solito thriller sui segreti di famiglia: questa serie Prime Video ha una marcia in più",
+          "url": "https://www.bestmovie.it/news/non-e-il-solito-thriller-sui-segreti-di-famiglia-questa-serie-prime-video-ha-una-marcia-in-piu/985510/",
+          "source": "Bestmovie",
+          "time": "2026-12-27T20:38:36.000Z"
+        },
+        {
+          "title": "Tokyo Drift, il garage del terzo capitolo di Fast & Furious: le sportive giapponesi che hanno fatto la storia",
+          "url": "https://www.badtaste.it/articoli/tokyo-drift-il-garage-del-terzo-capitolo-di-fast-furious-le-sportive-giapponesi-che-hanno-fatto-la-storia",
+          "source": "BadTaste",
+          "time": "2026-12-27T19:30:26.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Modena-Palermo 1-1, distanze invariate in vetta alla Serie B",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/modena-palermo-1-1-distanze-invariate-in-vetta-alla-serie-b_ad0d44f0-a065-44f4-ac80-e4c31b846e42.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-27T20:32:43.000Z",
+          "summary": "Modena e Palermo pareggiano 1-1 in Serie B, con distanze invariate in vetta. Vittorie per Verona, Mantova, Cesena, Carrarese, Entella e Avellino.",
+          "why": "Risultati e aggiornamenti della Serie B."
+        },
+        {
+          "title": "Premier League: il Manchester United vince ed esce dalla zona retrocessione",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/premier-league-il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-27T19:15:57.000Z",
+          "summary": "Il Manchester United batte 2-0 il Nottingham Forest in Premier League, uscendo momentaneamente dalla zona retrocessione tra le proteste dei tifosi all'Old Trafford.",
+          "why": "Aggiornamento di rilievo dal campionato inglese."
+        },
+        {
+          "title": "Premier League: torna Joao Pedro, fa tre gol e il Chelsea torna a vincere",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/calcio-torna-joao-pedro-fa-tre-gol-e-il-chelsea-torna-a-vincere_b19bafc5-e1c2-4b1e-a1c2-ec0251bd9a19.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-27T17:18:49.000Z",
+          "summary": "Il Chelsea torna alla vittoria in Premier League grazie a una tripletta di Joao Pedro. L'11 di Xabi Alonso supera 3-1 il Coventry.",
+          "why": "Risultati e prestazioni dei protagonisti in Premier League."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Calcio, Galliani: 'Mancini? scintilla non ancora scattata, scatterà'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/calcio-galliani-mancini-scintilla-non-ancora-scattata-scattera_22aea332-c086-4c40-bc8b-69fdc86ebdc0.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-27T19:10:54.000Z"
+        },
+        {
+          "title": "Calcio: Modena-Palermo 1-1, distanze inviariate in vetta alla B",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/calcio-modena-palermo-1-1-distanze-inviarieta-in-vetta-alla-b_e7781692-ff13-4b29-90ae-48697c1259e4.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-27T14:12:50.000Z"
+        },
+        {
+          "title": "La classifica degli spettatori allo stadio nel 2025/26: domina il calcio inglese, Serie A quarta",
+          "url": "https://www.calcioefinanza.it/2026/12/27/classifica-spettatori-stadio-2025-2026-presenze/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-27T11:00:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Verstappen seriously considered F1 retirement in 2026",
+          "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-27T11:34:37.000Z",
+          "summary": "Max Verstappen ha seriamente preso in considerazione il ritiro dalla Formula 1 nel corso del 2026, prima di annunciare il rinnovo contrattuale a Zandvoort.",
+          "why": "Importante retroscena sul futuro del pilota campione del mondo."
+        },
+        {
+          "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T15:00:04.000Z",
+          "summary": "Analisi della prima stagione in Formula 1 per Audi, descritta come un debutto solido ma senza acclamazioni particolari in un anno di transizione.",
+          "why": "Resoconto tecnico e sportivo sul nuovo costruttore in griglia."
+        },
+        {
+          "title": "Diogo Moreira apologises for drink driving incident on Christmas Eve",
+          "url": "https://www.motorsport.com/motogp/news/diogo-moreira-apologises-for-drink-driving-on-christmas-eve/10885124/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T11:02:53.000Z",
+          "summary": "Il pilota della MotoGP Diogo Moreira ha presentato le sue scuse pubbliche dopo essere stato coinvolto in un incidente stradale in stato di ebbrezza alla vigilia di Natale.",
+          "why": "Notizia di cronaca che riguarda un pilota del motomondiale."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Why a budget cap can be a \"costly\" endeavour in WEC",
+          "url": "https://www.motorsport.com/wec/news/why-a-budget-cap-can-be-a-costly-endeavour-in-wec/10884825/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T16:00:03.000Z"
+        },
+        {
+          "title": "Aston Martin warns against a budget cap in WEC",
+          "url": "https://www.autosport.com/wec/news/aston-martin-warns-against-wec-budget-cap/10885140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-27T16:00:03.000Z"
+        },
+        {
+          "title": "What people get wrong about Ai Ogura’s personality",
+          "url": "https://www.motorsport.com/motogp/news/what-people-get-wrong-about-ai-oguras-personality/10884812/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T14:00:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+          "source": "The Block",
+          "time": "2026-12-27T21:20:35.000Z",
+          "summary": "La difficoltà di mining del Bitcoin cala del 5,9% e il 2026 si avvia a essere il primo anno in negativo per i ricavi dei miner.",
+          "why": "Spiega i fattori tecnici ed economici che muovono l'andamento e la redditività di Bitcoin."
+        },
+        {
+          "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+          "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+          "source": "The Block",
+          "time": "2026-12-27T18:59:19.000Z",
+          "summary": "I fondi ETF su Bitcoin ed Ethereum registrano un rimbalzo di 282 milioni di dollari nella seduta della Vigilia di Natale.",
+          "why": "Monitora i flussi di capitale istituzionale e l'andamento dei principali ETF crypto."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Bank of America sceglie i migliori titoli dei Beni di consumo di base USA per il 2027",
+          "url": "https://it.investing.com/news/stock-market-news/bank-of-america-sceglie-i-migliori-titoli-dei-beni-di-consumo-di-base-usa-per-il-2027-3699023",
+          "source": "Investing.com Italia",
+          "time": "2026-12-27T16:26:26.000Z"
+        },
+        {
+          "title": "FINE SCONTI | 4 mosse per iniziare il 2027 alla grande: InvestingPro a 7,95 euro",
+          "url": "https://it.investing.com/news/most-popular-news/ultimi-saldi-di-fine-anno-investingpro-a-795-euro-al-mese-invece-di-1796-3696584",
+          "source": "Investing.com Italia",
+          "time": "2026-12-27T13:21:45.000Z"
+        },
+        {
+          "title": "Ultimi giorni dell’anno: Sei ancora in tempo InvestingPro a 7,95€ (risparmia 120€)",
+          "url": "https://it.investing.com/news/most-popular-news/saldi-di-natale-ti-manca-ancora-un-regalo-investingpro-a-795--risparmia-120-3697901",
+          "source": "Investing.com Italia",
+          "time": "2026-12-27T13:19:38.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo dello 0,71% a 46.340 euro, sostenuto dai flussi in entrata negli ETF crypto da 282 milioni di dollari alla vigilia di Natale.",
+    "etf": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per i mercati azionari tradizionali.",
+    "perSymbol": {
+      "BTC": "In rialzo dello 0,71% a 46.340 euro, sostenuto dai flussi in entrata negli ETF crypto da 282 milioni di dollari alla vigilia di Natale.",
+      "SWDA": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per i mercati azionari tradizionali.",
+      "CSPX": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per i mercati azionari tradizionali.",
+      "CNDX": "Seduta piatta con variazione dello 0,00%. Nessuna causa specifica nelle notizie di oggi per i mercati azionari tradizionali."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 907,
+    "assigned": 194,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
