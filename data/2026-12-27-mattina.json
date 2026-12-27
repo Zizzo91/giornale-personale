@@ -1,0 +1,634 @@
+{
+  "editionId": "2026-12-27-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-27",
+  "dateLong": "Domenica 27 dicembre",
+  "dateShort": "dom 27 dic",
+  "generatedAt": "2026-12-27T10:07:10.319Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 1.5,
+    "feels": -1,
+    "min": -1.3,
+    "max": 5.1,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 46284,
+        "change": 1.9260714062106115,
+        "currency": "EUR",
+        "spark": "M2.0,18.1 L6.6,14.8 L11.1,15.2 L15.7,2.7 L20.3,15.0 L24.9,15.2 L29.4,12.4 L34.0,12.6 L38.6,19.6 L43.1,26.0 L47.7,25.5 L52.3,23.3 L56.9,18.3 L61.4,12.7 L66.0,15.5 L70.6,21.9 L75.1,9.2 L79.7,12.9 L84.3,4.4 L88.9,2.0 L93.4,3.8 L98.0,2.4"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 131.75,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 745.74,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1482.5,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "10:30",
+        "event": "LaLiga Futures Gran Canaria: Giorno 1, Sessione 1",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:30",
+        "event": "Live match",
+        "league": "Serie B",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:30",
+        "event": "Modena - Palermo",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:30",
+        "event": "Anderlecht - Sint-Truiden",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:55",
+        "event": "Coventry City - Chelsea",
+        "league": "Premier League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Arezzo - L.R. Vicenza",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Cremonese - Ascoli",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Mantova - Padova",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Catanzaro - Empoli",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Virtus Entella - Benevento",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Südtirol - Carrarese",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "17:00",
+        "event": "LaLiga Futures Gran Canaria: Giorno 1, Sessione 2",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "18:30",
+        "event": "Le Mans - Cholet",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "a1ef74f0",
+    "title": "La sfida di Monza. Trasformare la città nell’hub dei pendolari con treni, metrò autobus e biciclette",
+    "url": "https://www.ilgiorno.it/monza-brianza/cronaca/la-sfida-di-monza-trasformare-b656b0c3",
+    "source": "Il Giorno — Monza e Brianza",
+    "time": "2026-12-27T05:40:44.000Z",
+    "summary": "Partita la progettazione esecutiva della fermata Monza Est, con l'obiettivo di trasformare la città in un hub per pendolari.",
+    "why": "Impatto diretto sulla mobilità e sui trasporti cittadini; i lavori dovrebbero concludersi nella primavera del 2027.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Monza: avviata la progettazione esecutiva della nuova fermata Monza Est per i pendolari, conclusione prevista nella primavera 2027.",
+    "Lavoro: l'INPS registra una forte crescita dei congedi parentali tra i padri e l'ampliamento del bonus asilo nido nel 2025.",
+    "Mercati: Coinbase subisce un attacco hacker il giorno di Natale con una perdita stimata di 86 milioni di dollari.",
+    "Cinema: Netflix annuncia l'arrivo della quinta stagione di Bridgerton per il 13 maggio 2026.",
+    "Lissone: la chiesa prepositurale ospita l'opera lirica La Forza del Destino nel circuito delle cattedrali."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "La Forza del Destino sbarca a Lissone. L’opera lirica più suggestiva arriva nel grande circuito delle cattedrali",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/la-forza-del-destino-sbarca-13c85f4c",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-27T04:17:33.000Z",
+          "summary": "L'opera lirica La Forza del Destino arriva nella chiesa prepositurale dei Santi Pietro e Paolo di piazza Giovanni XXIII.",
+          "why": "Un evento culturale di rilievo direttamente in città, utile da conoscere per la programmazione artistica locale."
+        },
+        {
+          "title": "cielo poco o parzialmente nuvoloso",
+          "url": "https://www.centrometeoitaliano.it/meteo/lombardia/milano/lissone/",
+          "source": "Meteo",
+          "time": "2026-12-26T01:55:00.000Z",
+          "summary": "A Lissone cielo poco nuvoloso con banchi di nebbia o foschia durante la giornata e rischio piogge nullo.",
+          "why": "Utile per pianificare gli spostamenti quotidiani in città in base alle condizioni meteorologiche."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "La sfida di Monza. Trasformare la città nell’hub dei pendolari con treni, metrò autobus e biciclette",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/la-sfida-di-monza-trasformare-b656b0c3",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-27T05:40:44.000Z",
+          "summary": "Partita la progettazione esecutiva della fermata Monza Est, con l'obiettivo di trasformare la città in un hub per pendolari.",
+          "why": "Impatto diretto sulla mobilità e sui trasporti cittadini; i lavori dovrebbero concludersi nella primavera del 2027."
+        },
+        {
+          "title": "Comuni miliardari in Brianza: la classifica dei 17 centri tra Monza e provincia dove il fatturato delle aziende pesa di più",
+          "url": "https://www.monzatoday.it/",
+          "source": "MonzaToday",
+          "time": "2026-12-26T16:00:00.000Z",
+          "summary": "Oltre quattro quinti del fatturato delle aziende della Top 1000 in Brianza si concentrano in 17 comuni, tra cui Monza.",
+          "why": "Fornisce un quadro economico concreto sulla concentrazione industriale e produttiva del territorio in cui vivi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ecco “La natività der Carrobiolo” tra credo e spiritualità",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/ecco-la-nativita-der-9efbc6ef",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-27T05:12:12.000Z"
+        },
+        {
+          "title": "Per il dolce di Natale Giorgia Palmas ha scelto una pasticceria brianzola",
+          "url": "https://www.monzatoday.it/social/giorgia-palmas-pasticceria-verga-brianza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-27T01:42:00.000Z"
+        },
+        {
+          "title": "Monza, Corsini, direttore della Reggia: «Vorrei accompagnare Mattarella e Kimi Antonelli tra le sale di Villa Reale»",
+          "url": "https://milano.corriere.it/notizie/cronaca/26_dicembre_27/monza-corsini-direttore-della-reggia-vorrei-accompagnare-mattarella-e-kimi-antonelli-tra-le-sale-di-villa-reale-79c42db9-aa77-449e-aac9-f390fe733xlk.shtml",
+          "source": "Corriere Milano",
+          "time": "2026-12-26T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Lazio. Bonus asilo nido, domanda entro il 31 dicembre: per le ricevute del 2026 c’è tempo fino ad aprile",
+          "url": "https://www.romait.it/bonus-nido-domanda-entro-il-31-dicembre-per-le-ricevute-del-2026-ce-tempo-fino-ad-aprile.html",
+          "source": "RomaIT",
+          "time": "2026-12-26T11:42:00.000Z",
+          "summary": "Per il bonus asilo nido nel Lazio la domanda va presentata entro il 31 dicembre, con documenti di spesa entro aprile.",
+          "why": "Scadenza fiscale e contributiva importante da monitorare per verificare l'accesso e rispettare i termini."
+        },
+        {
+          "title": "Welfare, 456mila congedi parentali (+10,1%) e 683.600 permessi 104 (+11%). I dati INPS",
+          "url": "https://www.orizzontescuola.it/welfare-456mila-congedi-parentali-101-e-683-600-permessi-104-11-i-dati-inps/",
+          "source": "Orizzonte Scuola",
+          "time": "2026-12-26T07:32:00.000Z",
+          "summary": "I dati INPS mostrano nel 2025 un aumento del 10,1% dei congedi parentali e l'ampliamento della platea del bonus nido.",
+          "why": "Aggiornamento sui sostegni familiari statali per valutare l'accesso ai contributi e alle agegvolazioni."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Congedo parentale e bonus nido: i nuovi dati INPS",
+          "url": "https://www.cemform.it/notizie/congedo-parentale-e-bonus-nido-i-nuovi-dati-inps",
+          "source": "cemform.it",
+          "time": "2026-12-23T22:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "GIUSEPPE SANTOLI * ECONOMIA: «LE SFIDE DEL MERCATO DEL LAVORO IN ITALIA E IN TRENTINO»",
+          "url": "https://www.agenziagiornalisticaopinione.it/lettere-al-direttore/giuseppe-santoli-economia-le-sfide-del-mercato-del-lavoro-in-italia-e-in-trentino/",
+          "source": "Agenzia giornalistica Opinione",
+          "time": "2026-12-26T15:01:00.000Z",
+          "summary": "L'Annuario Istat 2026 e i dati Eurostat sulla disoccupazione offrono un quadro contraddittorio del mercato del lavoro italiano.",
+          "why": "Offre una panoramica sull'andamento dell'occupazione e della produttività nel Paese."
+        },
+        {
+          "title": "Rimborso pedaggio autostradale: Flowais unifica le richieste",
+          "url": "https://www.tecnoandroid.it/news/rimborso-pedaggio-autostradale-flowais-unifica-le-richieste-2039097/",
+          "source": "TecnoAndroid",
+          "time": "2026-12-26T05:49:00.000Z",
+          "summary": "Con Flowais il rimborso pedaggio autostradale passa da un unico portale, richieste dalla fine di gennaio 2027 e verifiche da giugno.",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lavoro, Calderone: “Agito per un mercato più moderno, trasparente, giusto e inclusivo”",
+          "url": "https://www.agenzianova.com/news/lavoro-calderone-agito-per-un-mercato-piu-moderno-trasparente-giusto-e-inclusivo/",
+          "source": "Agenzia Nova",
+          "time": "2026-12-24T01:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Oltre il «Natale fatto»: ripartire da Nazareth per curare le ferite delle nostre famiglie",
+          "url": "https://www.corrieredellacalabria.it/2026/12/27/oltre-il-natale-fatto-ripartire-da-nazareth-per-curare-le-ferite-delle-nostre-famiglie/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-27T08:35:52.000Z",
+          "summary": "Il racconto evangelico di Maria e Giuseppe che varcano la soglia del Tempio L'articolo Oltre il «Natale fatto»: ripartire da Nazareth per curare le ferite delle nostre famiglie proviene da Corriere della Calabria .",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "In Calabria calano le sofferenze bancarie ma resta alto il rischio usura",
+          "url": "https://www.quotidianodelsud.it/calabria/cronache/statistiche/2026/12/27/in-calabria-calano-le-sofferenze-bancarie-ma-resta-alto-il-rischio-usura",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-27T08:16:56.000Z"
+        },
+        {
+          "title": "Gioia Tauro, la città si mobilità per il “no” al raddoppio dell’inceneritore",
+          "url": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/nera/2026/12/27/gioia-tauro-la-citta-si-mobilita-per-il-no-al-raddoppio-dellinceneritore",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-27T08:07:22.000Z"
+        },
+        {
+          "title": "Imminente attacco in Libano, l’Idf ordina l’evacuazione",
+          "url": "https://www.corrieredellacalabria.it/2026/12/27/imminente-attacco-in-libano-lidf-ordina-levacuazione/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-27T07:49:51.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "“Bridgerton” diventa queer, Francesca si innamora di Michaela nella prossima storia",
+          "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/27/news/bridgerton_diventa_queer_francesca_si_innamora_di_michaela_shonda_rhimes_netflix_serie_tv-425828043/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-27T09:01:00.000Z",
+          "summary": "La quinta stagione della serie Bridgerton arriverà su Netflix il prossimo 13 maggio, con una svolta narrativa per Francesca.",
+          "why": "Segnala la data di uscita ufficiale di una delle serie più attese sulle piattaforme di streaming."
+        },
+        {
+          "title": "Su Netflix, il ritorno della serie crime che sfida Big Little Lies: due omicidi in un paradiso innevato",
+          "url": "https://www.badtaste.it/articoli/su-netflix-il-ritorno-della-serie-crime-che-sfida-big-little-lies-due-omicidi-in-un-paradiso-innevato",
+          "source": "BadTaste",
+          "time": "2026-12-27T09:00:44.000Z",
+          "summary": "La seconda stagione della serie crime Gli omicidi di Åre debutta su Netflix con una nuova indagine in un contesto innevato.",
+          "why": "Un'indicazione utile sulle nuove uscite e sui cataloghi delle piattaforme di streaming."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ascolti tv del 26 dicembre 2026: “Festival del Circo” e “Il Volo – Uno per Tutti”",
+          "url": "https://www.sorrisi.com/tv/ascolti/ascolti-tv-del-26-dicembre-2026-festival-del-circo-e-il-volo-uno-per-tutti/",
+          "source": "TV Sorrisi e Canzoni",
+          "time": "2026-12-27T09:18:26.000Z"
+        },
+        {
+          "title": "Ultimo, il grande concerto di Tor Vergata arriva su Rai 1: scaletta, ospiti e il record dei 250mila spettatori",
+          "url": "https://www.badtaste.it/articoli/ultimo-il-grande-concerto-di-tor-vergata-arriva-su-rai-1-scaletta-ospiti-e-il-record-dei-250mila-spettatori",
+          "source": "BadTaste",
+          "time": "2026-12-27T09:16:43.000Z"
+        },
+        {
+          "title": "Uomini e Donne, Elena De Simei lasciata a Natale da Fabrizio: la replica dell'ex cavaliere",
+          "url": "https://movieplayer.it/news/uomini-e-donne-elena-de-simei-fabrizio-andrisani-rottura-natale_172640/",
+          "source": "Movieplayer",
+          "time": "2026-12-27T09:11:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie B: scontro al vertice tra Modena e Palermo",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/serie-b-il-derby-campano-avellino-juve-stabia-apre-il-19mo-turno_ad0d44f0-a065-44f4-ac80-e4c31b846e42.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-27T09:43:01.000Z",
+          "summary": "Il Modena e il Palermo si sfidano in un match di vertice in Serie B, mentre l'Avellino ha superato la Juve Stabia con un netto 6-0 nell'anticipo della 19ma giornata.",
+          "why": "Aggiornamenti sui risultati e sulla classifica della Serie B."
+        },
+        {
+          "title": "Reggina: da domani il gruppo torna al lavoro in vista del Licata",
+          "url": "https://www.msn.com/it-it/notizie/other/reggina-da-domani-il-gruppo-torna-al-lavoro-in-vista-del-licata/ar-AA2koOHA",
+          "source": "Gazzetta del Sud - Reggio Calabria",
+          "time": "2026-12-27T00:35:00.000Z",
+          "summary": "La Reggina riprende gli allenamenti in vista della prossima sfida contro il Licata, con la possibile convocazione dei recuperati Jallow e Reis.",
+          "why": "Notizie sulla squadra e recuperi infortunati."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Cremonese-Ascoli: dove vedere la partita di Serie B 2026/27 in tv e streaming",
+          "url": "https://www.calcioefinanza.it/2026/12/27/cremonese-ascoli-serie-b-tv-e-streaming/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-27T10:00:24.000Z"
+        },
+        {
+          "title": "Cesena-Pisa: dove vedere la partita di Serie B 2026/27 in tv e streaming",
+          "url": "https://www.calcioefinanza.it/2026/12/27/cesena-pisa-serie-b-tv-streaming/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-27T10:00:22.000Z"
+        },
+        {
+          "title": "Sampdoria-Hellas Verona: dove vedere la partita di Serie B 2026/27 in tv e streaming",
+          "url": "https://www.calcioefinanza.it/2026/12/27/sampdoria-hellas-verona-serie-b-tv-streaming/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-27T10:00:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "FIA pleased with one aspect of F1's 2026 regulations: \"We do get things right at times\"",
+          "url": "https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-27T09:54:44.000Z",
+          "summary": "La FIA esprime soddisfazione per alcuni aspetti delle nuove regolazioni tecniche di Formula 1 per il 2026, sia per quanto riguarda il telaio che la power unit.",
+          "why": "Aggiornamenti normativi e tecnici sulla F1 2026."
+        },
+        {
+          "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
+          "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-26T20:00:04.000Z",
+          "summary": "Bernie Collins elogia il lavoro di Laurent Mekies nella trasformazione delle fortune e delle prestazioni della Red Bull.",
+          "why": "Approfondimento sulle dinamiche manageriali in Formula 1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
+          "url": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T10:00:02.000Z"
+        },
+        {
+          "title": "The one aspect of F1's rule change that hasn't been as bad as feared",
+          "url": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T09:44:35.000Z"
+        },
+        {
+          "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-26T17:48:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "source": "The Block",
+          "time": "2026-12-26T18:12:39.000Z",
+          "summary": "Coinbase ha perso 86 milioni di dollari a causa di un attacco hacker avvenuto il giorno di Natale sfruttando un bug nei depositi.",
+          "why": "Notizia di rilievo sulla sicurezza delle piattaforme di criptovalute e sull'andamento del settore."
+        },
+        {
+          "title": "Bitcoin si mantiene vicino a $49.000 tra preoccupazioni sui tassi e liquidità",
+          "url": "https://it.investing.com/news/cryptocurrency-news/bitcoin-si-mantiene-vicino-a-49000-tra-preoccupazioni-sui-tassi-e-liquidita-3699008",
+          "source": "Investing.com Italia",
+          "time": "2026-12-27T03:42:15.000Z",
+          "summary": "Il prezzo di Bitcoin si mantiene vicino alla soglia dei 49.000 dollari tra le preoccupazioni legate ai tassi e alla liquidità.",
+          "why": "Monitora l'andamento del mercato crypto e i fattori macroeconomici che muovono i prezzi."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Musk: SpaceX darà due azioni ai nuovi conti aperti per i bambini",
+          "url": "https://it.investing.com/news/stock-market-news/musk-spacex-dara-due-azioni-ai-nuovi-conti-aperti-per-i-bambini-3699006",
+          "source": "Investing.com Italia",
+          "time": "2026-12-27T03:09:24.000Z"
+        },
+        {
+          "title": "SK Hynix avvia la produzione di massa dei chip HBM4E di nuova generazione",
+          "url": "https://it.investing.com/news/stock-market-news/sk-hynix-avvia-la-produzione-di-massa-dei-chip-hbm4e-di-nuova-generazione-3699004",
+          "source": "Investing.com Italia",
+          "time": "2026-12-27T00:25:33.000Z"
+        },
+        {
+          "title": "Coinbase colpita da un attacco hacker il giorno di Natale tramite un bug nei depositi",
+          "url": "https://it.investing.com/news/cryptocurrency-news/coinbase-colpita-da-un-attacco-hacker-il-giorno-di-natale-tramite-un-bug-nei-depositi-3699001",
+          "source": "Investing.com Italia",
+          "time": "2026-12-26T22:21:26.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo dell'1,93% a 46.284 euro, Bitcoin si mantiene vicino ai massimi tra preoccupazioni sui tassi e liquidità, nonostante le notizie sugli hacker a Coinbase.",
+    "etf": "Seduta piatta a 131,75 euro per l'indice MSCI World: nessun dato macro o notizia rilevante oggi sui mercati globali in questo giorno di festa.",
+    "perSymbol": {
+      "BTC": "In rialzo dell'1,93% a 46.284 euro, Bitcoin si mantiene vicino ai massimi tra preoccupazioni sui tassi e liquidità, nonostante le notizie sugli hacker a Coinbase.",
+      "SWDA": "Seduta piatta a 131,75 euro per l'indice MSCI World: nessun dato macro o notizia rilevante oggi sui mercati globali in questo giorno di festa.",
+      "CSPX": "Seduta piatta a 745,74 euro per l'S&P 500: nessun elemento di rilievo nei flussi informativi odierni in grado di muovere i listini USA.",
+      "CNDX": "Seduta piatta a 1.482,5 euro per il Nasdaq 100: assenza di notizie macroeconomiche o di settore significative nella seduta odierna."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "5 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 62,
+    "sourcesFail": 5,
+    "fetched": 870,
+    "assigned": 198,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Bestmovie",
+        "error": "fetch failed"
+      }
+    ]
+  }
+}
