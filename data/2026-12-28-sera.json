@@ -1,0 +1,649 @@
+{
+  "editionId": "2026-12-28-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-28",
+  "dateLong": "Lunedì 28 dicembre",
+  "dateShort": "lun 28 dic",
+  "generatedAt": "2026-12-28T20:46:44.309Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 4.4,
+    "feels": 1.7,
+    "min": 0.1,
+    "max": 10.5,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 45545,
+        "change": -2.498190831889776,
+        "currency": "EUR",
+        "spark": "M2.0,14.8 L6.6,15.2 L11.1,2.7 L15.7,15.0 L20.3,15.2 L24.9,12.4 L29.4,12.6 L34.0,19.6 L38.6,26.0 L43.1,25.5 L47.7,23.3 L52.3,18.3 L56.9,12.7 L61.4,15.5 L66.0,21.9 L70.6,9.2 L75.1,12.9 L79.7,4.4 L84.3,2.0 L88.9,3.8 L93.4,4.0 L98.0,6.7"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.25,
+        "change": 0.38,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-28"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 749.07,
+        "change": 0.45,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-28"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1494.8,
+        "change": 0.83,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-28"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "10:30",
+        "event": "LaLiga Futures Gran Canaria: Giorno 2",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Altrincham - Barrow",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Woking - Yeovil",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Carlisle United - Hartlepool United",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Tamworth - Kidderminster",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Fylde - Gateshead",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Sutton - Southend",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Worthing - Aldershot",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "17:30",
+        "event": "Oberstdorf: HS137 uomini: Qualificazioni",
+        "league": "",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:30",
+        "event": "LaLiga Futures Gran Canaria: Quarti di finale",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:45",
+        "event": "Porto - Nacional",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "cabda399",
+    "title": "Autostrade, rimborsi dei pedaggi da gennaio 2027: quando spettano, come richiederli e quali disagi danno diritto al risarcimento",
+    "url": "https://www.msn.com/it-it/notizie/other/autostrade-rimborsi-dei-pedaggi-da-gennaio-2027-quando-spettano-come-richiederli-e-quali-disagi-danno-diritto-al-risarcimento/ar-AA2ktU4i",
+    "source": "Il Mattino",
+    "time": "2026-12-28T08:55:33.000Z",
+    "summary": "Dal 1° gennaio 2027 cambiano i rimborsi dei pedaggi autostradali per disagi e cantieri.",
+    "why": "Interessa direttamente chi viaggia e lavora sulle autostrade; spiega quando e come chiedere il risarcimento.",
+    "section": "Lavoro e CCNL",
+    "sectionId": "lavoro"
+  },
+  "tl_dr": [
+    "Dal 1° gennaio 2027 partono i nuovi rimborsi dei pedaggi autostradali per cantieri e disagi.",
+    "A Monza il parco di via Cremona vedrà la nascita di una nuova area fitness a febbraio.",
+    "Regione Lombardia ha gestito in modo diretto oltre 3,3 miliardi di fondi Pnrr.",
+    "Il Vietnam ha concesso a Sacom Crypto Asset Exchange la prima licenza per exchange crypto.",
+    "Raoul Bova lascia Don Matteo a causa di motivi economici e di rinnovamento editoriale."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza, il pattinaggio mondiale senza casa: “Da 55 anni portiamo la città sul podio, ora serve una palestra”",
+          "url": "https://www.mbnews.it/2026/12/monza-il-pattinaggio-mondiale-senza-casa-da-55-anni-portiamo-la-citta-sul-podio-ora-serve-una-palestra/",
+          "source": "MBNews",
+          "time": "2026-12-28T06:54:00.000Z",
+          "summary": "Astro Roller Skating promuove il progetto di un nuovo impianto da 4,5 milioni a Sant'Albino per il pattinaggio.",
+          "why": "Riguarda gli impianti sportivi e la vita cittadina di Monza; utile per seguire le opere locali."
+        },
+        {
+          "title": "Monza, i Giardini NEI cambiano volto: a febbraio partono i lavori per la nuova area fitness",
+          "url": "https://www.mbnews.it/2026/12/monza-i-giardini-nei-cambiano-volto-a-febbraio-partono-i-lavori-per-la-nuova-area-fitness/",
+          "source": "MBNews",
+          "time": "2026-12-28T03:07:00.000Z",
+          "summary": "A febbraio partono i lavori da oltre 300mila euro per la nuova area fitness e calisthenics ai Giardini NEI.",
+          "why": "Interessa la riqualificazione degli spazi pubblici a Monza, con nuove strutture sportive nel parco."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Verso Monza Milan, non si placa l’emergenza infortuni: Amorim può recuperare solo Rabiot",
+          "url": "https://www.msn.com/it-it/notizie/other/verso-monza-milan-non-si-placa-l-emergenza-infortuni-amorim-pu%C3%B2-recuperare-solo-rabiot/ar-AA2ktIBD",
+          "source": "Milan News 24",
+          "time": "2026-12-28T06:25:00.000Z"
+        },
+        {
+          "title": "Beni confiscati in Brianza, 388 immobili tra amministrazione e riuso: cosa è già aperto e cosa no",
+          "url": "https://www.monzatoday.it/dossier/potere/beni-confiscati-monza-brianza-dati-anbsc-progetti-riuso.html",
+          "source": "MonzaToday",
+          "time": "2026-12-27T16:00:00.000Z"
+        },
+        {
+          "title": "Due coppe di vino per due re: la storia di Teodolinda, regina di Monza",
+          "url": "https://www.mbnews.it/2026/12/due-coppe-di-vino-per-due-re-la-storia-di-teodolinda-regina-di-monza/",
+          "source": "MBNews",
+          "time": "2026-12-26T02:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Regione Lombardia, raggiunti tutti gli obiettivi e i target del Pnrr",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/28/regione-lombardia-raggiunti-tutti-gli-obiettivi-e-i-target-del-pnrr_ce82d244-a9b2-42e2-b5e4-c792d34264fc.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-28T15:23:54.000Z",
+          "summary": "Regione Lombardia ha raggiunto tutti gli obiettivi del Pnrr gestendo direttamente oltre 3,3 miliardi.",
+          "why": "Misura l'impatto dei fondi Pnrr sul territorio lombardo e lo stato degli investimenti regionali."
+        },
+        {
+          "title": "Decadenza assegno unico, tutti i casi e cosa fare per non perdere i soldi",
+          "url": "https://www.money.it/decadenza-assegno-unico-tutti-i-casi-e-cosa-fare-per-non-perdere-i-soldi",
+          "source": "Money.it",
+          "time": "2026-12-28T10:44:00.000Z",
+          "summary": "Guida ai casi di decadenza dell'assegno unico e alle azioni da compiere per evitare la perdita dei fondi.",
+          "why": "Fornisce indicazioni pratiche per non perdere il sussidio familiare e gestire correttamente i requisiti."
+        },
+        {
+          "title": "Nel 2025 crescono i papà in congedo parentale, in aumento i bonus nido",
+          "url": "https://lasesia.vercelli.it/home/2026/12/28/news/nel-2025-crescono-i-papa-in-congedo-parentale-in-aumento-i-bonus-nido-131409/",
+          "source": "La Sesia",
+          "time": "2026-12-28T07:05:00.000Z",
+          "summary": "L'INPS registra nel 2025 una crescita dei papà in congedo parentale e un aumento dei bonus nido.",
+          "why": "Utile per monitorare l'accesso ai bonus per la famiglia e i congedi disponibili."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Autostrade, rimborsi dei pedaggi da gennaio 2027: quando spettano, come richiederli e quali disagi danno diritto al risarcimento",
+          "url": "https://www.msn.com/it-it/notizie/other/autostrade-rimborsi-dei-pedaggi-da-gennaio-2027-quando-spettano-come-richiederli-e-quali-disagi-danno-diritto-al-risarcimento/ar-AA2ktU4i",
+          "source": "Il Mattino",
+          "time": "2026-12-28T08:55:33.000Z",
+          "summary": "Dal 1° gennaio 2027 cambiano i rimborsi dei pedaggi autostradali per disagi e cantieri.",
+          "why": "Interessa direttamente chi viaggia e lavora sulle autostrade; spiega quando e come chiedere il risarcimento."
+        },
+        {
+          "title": "Istat, Italia al decimo posto in Ue per costo del lavoro e retribuzione lorda",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/istat-italia-al-decimo-posto-in-ue-per-costo-del-lavoro-e-retribuzione-lorda_84f222fb-3580-45bf-96be-d361379ba739.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T13:37:44.000Z",
+          "summary": "L'Istat colloca l'Italia al decimo posto in Ue per costo del lavoro e retribuzione lorda oraria a 30,1 euro.",
+          "why": "Offre un quadro aggiornato sulle retribuzioni e sul costo del lavoro in Italia."
+        },
+        {
+          "title": "Istat, nel 2024 costo del lavoro medio orario a 30,5 euro",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/istat-nel-2024-costo-del-lavoro-medio-orario-a-305-euro_49369309-b7b0-411e-b6c3-c0ca877d3a98.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T10:43:27.000Z",
+          "summary": "Il costo del lavoro medio orario nel 2024 si attesta a 30,5 euro, con una spesa annuale per dipendente a 46.502 euro.",
+          "why": "Dato ufficiale Istat utile per comprendere l'andamento del mercato del lavoro e della produttività."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T18:23:11.000Z"
+        },
+        {
+          "title": "Prezzo del gas oltre 66 euro con temperature più fredde nei prossimi giorni",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T14:42:45.000Z"
+        },
+        {
+          "title": "Il gas si mantiene sotto i 64 euro sulla piazza Ttf di Amsterdam",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-si-mantiene-sotto-i-64-euro-sulla-piazza-ttf-di-amsterdam_db71a22c-12dd-4cd1-b602-cce6cb6f53d1.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T07:08:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Crisi Usa-Cuba, la Calabria attiva una task force per i medici",
+          "url": "https://www.zoom24.it/news/327445024262/crisi-usa-cuba-la-calabria-attiva-una-task-force-per-i-medici",
+          "source": "Zoom24",
+          "time": "2026-12-28T18:36:00.000Z",
+          "summary": "La Regione Calabria attiva una task force a tutela degli oltre 320 medici cubani negli ospedali.",
+          "why": "Fornisce aggiornamenti sulla sanità locale in Calabria e sulle decisioni dell'amministrazione regionale."
+        },
+        {
+          "title": "San Giovanni in Fiore, l’attacco delle liste a sostegno di Marco Ambrogio: «Barile mente sui conti comunali»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/28/san-giovanni-in-fiore-lattacco-delle-liste-a-sostegno-di-marco-ambrogio-barile-mente-sui-conti-comunali/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-28T18:14:15.000Z",
+          "summary": "A San Giovanni in Fiore le liste di centrodestra replicano sulle risorse del Pnrr e sui conti comunali.",
+          "why": "Notizia di cronaca amministrativa e politica locale utile per seguire la gestione dei fondi pubblici."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Uomo in pericolo di vita, volo militare da Lamezia a Milano per tentare di salvarlo",
+          "url": "https://www.corrieredellacalabria.it/2026/12/28/uomo-in-pericolo-di-vita-volo-militare-da-lamezia-a-milano-per-tentare-di-salvarlo/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-28T20:29:11.000Z"
+        },
+        {
+          "title": "Ragazza pronta a lanciarsi dal ponte, il coraggio di un passante la salva: tragedia evitata in Calabria",
+          "url": "https://www.zoom24.it/news/121286594054/ragazza-pronta-a-lanciarsi-dal-ponte-il-coraggio-di-un-passante-la-salva-tragedia-evitata-in-calabria",
+          "source": "Zoom24",
+          "time": "2026-12-28T20:21:00.000Z"
+        },
+        {
+          "title": "Atto vandalico in Calabria: danneggiata la struttura di ricerca dell'Università",
+          "url": "https://www.zoom24.it/news/190006070790/atto-vandalico-in-calabria-danneggiata-la-struttura-di-ricerca-delluniversit",
+          "source": "Zoom24",
+          "time": "2026-12-28T20:08:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Don Matteo, Raoul Bova dice addio alla fiction Rai dopo quattro anni: “Avrei voluto salutarvi in un altro modo”",
+          "url": "https://www.badtaste.it/articoli/don-matteo-raoul-bova-dice-addio-alla-fiction-rai-dopo-quattro-anni-avrei-voluto-salutarvi-in-un-altro-modo",
+          "source": "BadTaste",
+          "time": "2026-12-28T20:44:35.000Z",
+          "summary": "Raoul Bova annuncia l'addio alla fiction Don Matteo dopo quattro anni a causa delle scelte della produzione.",
+          "why": "Informa sui cambiamenti nei palinsesti delle principali serie TV italiane."
+        },
+        {
+          "title": "Raoul Bova, addio a “Don Matteo”: “Non è stata una mia scelta”",
+          "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/28/news/raoul_bova_addio_don_matteo-425831483/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-28T19:30:02.000Z",
+          "summary": "Raoul Bova conferma l'uscita da Don Matteo per motivi economici e di rinnovamento editoriale.",
+          "why": "Dettaglio ulteriore sull'addio alla nota serie TV trasmessa dalla Rai."
+        },
+        {
+          "title": "C’è Posta per Te 2027, il ritorno su Canale 5: data, ospiti e attesa per Maria De Filippi",
+          "url": "https://www.tvblog.it/post/ce-posta-per-te-2027-il-ritorno-su-canale-5-data-ospiti-e-attesa-per-maria-de-filippi",
+          "source": "TvBlog",
+          "time": "2026-12-28T19:00:30.000Z",
+          "summary": "Il ritorno di C'è Posta per Te è previsto su Canale 5 a partire da sabato 9 gennaio 2027.",
+          "why": "Segnala la data di messa in onda di un programma di prima serata sulle reti Mediaset."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Antebellum è tratto da una storia vera? L’incubo del regista e gli orrori della schiavitù americana",
+          "url": "https://www.badtaste.it/articoli/antebellum-e-tratto-da-una-storia-vera-lincubo-del-regista-e-gli-orrori-della-schiavitu-americana",
+          "source": "BadTaste",
+          "time": "2026-12-28T20:45:54.000Z"
+        },
+        {
+          "title": "Dune – Parte due, come finisce il film? La scelta di Paul e il significato dell’ultima scena con Chani",
+          "url": "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani",
+          "source": "BadTaste",
+          "time": "2026-12-28T20:30:15.000Z"
+        },
+        {
+          "title": "È ora di riscoprire questo avvincente thriller di Clint Eastwood ingiustamente sottovaluto",
+          "url": "https://www.bestmovie.it/news/e-ora-di-riscoprire-questo-avvincente-thriller-di-clint-eastwood-ingiustamente-sottovaluto/985565/",
+          "source": "Bestmovie",
+          "time": "2026-12-28T20:23:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Lecce, ecco Calabro 'ho realizzato un sogno, ora la salvezza'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/lecce-calabro-nuovo-allenatore-del-lecce-ho-realizzato-il-mio-sogno_fb612e1d-cb04-449b-a88e-ad4e710a63ec.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-28T18:00:46.000Z",
+          "summary": "Il Lecce ufficializza l'arrivo di Calabro come nuovo allenatore con l'obiettivo della salvezza in Serie A.",
+          "why": "Ufficialità del cambio in panchina in Serie A."
+        },
+        {
+          "title": "Malfatti nuovo allenatore dell'Empoli",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/malfatti-nuovo-allenatore-dellempoli_b6f4b45d-e545-48f6-add9-a2abf950a2b0.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-28T15:19:17.000Z",
+          "summary": "Malfatti è il nuovo allenatore dell'Empoli, con Tonelli confermato nello staff tecnico in qualità di vice.",
+          "why": "Ufficialità del nuovo allenatore dell'Empoli."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Calcio: a Mbappé il Globe Soccer Award 2026, CR7 il migliore di sempre",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-mbappe-vince-il-globe-soccer-award-2026-come-miglior-giocatore_16af670d-5f6e-4209-8cd2-3be926492f8c.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-28T19:48:32.000Z"
+        },
+        {
+          "title": "Calcio: il Cagliari in cerca di una punta, in pole Vitinha e Bonazzoli",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-il-cagliari-in-cerca-di-una-punta-in-pole-vitinha-e-bonazzoli_df3cdb89-7af4-483e-b9db-9261dcd78532.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-28T15:45:09.000Z"
+        },
+        {
+          "title": "Calcio: giudice sportivo, cinque squalificati in Serie B",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-giudice-sportivo-cinque-squalificati-in-serie-b_6d5f5395-97be-4c35-9131-e631d463fcae.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-28T13:25:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
+          "url": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-28T17:00:05.000Z",
+          "summary": "Il pilota di Formula 1 della Red Bull, Isack Hadjar, ha espresso entusiasmo dopo che Max Verstappen ha ricordato il tempo sul giro della sua prima pole position.",
+          "why": "Notizia ufficiale sui piloti Red Bull in F1."
+        },
+        {
+          "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+          "url": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-28T20:25:41.000Z",
+          "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed…",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-28T19:00:04.000Z"
+        },
+        {
+          "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
+          "url": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-28T18:00:03.000Z"
+        },
+        {
+          "title": "F1 2026 recap: Haas making steps forward despite turmoil",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-28T17:55:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+          "source": "The Block",
+          "time": "2026-12-28T18:45:16.000Z",
+          "summary": "Il Vietnam ha concesso la prima licenza per exchange crypto alla Sacom Crypto Asset Exchange.",
+          "why": "Monitora le novità regolatorie internazionali nel settore delle criptovalute."
+        },
+        {
+          "title": "Come investono i super ricchi nel 2027: più azioni e oro, meno credito privato e tecnologia",
+          "url": "https://www.wallstreetitalia.com/come-investono-i-super-ricchi-nel-2027-piu-azioni-e-oro-meno-credito-privato-e-tecnologia/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-28T14:00:01.000Z",
+          "summary": "L'indagine UBS sui miliardari mostra per il 2027 una preferenza per azioni e oro rispetto al credito privato.",
+          "why": "Fornisce indicazioni sulle strategie di allocazione dei capitali e sull'andamento dei mercati globali."
+        },
+        {
+          "title": "Risparmio gestito, novembre in rosso per 9,7 mld. Pesano deflussi sui fondi obbligazionari",
+          "url": "https://www.wallstreetitalia.com/risparmio-gestito-novembre-in-rosso-per-97-mld-pesano-deflussi-sui-fondi-obbligazionari/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-28T12:32:40.000Z",
+          "summary": "Il risparmio gestito registra a novembre deflussi netti per 9,7 miliardi, frenato dai fondi obbligazionari.",
+          "why": "Aggiornamento sull'andamento del risparmio e dei mercati finanziari italiani."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "PREZZO SHOCK | Uno sconto così NON RITORNA PIU’ nel 2027: InvestingPro a 1,83 €",
+          "url": "https://it.investing.com/news/most-popular-news/saldi-di-fine-anno--uno-sconto-cosi-non-ritorna-nel-2027-investingpro-a-183--3699384",
+          "source": "Investing.com Italia",
+          "time": "2026-12-28T19:01:24.000Z"
+        },
+        {
+          "title": "Disney nel mirino di DAZN mentre lo streamer valuta una cessione",
+          "url": "https://it.investing.com/news/stock-market-news/disney-nel-mirino-di-dazn-mentre-lo-streamer-valuta-una-cessione-3699496",
+          "source": "Investing.com Italia",
+          "time": "2026-12-28T16:34:08.000Z"
+        },
+        {
+          "title": "Cuba, l’esilio dorato di Trump secondo Intermonte",
+          "url": "https://www.wallstreetitalia.com/opinioni/cuba-lesilio-dorato-di-trump-secondo-intermonte/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-28T16:09:06.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in calo del 2,50% nelle 24h. Nel settore crypto si segnala che Strategy ha interrotto gli acquisti di bitcoin spendendo 243 milioni per un buyback di STRC, mentre Strive ne ha aggiunti 94 e il Vietnam ha concesso a SCEX…",
+    "etf": "Indice in rialzo dello 0,38% nella seduta. Sulle borse sviluppate pesano le dinamiche globali, con l'indagine UBS sui miliardari che evidenzia una crescente preferenza per l'aumento dell'esposizione azionaria per il prossimo anno.",
+    "perSymbol": {
+      "BTC": "Bitcoin in calo del 2,50% nelle 24h. Nel settore crypto si segnala che Strategy ha interrotto gli acquisti di bitcoin spendendo 243 milioni per un buyback di STRC, mentre Strive ne ha aggiunti 94 e il Vietnam ha concesso a SCEX…",
+      "SWDA": "Indice in rialzo dello 0,38% nella seduta. Sulle borse sviluppate pesano le dinamiche globali, con l'indagine UBS sui miliardari che evidenzia una crescente preferenza per l'aumento dell'esposizione azionaria per il prossimo anno.",
+      "CSPX": "S&P 500 in progresso dello 0,45% in seduta. Il mercato azionario statunitense si muove in territorio positivo in un contesto influenzato anche da tensioni geopolitiche internazionali, come la rottura dei rapporti diplomatici tra…",
+      "CNDX": "Nasdaq 100 in rialzo dello 0,83% nella seduta odierna. Il comparto tecnologico guida i guadagni dei listini azionari sviluppati, nonostante le strategie dei grandi patrimoni tendano a rimodulare i pesi tra le diverse asset class."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1000,
+    "assigned": 278,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
