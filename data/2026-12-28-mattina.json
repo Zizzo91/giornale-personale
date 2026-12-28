@@ -1,0 +1,648 @@
+{
+  "editionId": "2026-12-28-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-28",
+  "dateLong": "Lunedì 28 dicembre",
+  "dateShort": "lun 28 dic",
+  "generatedAt": "2026-12-28T09:42:09.593Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 2.4,
+    "feels": -0.4,
+    "min": 0.1,
+    "max": 9.3,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 45217,
+        "change": -2.502482963553074,
+        "currency": "EUR",
+        "spark": "M2.0,14.8 L6.6,15.2 L11.1,2.7 L15.7,15.0 L20.3,15.2 L24.9,12.4 L29.4,12.6 L34.0,19.6 L38.6,26.0 L43.1,25.5 L47.7,23.3 L52.3,18.3 L56.9,12.7 L61.4,15.5 L66.0,21.9 L70.6,9.2 L75.1,12.9 L79.7,4.4 L84.3,2.0 L88.9,3.8 L93.4,4.0 L98.0,7.9"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.09,
+        "change": 0.26,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-28"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 748.49,
+        "change": 0.37,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-28"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1492,
+        "change": 0.64,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-28"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "10:30",
+        "event": "LaLiga Futures Gran Canaria: Giorno 2",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Altrincham - Barrow",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Woking - Yeovil",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Carlisle United - Hartlepool United",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Tamworth - Kidderminster",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Fylde - Gateshead",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Sutton - Southend",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:00",
+        "event": "Worthing - Aldershot",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "17:30",
+        "event": "Oberstdorf: HS137 uomini: Qualificazioni",
+        "league": "",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:30",
+        "event": "LaLiga Futures Gran Canaria: Quarti di finale",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:45",
+        "event": "Porto - Nacional",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "171700c6",
+    "title": "Bonus asilo nido fino a 3.600 euro: domande entro il 31 dicembre, chi può ancora richiederlo, cosa deve fare chi lo ha richiesto e quando inviare le ricevute",
+    "url": "https://www.ascuolaoggi.com/post/bonus-asilo-nido-fino-a-3600-euro-domande-entro-il-31-dicembre-chi-puo-ancora-richiederlo-e-quando",
+    "source": "ascuolaoggi",
+    "time": "2026-12-26T16:00:00.000Z",
+    "summary": "Scadono il 31 dicembre le domande per il bonus asilo nido fino a 3.600 euro e l'invio delle relative ricevute.",
+    "why": "Ultimi giorni per richiedere il contributo statale per i figli sotto i tre anni. Verifica subito la scadenza.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Scade il 31 dicembre la domanda per il bonus asilo nido fino a 3.600 euro: verifica i requisiti ISEE e invia le ricevute.",
+    "Il film Bentornati al Sud con Bisio e Siani conquista il box office natalizio battendo gli incassi al cinema.",
+    "A Monza un imprenditore denuncia multe ingiuste per disabili a causa del Cude non attivo in Ztl.",
+    "Prysmian acquisisce il business in fibra ottica di TKH Group per 225 milioni di euro.",
+    "Pagamenti dell'Assegno Unico di gennaio 2027 in arrivo con possibili variazioni di calendario."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza, la città che inciampa sui diritti dei disabili: “Io, la gamba paralizzata e quelle due multe”",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/diritti-negati-disabili-svnjyo0k",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-28T01:00:00.000Z",
+          "summary": "Un imprenditore denuncia multe ricevute a Monza per un permesso Cude non attivo in Ztl durante due visite mediche.",
+          "why": "Riguarda la mobilità e i servizi a Monza. Verifica lo stato del tuo contrassegno disabili se transiti in Ztl."
+        },
+        {
+          "title": "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti",
+          "url": "https://www.msn.com/it-it/notizie/other/milan-rabiot-verso-il-recupero-resta-in-dubbio-per-il-monza-quattro-assenti/ar-AA2krHML",
+          "source": "Fantamagazine",
+          "time": "2026-12-27T23:53:19.000Z",
+          "summary": "Infortunati Milan verso la gara con il Monza: Rabiot cerca il recupero, fuori Chukwueze, Gabbia, Pietro Terracciano e Saelemaekers. Chi schierare.",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Beni confiscati in Brianza, 388 immobili tra amministrazione e riuso: cosa è già aperto e cosa no",
+          "url": "https://www.monzatoday.it/dossier/potere/beni-confiscati-monza-brianza-dati-anbsc-progetti-riuso.html",
+          "source": "MonzaToday",
+          "time": "2026-12-27T16:00:00.000Z"
+        },
+        {
+          "title": "Monza, Corsini, direttore della Reggia: «Vorrei accompagnare Mattarella e Kimi Antonelli tra le sale di Villa Reale»",
+          "url": "https://milano.corriere.it/notizie/cronaca/26_dicembre_27/monza-corsini-direttore-della-reggia-vorrei-accompagnare-mattarella-e-kimi-antonelli-tra-le-sale-di-villa-reale-79c42db9-aa77-449e-aac9-f390fe733xlk.shtml",
+          "source": "Corriere Milano",
+          "time": "2026-12-26T22:00:00.000Z"
+        },
+        {
+          "title": "Due coppe di vino per due re: la storia di Teodolinda, regina di Monza",
+          "url": "https://www.mbnews.it/2026/12/due-coppe-di-vino-per-due-re-la-storia-di-teodolinda-regina-di-monza/",
+          "source": "MBNews",
+          "time": "2026-12-26T02:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Bonus asilo nido fino a 3.600 euro: domande entro il 31 dicembre, chi può ancora richiederlo, cosa deve fare chi lo ha richiesto e quando inviare le ricevute",
+          "url": "https://www.ascuolaoggi.com/post/bonus-asilo-nido-fino-a-3600-euro-domande-entro-il-31-dicembre-chi-puo-ancora-richiederlo-e-quando",
+          "source": "ascuolaoggi",
+          "time": "2026-12-26T16:00:00.000Z",
+          "summary": "Scadono il 31 dicembre le domande per il bonus asilo nido fino a 3.600 euro e l'invio delle relative ricevute.",
+          "why": "Ultimi giorni per richiedere il contributo statale per i figli sotto i tre anni. Verifica subito la scadenza."
+        },
+        {
+          "title": "Assegno unico di gennaio 2027, quando arriva il pagamento e quanto pesa la rivalutazione",
+          "url": "https://quifinanza.it/fisco-tasse/bonus-fiscali/assegno-unico-gennaio-2027/1029389/",
+          "source": "QuiFinanza",
+          "time": "2026-12-27T23:54:00.000Z",
+          "summary": "Definito il calendario dell'Assegno unico di gennaio 2027 e le modalità di rivalutazione degli importi.",
+          "why": "Incide direttamente sulle entrate familiari mensili. Controlla le date previste per il pagamento."
+        },
+        {
+          "title": "Rimborso 730 senza IBAN, arriva l'assegno postale: come incassarlo e cosa fare se scade",
+          "url": "https://www.traderlink.it/notizie/finanza-personale/rimborso-730-senza-iban-arriva-l-assegno-postale-come-incassarlo-e-cosa-fare-se-scade-26360QZPMYWPSV0",
+          "source": "Traderlink",
+          "time": "2026-12-27T23:51:00.000Z",
+          "summary": "In assenza di IBAN, il rimborso del 730 arriva tramite assegno postale: ecco come incassarlo.",
+          "why": "Utile se non hai registrato un conto corrente per la ricezione dei rimborsi fiscali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Inps: crescono i padri in congedo parentale (+21,2% nel 2025). Bonus nido per quasi 540mila bambini",
+          "url": "https://www.aise.it/il-paese/inps-crescono-i-padri-in-congedo-parentale-212-nel-2025.-bonus-nido-per-quasi-540mila-bambini/241128/176",
+          "source": "Agenzia Internazionale Stampa Estero",
+          "time": "2026-12-27T12:10:00.000Z"
+        },
+        {
+          "title": "Congedi parentali, permessi 104 e bonus nido in crescita: i nuovi dati Inps 2026 e perché aumentano i papà a casa",
+          "url": "https://www.businessonline.it/news/congedi-parentali-permessi-104-e-bonus-nido-in-crescita-i-nuovi-dati-inps-2026-e-perche-aumentano-i-papa-a-casa_n90055.html",
+          "source": "BusinessOnline",
+          "time": "2026-12-27T02:47:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Lavoro femminile, nel Catanzarese occupate meno di quattro donne su dieci",
+          "url": "https://www.catanzaroinforma.it/cronaca/2026/12/28/lavoro-femminile-nel-catanzarese-occupate-meno-di-quattro-donne-su-dieci/438401/",
+          "source": "Catanzaro Informa",
+          "time": "2026-12-28T00:37:00.000Z",
+          "summary": "Il rapporto Cnel-Istat evidenzia il divario nell'occupazione femminile nel Mezzogiorno, con dati critici in Calabria.",
+          "why": "Offre un quadro aggiornato sul mercato del lavoro e sull'occupazione nelle regioni meridionali."
+        },
+        {
+          "title": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_b550733f-e8ac-4429-a520-edd55062e19a.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T07:48:29.000Z",
+          "summary": "I contratti future sul mese di gennaio guadagnano l'1,4%",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il gas si mantiene sotto i 64 euro sulla piazza Ttf di Amsterdam",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-si-mantiene-sotto-i-64-euro-sulla-piazza-ttf-di-amsterdam_db71a22c-12dd-4cd1-b602-cce6cb6f53d1.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T07:08:29.000Z"
+        },
+        {
+          "title": "Lavoro, in Calabria il divario di genere raggiunge 25,4 punti: inattiva oltre il 60% delle donne",
+          "url": "https://www.reggiotoday.it/economia/calabria-gender-gap-rilevante-percentuale-donne-inattive.html",
+          "source": "ReggioToday",
+          "time": "2026-12-27T23:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Provincia di Vibo, Occhiuto si congratula con Brosio: «Con la Regione avvieremo una stagione di collaborazione»",
+          "url": "https://www.zoom24.it/news/514276101638/provincia-vibo-occhiuto-congratula-brosio-regione-avvieremo-stagione-collaborazione",
+          "source": "Zoom24",
+          "time": "2026-12-28T09:03:12.000Z",
+          "summary": "Nicola Brosio è il nuovo presidente della Provincia di Vibo Valentia, con l'avvio di una collaborazione regionale.",
+          "why": "Cronaca e amministrazione locale della provincia di Vibo Valentia e Pizzo."
+        },
+        {
+          "title": "«Da Palazzo Razza alla Provincia di Vibo: il declino politico di Romeo». L’opposizione: «Il Pd lo ha sacrificato»",
+          "url": "https://www.zoom24.it/news/67599502854/palazzo-razza-provincia-vibo-romeo-opposizione-pd",
+          "source": "Zoom24",
+          "time": "2026-12-28T09:40:24.000Z",
+          "summary": "Il terzo posto di Enzo Romeo nelle elezioni per la presidenza della Provincia di Vibo Valentia diventa il punto di partenza di un duro affondo politico da parte dei gruppi consiliari di opposizione...",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Cuba sotto attacco, Tajani: «Non ci sia escalation»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/28/cuba-sotto-attacco-tajani-non-ci-sia-escalation/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-28T09:13:45.000Z"
+        },
+        {
+          "title": "Provinciali Vibo, Italia Viva: \"La vittoria era alla nostra portata. Le divisioni hanno favorito il centrodestra\"",
+          "url": "https://www.zoom24.it/news/239398194694/provinciali-vibo-italia-viva-vittoria-nostra-portata-divisioni-centrodestra",
+          "source": "Zoom24",
+          "time": "2026-12-28T09:10:00.000Z"
+        },
+        {
+          "title": "I 100 Calabresi da celebrare nel 2026",
+          "url": "https://www.corrieredellacalabria.it/2026/12/28/i-100-calabresi-da-celebrare-nel-2026/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-28T08:58:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Bentornati al Sud con Bisio e Siani è il campione d'incassi del Natale al cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-con-bisio-e-siani-e-il-campione-dincassi-del-natale-al-cinema_567ba076-8cb2-43d0-b2db-35f88da905bd.html",
+          "source": "ANSA Cinema",
+          "time": "2026-12-28T09:18:00.000Z",
+          "summary": "Bentornati al Sud con Bisio e Siani è campione d'incassi al botteghino italiano per il primo weekend natalizio.",
+          "why": "Segnala il film di maggiore successo in sala in questo periodo."
+        },
+        {
+          "title": "Sekiro, la recensione dei primi episodi dell’anime: un adattamento feroce e poetico che sa di Kurosawa",
+          "url": "https://movieplayer.it/articoli/sekiro-no-defeat-recensione-primi-episodi-anime-crunchyroll_38382/",
+          "source": "Movieplayer",
+          "time": "2026-12-28T08:00:00.000Z",
+          "summary": "Dal 6 gennaio arrivano su Crunchyroll i primi episodi dell'anime Sekiro: No Defeat.",
+          "why": "Novità in arrivo sulle piattaforme streaming per gli appassionati di animazione."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Forbidden Fruit, Yildiz passa al contrattacco: il 29 dicembre ha inizio la vendetta contro Cagatay e Kumru",
+          "url": "https://www.bestmovie.it/news/forbidden-fruit-puntata-29-dicembre-2026-anticipazioni/985530/",
+          "source": "Bestmovie",
+          "time": "2026-12-28T09:31:47.000Z"
+        },
+        {
+          "title": "Forbidden Fruit, trame dal 28 dicembre al 2 gennaio: Yildiz tenta di incastrare Cagatay",
+          "url": "https://movieplayer.it/news/forbidden-fruit-anticipazioni-28-dicembre-2-gennaio_172652/",
+          "source": "Movieplayer",
+          "time": "2026-12-28T09:26:54.000Z"
+        },
+        {
+          "title": "La città ideale, da Chengdu a Shenzhen: le metropoli del futuro che Massimiliano Ossini racconta su Rai 3",
+          "url": "https://www.badtaste.it/articoli/la-citta-ideale-da-chengdu-a-shenzhen-le-metropoli-del-futuro-che-massimiliano-ossini-racconta-su-rai-3",
+          "source": "BadTaste",
+          "time": "2026-12-28T09:23:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Monza-Milan, precedenti e dove vederla in tv e streaming",
+          "url": "https://milanvibes.it/news-milan-monza-precedenti-dove-vederla-tv-streaming-serie-a/",
+          "source": "milanvibes",
+          "time": "2026-12-28T00:52:00.000Z",
+          "summary": "Monza e Milan si sfidano il 2 gennaio per la diciassettesima giornata del campionato di Serie A: ecco dove vederla e quando.",
+          "why": "Partita di cartello di Serie A tra Monza e Milan."
+        },
+        {
+          "title": "Ciao ciao 2026, la Reggina rilancia le sue ambizioni",
+          "url": "https://reggio.gazzettadelsud.it/articoli/calcio/2026/12/28/ciao-ciao-2026-la-reggina-rilancia-le-sue-ambizioni-7fa5c9ea-3265-478e-815b-ce9797bccc43/",
+          "source": "Gazzetta del Sud - Reggio Calabria",
+          "time": "2026-12-28T00:24:00.000Z",
+          "summary": "La Reggina saluta tra i rimpianti un anno che avrebbe potuto regalare più gioie e punta dritto alla promozione con una nuova società solida.",
+          "why": "Aggiornamento sulle ambizioni stagionali della Reggina."
+        },
+        {
+          "title": "Calcio: Guinea, il ct Duarte lascia denunciando il mancato pagamento degli stipendi",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-guinea-il-ct-duarte-lascia-denunciando-il-mancato-pagamento-degli-stipendi_210e8e16-0186-4f9e-be43-197788023e24.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-28T01:00:06.000Z",
+          "summary": "Il ct della Guinea, Duarte, lascia la panchina denunciando il mancato pagamento degli stipendi per diversi mesi.",
+          "why": "Notizia ufficiale di dimissioni di un commissario tecnico."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Calcio, Galliani: 'Mancini? scintilla non ancora scattata, scatterà'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/calcio-galliani-mancini-scintilla-non-ancora-scattata-scattera_22aea332-c086-4c40-bc8b-69fdc86ebdc0.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-27T19:10:54.000Z"
+        },
+        {
+          "title": "Calcio: Modena-Palermo 1-1, distanze inviariate in vetta alla B",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/calcio-modena-palermo-1-1-distanze-inviarieta-in-vetta-alla-b_e7781692-ff13-4b29-90ae-48697c1259e4.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-27T14:12:50.000Z"
+        },
+        {
+          "title": "La classifica degli spettatori allo stadio nel 2025/26: domina il calcio inglese, Serie A quarta",
+          "url": "https://www.calcioefinanza.it/2026/12/27/classifica-spettatori-stadio-2025-2026-presenze/",
+          "source": "Calcio e Finanza",
+          "time": "2026-12-27T11:00:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "The factors behind Red Bull's slow start to F1 2026",
+          "url": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-28T09:14:06.000Z",
+          "summary": "Analisi sui fattori che hanno determinato il difficile inizio di stagione della Red Bull nel campionato di Formula 1 2026.",
+          "why": "Approfondimento tecnico sul rendimento del top team Red Bull."
+        },
+        {
+          "title": "This is how close Max Verstappen really came to retiring from F1 in 2026",
+          "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T11:30:14.000Z",
+          "summary": "Dettagli su quanto vicino sia andato Max Verstappen al ritiro dalla Formula 1 nel corso della stagione 2026 prima del rinnovo.",
+          "why": "Importante retroscena di mercato e sul futuro di Max Verstappen."
+        },
+        {
+          "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+          "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T23:47:31.000Z",
+          "summary": "Jody Scheckter analizza la motivazione e la passione di Lewis Hamilton nel continuare a correre in Formula 1 dopo venti stagioni.",
+          "why": "Commento sulle motivazioni a lungo termine di Lewis Hamilton."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "The three factors behind Red Bull's slow start to F1 2026",
+          "url": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-28T09:12:14.000Z"
+        },
+        {
+          "title": "Pro skater Zion Wright tries his hand as a NASCAR Jackman - and 48 million people watched",
+          "url": "https://www.motorsport.com/culture/news/pro-skater-zion-wright-tries-his-hand-as-a-nascar-jackman-and-48-million-people-watched/10884601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-28T00:25:36.000Z"
+        },
+        {
+          "title": "Why a budget cap can be a \"costly\" endeavour in WEC",
+          "url": "https://www.motorsport.com/wec/news/why-a-budget-cap-can-be-a-costly-endeavour-in-wec/10884825/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-27T16:00:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Prysmian acquisisce il business della fibra ottica di TKH Group per 225 milioni di euro",
+          "url": "https://www.wallstreetitalia.com/news/prysmian-acquisisce-il-business-della-fibra-ottica-di-tkh-group-per-225-milioni-di-euro/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-28T08:16:49.000Z",
+          "summary": "Prysmian ha sottoscritto un accordo per l'acquisizione del business della fibra ottica di TKH Group per 225 milioni.",
+          "why": "Operazione industriale rilevante per i mercati e la multinazionale dei cavi."
+        },
+        {
+          "title": "Snam cede Bioenerys Agri al consorzio F2i-Femo Gas per 429 milioni di euro",
+          "url": "https://www.wallstreetitalia.com/news/snam-cede-bioenerys-agri-al-consorzio-f2i-femo-gas-per-429-milioni-di-euro/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-28T08:20:57.000Z",
+          "summary": "Snam cede Bioenerys Agri al consorzio F2i-Femo Gas per 429 milioni di euro nell'ottica di razionalizzazione.",
+          "why": "Notizia finanziaria strategica riguardante una delle principali società energetiche italiane."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Prysmian acquisisce il business in fibra ottica di TKH Group per 225 milioni",
+          "url": "https://it.investing.com/news/stock-market-news/prysmian-acquisisce-il-business-in-fibra-ottica-di-tkh-group-per-225-milioni-3699104",
+          "source": "Investing.com Italia",
+          "time": "2026-12-28T08:42:46.000Z"
+        },
+        {
+          "title": "Un 2027 tra rebus AI e nuove opportunità di crescita secondo Kairos",
+          "url": "https://www.wallstreetitalia.com/opinioni/un-2027-tra-rebus-ai-e-nuove-opportunita-di-crescita-secondo-kairos/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-28T08:41:53.000Z"
+        },
+        {
+          "title": "Giappone: produzione industriale in rialzo dello 0,2% a novembre. Frenano invece le vendite al dettaglio",
+          "url": "https://www.wallstreetitalia.com/news/giappone-produzione-industriale-in-rialzo-dello-02-a-novembre-atteso-un-forte-rimbalzo-a-gennaio/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-28T08:24:30.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù del 2.50% a causa dei movimenti di Bitcoin legati a Mt. Gox, che ha trasferito 1,66 miliardi di dollari in nuovi wallet dopo una pausa di sei mesi.",
+    "etf": "In rialzo dello 0.26% in una seduta caratterizzata da pochi spunti operativi per il clima festivo, nonostante i futures USA in calo legati alla stretta sui chip.",
+    "perSymbol": {
+      "BTC": "Giù del 2.50% a causa dei movimenti di Bitcoin legati a Mt. Gox, che ha trasferito 1,66 miliardi di dollari in nuovi wallet dopo una pausa di sei mesi.",
+      "SWDA": "In rialzo dello 0.26% in una seduta caratterizzata da pochi spunti operativi per il clima festivo, nonostante i futures USA in calo legati alla stretta sui chip.",
+      "CSPX": "In rialzo dello 0.37% in una sessione di scambi ridotti per le festività di fine anno e in attesa dei prossimi dati macroeconomici globali.",
+      "CNDX": "In rialzo dello 0.64% nonostante le tensioni geopolitiche e la stretta sui chip che frena l'ultima settimana dell'anno sui mercati azionari globali."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 948,
+    "assigned": 194,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
