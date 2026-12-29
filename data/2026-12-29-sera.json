@@ -1,0 +1,635 @@
+{
+  "editionId": "2026-12-29-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-29",
+  "dateLong": "Martedì 29 dicembre",
+  "dateShort": "mar 29 dic",
+  "generatedAt": "2026-12-29T19:53:12.192Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 2.6,
+    "feels": 0.4,
+    "min": 1.3,
+    "max": 10.4,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 44937,
+        "change": -1.1750115713731049,
+        "currency": "EUR",
+        "spark": "M2.0,15.2 L6.6,2.7 L11.1,15.0 L15.7,15.2 L20.3,12.4 L24.9,12.6 L29.4,19.6 L34.0,26.0 L38.6,25.5 L43.1,23.3 L47.7,18.3 L52.3,12.7 L56.9,15.5 L61.4,21.9 L66.0,9.2 L70.6,12.9 L75.1,4.4 L79.7,2.0 L84.3,3.8 L88.9,4.0 L93.4,4.5 L98.0,9.8"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.66,
+        "change": 0.31,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-29"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 751.52,
+        "change": 0.33,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-29"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1504.9,
+        "change": 0.68,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-29"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "06:00",
+        "event": "Serie B",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:00",
+        "event": "LaLiga Futures Gran Canaria: Semifinali",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:40",
+        "event": "Fenerbahce - Panathinaikos…",
+        "league": "",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:30",
+        "event": "LaLiga Futures Gran Canaria: Finali",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:00",
+        "event": "Forest Green - Solihull Moors",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:25",
+        "event": "Tottenham - Brighton",
+        "league": "Premier League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:45",
+        "event": "Boston - Harrogate",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:45",
+        "event": "Wealdstone - Eastleigh",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:10",
+        "event": "Everton - Manchester City",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:45",
+        "event": "Benfica - Sporting Lisbona",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "b07cf036",
+    "title": "Quanto è cambiata Monza dal 2022? Il Comune mette online opere, costi e risultati",
+    "url": "https://www.mbnews.it/2026/12/quanto-e-cambiata-monza-dal-2022-il-comune-mette-online-opere-costi-e-risultati/",
+    "source": "MBNews",
+    "time": "2026-12-29T08:07:00.000Z",
+    "summary": "Il Comune di Monza pubblica una piattaforma online per rendicontare lo stato di cinquanta opere, costi e risultati dal 2022.",
+    "why": "Posso verificare direttamente come vengono spesi i soldi pubblici e l'andamento dei lavori in città.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Il Comune di Monza rende disponibili online i dati su opere e costi dal 2022.",
+    "Il Tesoro pianifica l'emissione di tre nuovi titoli BTP nel primo trimestre del 2027.",
+    "Accordo per la solidarietà difensiva che riduce l'orario per 543 lavoratori in Calabria.",
+    "Novità in arrivo per l'assegno ordinario di invalidità con domande semplificate da gennaio.",
+    "Ul Papurot a Lissone: due giornate di festa dedicate al dolce tradizionale della Befana."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Lissone. Ul Papurot: due giornate di festa per l’Epifania",
+          "url": "https://www.mbnews.it/evento/lissone-ul-papurot-due-giornate-di-festa-per-lepifania/",
+          "source": "MBNews",
+          "time": "2026-12-28T10:12:00.000Z",
+          "summary": "Torna a Lissone l'appuntamento con Ul Papurot, due giornate di festa dedicate alla preparazione del tipico dolce della Befana.",
+          "why": "Interessa la vita della mia città e gli eventi tradizionali locali a cui posso partecipare."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Quanto è cambiata Monza dal 2022? Il Comune mette online opere, costi e risultati",
+          "url": "https://www.mbnews.it/2026/12/quanto-e-cambiata-monza-dal-2022-il-comune-mette-online-opere-costi-e-risultati/",
+          "source": "MBNews",
+          "time": "2026-12-29T08:07:00.000Z",
+          "summary": "Il Comune di Monza pubblica una piattaforma online per rendicontare lo stato di cinquanta opere, costi e risultati dal 2022.",
+          "why": "Posso verificare direttamente come vengono spesi i soldi pubblici e l'andamento dei lavori in città."
+        },
+        {
+          "title": "Nuova tecnica al San Gerardo di Monza, una rete speciale per evitare complicazioni dopo gli interventi chirurgici addominali",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/san-gerardo-laparocele-sxnzcrpf",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-29T12:01:25.000Z",
+          "summary": "Il San Gerardo di Monza adotta una nuova rete chirurgica per evitare complicazioni dopo gli interventi addominali.",
+          "why": "Riguarda i servizi sanitari d'eccellenza e l'innovazione medica nel principale ospedale del territorio."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Monza, fermato senza patente e assicurazione: in auto marijuana e una katana",
+          "url": "https://www.mbnews.it/2026/12/monza-fermato-senza-patente-e-assicurazione-in-auto-marijuana-e-una-katana/",
+          "source": "MBNews",
+          "time": "2026-12-29T08:25:00.000Z"
+        },
+        {
+          "title": "Il dolore di Monza per Andrea Ferro: fissati i funerali del giovane centauro",
+          "url": "https://www.mbnews.it/2026/12/andrea-ferro-funerali-monza/",
+          "source": "MBNews",
+          "time": "2026-12-29T08:15:00.000Z"
+        },
+        {
+          "title": "Milan, Rabiot ci sarà contro il Monza? Le condizioni e come sta",
+          "url": "https://www.calciomercato.com/notizie/milan-rabiot-ci-sara-contro-il-monza-le-condizioni-e-come-sta/blte3ae09ad6136ec7a",
+          "source": "Calciomercato.com",
+          "time": "2026-12-29T07:56:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Chi compie 18 anni nel 2027 può ricevere l’assegno unico direttamente sul proprio conto",
+          "url": "https://www.investireoggi.it/chi-compie-18-anni-nel-2027-puo-ricevere-lassegno-unico-direttamente-sul-proprio-conto/",
+          "source": "InvestireOggi.it",
+          "time": "2026-12-29T07:06:00.000Z",
+          "summary": "Chi compie 18 anni nel 2027 può richiedere all'INPS di ricevere l'assegno unico direttamente sul proprio conto corrente.",
+          "why": "Misura economica rilevante per i giovani maggiorenni; devo verificare i requisiti per l'accredito diretto."
+        },
+        {
+          "title": "Assegno ordinario di invalidità: dal 4 gennaio domanda più semplice",
+          "url": "https://www.soldionline.it/notizie/economia-politica/assegno-ordinario-di-invalidita-dal-4-gennaio-domanda-piu-semplice",
+          "source": "SoldiOnline",
+          "time": "2026-12-29T03:56:00.000Z",
+          "summary": "Dal 4 gennaio 2027 la domanda per l'assegno ordinario di invalidità sarà più semplice grazie all'introduzione di campi precompilati.",
+          "why": "Semplifica le procedure burocratiche per l'accesso alla prestazione previdenziale."
+        },
+        {
+          "title": "Bonus mamme e famiglie 2027, tutte le novità",
+          "url": "https://www.vanityfair.it/article/bonus-mamme-e-famiglie-2027-tutte-le-novita",
+          "source": "Vanity Fair Italia",
+          "time": "2026-12-28T21:30:00.000Z",
+          "summary": "Tra le novità del 2027 figurano l'aumento del bonus per madri lavoratrici, voucher babysitter e contributi per gli asili nido.",
+          "why": "Contiene agevolazioni e bonus fiscali per la famiglia a cui poter eventualmente accedere."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Assegno Unico gennaio 2027: data di pagamento, importi e cosa cambia",
+          "url": "https://tg24.sky.it/economia/2026/12/29/assegno-unico-gennaio-2027-pagamento",
+          "source": "Sky TG24",
+          "time": "2026-12-28T23:01:00.000Z"
+        },
+        {
+          "title": "Tovo San Giacomo, tre contributi per le famiglie: domande entro il 31 gennaio",
+          "url": "https://www.albengacorsara.it/2026/12/28/tovo-san-giacomo-bandi-famiglie-affitti-asili-nido-trasporto-disabili-2026/",
+          "source": "AlbengaCorsara News",
+          "time": "2026-12-28T01:41:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Sindacati scrivono al ministero del Lavoro, anticipare incontro sull'ex Ilva",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/sindacati-scrivono-al-ministero-del-lavoro-anticipare-incontro-sullex-ilva_402758c3-25b7-4fdc-8a19-63ebaa7fa2eb.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-29T12:47:33.000Z",
+          "summary": "Data del 27 gennaio è \"eccessivamente distante rispetto all'urgenza della situazione\"",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il gas inverte la rotta e scende sotto i 65 euro sul Ttf di Amsterdam",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/il-gas-inverte-la-rotta-e-scende-sotto-i-65-euro-sul-ttf-di-amsterdam_4c79a65c-16c1-40f3-a78c-1086293349d7.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-29T12:32:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Vibo, nuova luce per Piazza San Leoluca: il Duomo torna a splendere",
+          "url": "https://www.zoom24.it/news/125581561350/vibo-nuova-luce-per-piazza-san-leoluca-il-duomo-torna-a-splendere",
+          "source": "Zoom24",
+          "time": "2026-12-29T19:51:07.000Z",
+          "summary": "Piazza San Leoluca a Vibo Valentia si rinnova grazie a un nuovo impianto di illuminazione che valorizza il Duomo.",
+          "why": "Riguarda il decoro urbano e la valorizzazione del territorio di origine della mia famiglia."
+        },
+        {
+          "title": "Konecta R, solidarietà difensiva per 543 lavoratori calabresi. Orario ridotto dell’80%",
+          "url": "https://www.corrieredellacalabria.it/2026/12/29/konecta-solidarieta-difensiva-543-lavoratori-calabria-orario-ridotto/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-29T19:47:16.000Z",
+          "summary": "Sottoscritto l'accordo di solidarietà difensiva per 543 lavoratori di Konecta R in Calabria, con riduzione d'orario fino a marzo 2027.",
+          "why": "Segnala la situazione occupazionale e le vertenze sindacali rilevanti per la regione."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Trasferta Anci a Verona per i consiglieri di Vibo: dodici liquidazioni per viaggio e soggiorno",
+          "url": "https://www.zoom24.it/news/258725547526/trasferta-anci-a-verona-per-i-consiglieri-di-vibo-dodici-liquidazioni-per-viaggio-e-soggiorno",
+          "source": "Zoom24",
+          "time": "2026-12-29T19:39:00.000Z"
+        },
+        {
+          "title": "Konecta R, siglata la Solidarietà difensiva per 543 lavoratori calabresi",
+          "url": "https://www.ansa.it/calabria/notizie/2026/12/29/konecta-r-siglata-la-solidarieta-difensiva-per-543-lavoratori-calabresi_bc89198a-d190-49a8-9063-a981bf5ca81f.html",
+          "source": "ANSA Calabria",
+          "time": "2026-12-29T19:34:18.000Z"
+        },
+        {
+          "title": "Fratelli d’Italia, Fausto De Angelis lascia la presidenza del circolo cittadino di Vibo",
+          "url": "https://www.quotidianodelsud.it/calabria/vibo-valentia/politica/politica/2026/12/29/fratelli-ditalia-fausto-de-angelis-lascia-la-presidenza-del-circolo-cittadino-di-vibo",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-29T19:27:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Sanremo 2027, la Gialappa’s Band svela cosa non vedremo al ControFestival e punge i giornalisti",
+          "url": "https://www.badtaste.it/articoli/sanremo-2027-la-gialappas-band-svela-cosa-non-vedremo-al-controfestival-e-punge-i-giornalisti",
+          "source": "BadTaste",
+          "time": "2026-12-29T18:41:11.000Z",
+          "summary": "Giorgio Gherarducci anticipa le novità del ControFestival di Sanremo 2027 organizzato dalla Gialappa's Band.",
+          "why": "Offre aggiornamenti sui programmi di intrattenimento televisivo previsti per la prossima stagione."
+        },
+        {
+          "title": "Su “Don Matteo” due verità opposte, ed è caccia al successore di Raoul Bova",
+          "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/29/news/su_don_matteo_due_verita_opposte_ed_e_caccia_al_successore_di_raoul_bova-425833763/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-29T17:14:52.000Z",
+          "summary": "Continuano le discussioni e le interpretazioni sul futuro della serie televisiva Don Matteo e sull'eredità del personaggio.",
+          "why": "Aggiorna sulle novità delle principali fiction e serie TV trasmesse in Italia."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Francesca Eastwood svela l’ultima foto scattata a papà Clint: “Nei suoi occhi una luce speciale”",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/29/news/francesca_eastwood_svela_l_ultima_foto_scattata_a_papa_clint_nei_suoi_occhi_una_luce_speciale-425834202/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-29T19:51:49.000Z"
+        },
+        {
+          "title": "Il lupo e il leone è ispirato a una storia vera? La verità sull'amicizia tra i due protagonisti",
+          "url": "https://www.badtaste.it/articoli/il-lupo-e-il-leone-e-ispirato-a-una-storia-vera-la-verita-sullamicizia-tra-i-due-protagonisti",
+          "source": "BadTaste",
+          "time": "2026-12-29T19:30:47.000Z"
+        },
+        {
+          "title": "Televisione e intrattenimento, il pubblico cambia e i programmi devono reinventarsi: la sfida del 2027",
+          "url": "https://www.tvblog.it/post/televisione-e-intrattenimento-il-pubblico-cambia-e-i-programmi-devono-reinventarsi-la-sfida-del-2027",
+          "source": "TvBlog",
+          "time": "2026-12-29T19:00:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Monza-Milan, dove vedere la partita in diretta tv e streaming live",
+          "url": "https://www.msn.com/it-it/notizie/other/monza-milan-dove-vedere-la-partita-in-diretta-tv-e-streaming-live/ar-AA2kyuF3",
+          "source": "Milanistichannel",
+          "time": "2026-12-29T08:45:53.000Z",
+          "summary": "Monza-Milan è il match valevole per la diciassettesima giornata della Serie A 2026/2027.",
+          "why": "Informazione sulla trasmissione della partita."
+        },
+        {
+          "title": "Arbitro Monza Milan: designato il fischietto del match",
+          "url": "https://www.msn.com/it-it/sport/calcio/arbitro-monza-milan-designato-il-fischietto-del-match/ar-AA2kyww2",
+          "source": "Milan News 24",
+          "time": "2026-12-29T06:25:00.000Z",
+          "summary": "Rese note le designazioni arbitrali per la diciassettesima giornata di Serie A, con particolare attenzione al big match Monza-Milan.",
+          "why": "Aggiornamento ufficiale sulle designazioni arbitrali."
+        },
+        {
+          "title": "Serie B: Fabio Liverani nuovo tecnico del Vicenza",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-fabio-liverani-nuovo-tecnico-del-vicenza_7d491830-bc96-40c1-9cd7-619b4cf098fe.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T14:00:09.000Z",
+          "summary": "Fabio Liverani è il nuovo tecnico del Vicenza in Serie B, il terzo allenatore della stagione dopo Gallo e Dionigi.",
+          "why": "Cambio ufficiale di panchina in Serie B."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Serie A: Messias si ferma per un problema al polpaccio, salta Cagliari",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-messias-si-ferma-per-un-problema-al-polpaccio-salta-cagliari_3381c44b-c416-41dc-890b-fe66e28986d6.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T18:37:48.000Z"
+        },
+        {
+          "title": "Serie A: a Pairetto Fiorentina-Lazio, Fabbri arbitra Roma-Frosinone",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-a-pairetto-fiorentina-lazio-fabbri-arbitra-roma-frosinone_ac2710f5-e53e-4e7a-9109-0ec5bfdc46cd.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T14:23:05.000Z"
+        },
+        {
+          "title": "Calcio: offese a Inzaghi e Palermo, procura Figc apre indagine su Izzo",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-offese-a-inzaghi-e-palermo-procura-fic-apre-indagine-su-izzo_489a8459-9a18-4089-9a58-e121616cedd2.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T13:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
+          "url": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T17:31:43.000Z",
+          "summary": "Analisi delle scelte, dei dubbi e delle strategie dietro la vittoria del titolo mondiale da parte di Mercedes nel 2026.",
+          "why": "Approfondimento tecnico sul campionato di Formula 1."
+        },
+        {
+          "title": "Charles Leclerc reveals how he landed a $40 million Ferrari 250 Testa Rossa for his Monaco wedding",
+          "url": "https://www.motorsport.com/culture/news/charles-leclerc-reveals-how-he-landed-a-40-million-ferrari-250-testa-rossa-for-his-monaco-wedding/10885466/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T17:30:02.000Z",
+          "summary": "Charles Leclerc racconta come ha guidato una Ferrari 250 Testa Rossa del 1957 in occasione del suo matrimonio civile a Monaco.",
+          "why": "Curiosità e notizie sui piloti di Formula 1."
+        },
+        {
+          "title": "How Max Verstappen’s Instagram DM - almost mistaken for spam - sparked his sim racing wheel deal",
+          "url": "https://www.motorsport.com/culture/news/how-max-verstappens-cold-instagram-dm-almost-mistaken-for-spam-sparked-his-sim-racing-wheel-deal/10885439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T17:00:03.000Z",
+          "summary": "Un retroscena su come un messaggio diretto su Instagram abbia dato vita a un accordo di sim-racing per Max Verstappen.",
+          "why": "Aneddoto interessante sul campione del mondo di F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "From St. Petersburg to Laguna Seca: Ranking the five best IndyCar races of 2026",
+          "url": "https://www.motorsport.com/indycar/news/from-st-petersburg-to-laguna-seca-ranking-the-five-best-indycar-races-of-2026/10885505/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T17:53:44.000Z"
+        },
+        {
+          "title": "A sobering blow for Diogo Moreira, a headache for Honda",
+          "url": "https://www.motorsport.com/motogp/news/a-blow-for-moreira-a-headache-for-honda/10885481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T16:30:05.000Z"
+        },
+        {
+          "title": "Jenson Button to lead California canyon drive and open up his personal car collection",
+          "url": "https://www.motorsport.com/culture/news/jenson-button-is-leading-a-malibu-to-calabasas-canyon-drive-and-opening-up-his-personal-car-collect/10885432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T16:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "BTP, il Tesoro prepara tre nuovi titoli nel 2027: scadenze, rendimenti e importi",
+          "url": "https://www.wallstreetitalia.com/btp-il-tesoro-prepara-tre-nuovi-titoli-nel-2027-scadenze-rendimenti-e-importi/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-29T15:00:13.000Z",
+          "summary": "Il Tesoro pianifica l'emissione di tre nuovi titoli BTP a 3, 7 e 10 anni per il primo trimestre del 2027.",
+          "why": "Fornisce indicazioni utili sulle scadenze e sui rendimenti dei titoli di Stato per la gestione dei risparmi."
+        },
+        {
+          "title": "Consob, nel 2026 oscurati 400 siti abusivi: crescono le truffe legate alle criptovalute",
+          "url": "https://www.wallstreetitalia.com/consob-nel-2026-oscurati-400-siti-abusivi-crescono-le-truffe-legate-alle-criptovalute/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-29T14:22:32.000Z",
+          "summary": "La Consob ha oscurato 400 siti finanziari abusivi nel corso del 2026, con una crescita delle truffe legate alle criptovalute.",
+          "why": "Utile per la sicurezza finanziaria personale e per riconoscere le piattaforme di investimento non autorizzate."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+          "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+          "source": "The Block",
+          "time": "2026-12-29T18:54:26.000Z"
+        },
+        {
+          "title": "Le azioni SpaceX salgono dopo la richiesta FCC per la rete Lunarlink",
+          "url": "https://it.investing.com/news/stock-market-news/le-azioni-spacex-salgono-dopo-la-richiesta-fcc-per-la-rete-lunarlink-3700130",
+          "source": "Investing.com Italia",
+          "time": "2026-12-29T18:00:57.000Z"
+        },
+        {
+          "title": "Multa Antitrust da 218 million a produttori cavi rame per cartello, immunità per Prysmian",
+          "url": "https://it.investing.com/news/stock-market-news/multa-antitrust-da-218-million-a-produttori-cavi-rame-per-cartello-immunita-per-prysmian-3699863",
+          "source": "Investing.com Italia",
+          "time": "2026-12-29T18:00:22.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in calo dell'1.18%. Il settore sconta le notizie negative sulle criptovalute, tra cui la chiusura di Initia dopo exploit da 6,8 milioni e il blocco giudiziario dei futures su singole azioni.",
+    "etf": "Indice in rialzo dello 0.31%, sostenuto dall'andamento positivo dei mercati azionari globali nonostante le tensioni geopolitiche e i rendimenti dei Treasury sopra il 5% a Wall Street.",
+    "perSymbol": {
+      "BTC": "Bitcoin in calo dell'1.18%. Il settore sconta le notizie negative sulle criptovalute, tra cui la chiusura di Initia dopo exploit da 6,8 milioni e il blocco giudiziario dei futures su singole azioni.",
+      "SWDA": "Indice in rialzo dello 0.31%, sostenuto dall'andamento positivo dei mercati azionari globali nonostante le tensioni geopolitiche e i rendimenti dei Treasury sopra il 5% a Wall Street.",
+      "CSPX": "S&P 500 in rialzo dello 0.33%. Il listino azionario americano archivia la seduta in territorio positivo malgrado i freni legati al settore chip e le pressioni al rialzo sui Treasury.",
+      "CNDX": "Nasdaq 100 in guadagno dello 0.68%. Il comparto tecnologico prosegue la seduta in positivo, guidato dai flussi azionari nonostante la notizia del furto di codice AI subito da Alphabet."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 982,
+    "assigned": 289,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
