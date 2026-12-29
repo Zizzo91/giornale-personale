@@ -1,0 +1,628 @@
+{
+  "editionId": "2026-12-29-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-29",
+  "dateLong": "Martedì 29 dicembre",
+  "dateShort": "mar 29 dic",
+  "generatedAt": "2026-12-29T11:40:50.738Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 9.1,
+    "feels": 7.4,
+    "min": 1.3,
+    "max": 10.2,
+    "rain": 0,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 45197,
+        "change": -0.04381129140209093,
+        "currency": "EUR",
+        "spark": "M2.0,15.2 L6.6,2.7 L11.1,15.0 L15.7,15.2 L20.3,12.4 L24.9,12.6 L29.4,19.6 L34.0,26.0 L38.6,25.5 L43.1,23.3 L47.7,18.3 L52.3,12.7 L56.9,15.5 L61.4,21.9 L66.0,9.2 L70.6,12.9 L75.1,4.4 L79.7,2.0 L84.3,3.8 L88.9,4.0 L93.4,4.5 L98.0,7.5"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.37,
+        "change": 0.09,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-29"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 749.83,
+        "change": 0.1,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-29"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1497.7,
+        "change": 0.19,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-29"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "06:00",
+        "event": "Serie B",
+        "league": "",
+        "channel": "Rai Sport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:00",
+        "event": "LaLiga Futures Gran Canaria: Semifinali",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "18:40",
+        "event": "Fenerbahce - Panathinaikos…",
+        "league": "",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "19:30",
+        "event": "LaLiga Futures Gran Canaria: Finali",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:00",
+        "event": "Forest Green - Solihull Moors",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:25",
+        "event": "Tottenham - Brighton",
+        "league": "Premier League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:45",
+        "event": "Boston - Harrogate",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:45",
+        "event": "Wealdstone - Eastleigh",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:10",
+        "event": "Everton - Manchester City",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:45",
+        "event": "Benfica - Sporting Lisbona",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "00d7b435",
+    "title": "Bonus asilo nido 2026, domanda entro il 31 dicembre: fino a 3.600 euro e ricevute entro il 30 aprile",
+    "url": "https://www.lamiafinanza.it/2026/12/bonus-asilo-nido-2026-domanda-entro-il-31-dicembre-fino-a-3-600-euro-e-ricevute-entro-il-30-aprile/",
+    "source": "La Mia Finanza",
+    "time": "2026-12-28T22:30:00.000Z",
+    "summary": "Mancano tre giorni per presentare la domanda del bonus asilo nido 2026, che offre fino a 3.600 euro con ricevute da inviare entro aprile.",
+    "why": "Scadenza imminente per ottenere il contributo economico. Verifica subito i requisiti e invia la domanda.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Scadono il 31 dicembre le domande per il bonus asilo nido 2026, con importi fino a 3.600 euro.",
+    "Dal 4 gennaio l'Inps introduce i campi precompilati per la domanda dell'assegno ordinario di invalidità.",
+    "La relazione della DIA segnala la presenza di sei locali di 'ndrangheta tra Monza, Desio e Seregno.",
+    "I sindaci del Vibonese hanno incontrato il ministero delle Infrastrutture per affrontare il tema delle strade.",
+    "Il prezzo del gas europeo sale oltre i 66 euro al megawattora a causa delle temperature più fredde."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza, il San Gerardo anticipa il rischio di ernia: oltre 40 pazienti trattati",
+          "url": "https://www.mbnews.it/2026/12/monza-il-san-gerardo-anticipa-il-rischio-di-ernia-oltre-40-pazienti-trattati/",
+          "source": "MBNews",
+          "time": "2026-12-29T02:48:00.000Z",
+          "summary": "All’ospedale San Gerardo di Monza è stata introdotta una nuova strategia preventiva per ridurre il rischio di ernie dopo interventi addominali.",
+          "why": "Interessa i servizi sanitari locali del territorio in cui vivi. Utile da conoscere in caso di cure ospedaliere."
+        },
+        {
+          "title": "Mafie in Brianza, la DIA: “Sei locali di ’ndrangheta” tra Monza, Desio e Seregno",
+          "url": "https://www.mbnews.it/2026/12/mafie-in-brianza-la-dia-sei-locali-di-ndrangheta-tra-monza-desio-e-seregno/",
+          "source": "MBNews",
+          "time": "2026-12-29T00:53:00.000Z",
+          "summary": "La relazione semestrale della DIA indica la presenza di sei locali di 'ndrangheta tra Monza, Desio e Seregno.",
+          "why": "Monitora le infiltrazioni criminali nell'economia legale della tua zona, tra edilizia e trasporti."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Guercini: Occhio alla Lazio, potrebbe affondare per Varela del Monza",
+          "url": "https://www.msn.com/it-it/notizie/other/guercini-occhio-alla-lazio-potrebbe-affondare-per-varela-del-monza/ar-AA2kxhXI",
+          "source": "Lazionews.eu",
+          "time": "2026-12-29T03:01:50.000Z"
+        },
+        {
+          "title": "Monza, trovato senza vita vicino all’area cani: inutili i soccorsi in via Poliziano",
+          "url": "https://www.mbnews.it/2026/12/monza-trovato-senza-vita-vicino-allarea-cani-inutili-i-soccorsi-in-via-poliziano/",
+          "source": "MBNews",
+          "time": "2026-12-29T02:54:00.000Z"
+        },
+        {
+          "title": "Tre giorni di festa, torna a Monza la befana del cane e del gatto",
+          "url": "https://www.monzatoday.it/attualita/enpa-befana-cane-gatto-monza-2027.html",
+          "source": "MonzaToday",
+          "time": "2026-12-29T01:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Bonus asilo nido 2026, domanda entro il 31 dicembre: fino a 3.600 euro e ricevute entro il 30 aprile",
+          "url": "https://www.lamiafinanza.it/2026/12/bonus-asilo-nido-2026-domanda-entro-il-31-dicembre-fino-a-3-600-euro-e-ricevute-entro-il-30-aprile/",
+          "source": "La Mia Finanza",
+          "time": "2026-12-28T22:30:00.000Z",
+          "summary": "Mancano tre giorni per presentare la domanda del bonus asilo nido 2026, che offre fino a 3.600 euro con ricevute da inviare entro aprile.",
+          "why": "Scadenza imminente per ottenere il contributo economico. Verifica subito i requisiti e invia la domanda."
+        },
+        {
+          "title": "Inps, da 4 gennaio domande assegno ordinario invalidità precompilate",
+          "url": "https://www.msn.com/it-it/notizie/other/inps-da-4-gennaio-domande-assegno-ordinario-invalidit%C3%A0-precompilate/ar-AA2kxnbt",
+          "source": "ANSA",
+          "time": "2026-12-29T02:48:00.000Z",
+          "summary": "Dal 4 gennaio le domande per l'assegno ordinario di invalidità gestito dall'Inps disporranno di alcuni campi precompilati.",
+          "why": "Semplifica la procedura di compilazione della domanda. Segui le istruzioni dell'Inps dal 4 gennaio."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Assegno Unico gennaio 2027: data di pagamento, importi e cosa cambia",
+          "url": "https://tg24.sky.it/economia/2026/12/29/assegno-unico-gennaio-2027-pagamento",
+          "source": "Sky TG24",
+          "time": "2026-12-28T23:01:00.000Z"
+        },
+        {
+          "title": "Bonus mamme e famiglie 2027, tutte le novità",
+          "url": "https://www.vanityfair.it/article/bonus-mamme-e-famiglie-2027-tutte-le-novita",
+          "source": "Vanity Fair Italia",
+          "time": "2026-12-28T15:59:00.000Z"
+        },
+        {
+          "title": "Assegno ordinario di invalidità: dal 4 gennaio domanda più semplice",
+          "url": "https://www.soldionline.it/notizie/economia-politica/assegno-ordinario-di-invalidita-dal-4-gennaio-domanda-piu-semplice",
+          "source": "SoldiOnline",
+          "time": "2026-12-28T13:56:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Costo del lavoro in Italia a 30,1 euro l’ora: decimo posto nell’Ue secondo l’Istat",
+          "url": "https://www.finanza.com/lavoro/costo-lavoro-italia-30-euro-ora",
+          "source": "Finanza.com",
+          "time": "2026-12-28T07:30:00.000Z",
+          "summary": "Il costo del lavoro in Italia si attesta a 30,1 euro l'ora secondo i dati Istat, posizionando il Paese al decimo posto nell'Unione europea.",
+          "why": "Fornisce il quadro aggiornato sulla retribuzione lorda e sui costi del lavoro a livello nazionale."
+        },
+        {
+          "title": "Mimit, da inizio legislatura 50 accordi e oltre 18.900 posti di lavoro tutelati",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mimit-da-inizio-legislatura-50-accordi-e-oltre-18.900-posti-di-lavoro-tutelati_2f902623-be87-4b8a-94fb-080192b1c040.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-29T08:42:27.000Z",
+          "summary": "Urso, \"dalle crisi al rilancio, garantite nuove prospettive industriali\"",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T18:23:11.000Z"
+        },
+        {
+          "title": "Prezzo del gas oltre 66 euro con temperature più fredde nei prossimi giorni",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-28T14:42:45.000Z"
+        },
+        {
+          "title": "Lavoro giovanile, Vicenza sale al primo posto in Italia per occupazione e dinamiche giovanili nell’indice di Confartigianato",
+          "url": "https://www.vipiu.it/leggi/lavoro-giovanile-vicenza-prima-occupazione-confartigianato-2026/",
+          "source": "ViPi&#249;",
+          "time": "2026-12-28T03:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Strade disastrate, i sindaci del Vibonese incontrano il ministro Salvini",
+          "url": "https://www.zoom24.it/news/473473912326/strade-disastrate-sindaci-vibonese-ministro-salvini",
+          "source": "Zoom24",
+          "time": "2026-12-29T11:14:18.000Z",
+          "summary": "I sindaci del Vibonese hanno incontrato il ministero delle Infrastrutture per richiedere interventi contro l'isolamento delle aree costiere e interne.",
+          "why": "Riguarda direttamente il miglioramento viario e infrastrutturale della zona di origine."
+        },
+        {
+          "title": "Strade, erosione costiera e crisi idrica: i sindaci del Vibonese incontrano Salvini",
+          "url": "https://www.corrieredellacalabria.it/2026/12/29/vibonese-sindaci-incontro-salvini-infrastrutture-erosione-costiera/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-29T11:00:18.000Z",
+          "summary": "Un vertice al ministero delle Infrastrutture ha riunito i primi cittadini del territorio per affrontare le criticità su strade, risorse idriche ed erosione.",
+          "why": "Monitora le azioni amministrative e le richieste urgenti per il territorio vibonese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Catanzaro Lido, 500 persone in un locale con una capienza di 200. Via di fuga ostruita e addetti alla sicurezza abusivi",
+          "url": "https://www.corrieredellacalabria.it/2026/12/29/catanzaro-lido-movida-controlli-locale-500-persone/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-29T11:32:27.000Z"
+        },
+        {
+          "title": "Chiaravalle, ripristinato il riscaldamento alla Casa della Salute",
+          "url": "https://www.corrieredellacalabria.it/2026/12/29/chiaravalle-ripristinato-il-riscaldamento-alla-casa-della-salute/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-29T11:17:44.000Z"
+        },
+        {
+          "title": "Affitti sempre più cari, Calabria seconda in Italia per rincari. Nel Crotonese aumenti del 29,1%",
+          "url": "https://www.corrieredellacalabria.it/2026/12/29/calabria-caro-affitti-rincari-2026-dati-province/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-29T11:05:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Su Prime Video, Mamma, ho perso l'aereo ha un rivale scatenato: il Natale più folle di sempre",
+          "url": "https://www.badtaste.it/articoli/su-prime-video-mamma-ho-perso-laereo-ha-un-rivale-scatenato-il-natale-piu-folle-di-sempre",
+          "source": "BadTaste",
+          "time": "2026-12-29T11:04:29.000Z",
+          "summary": "Arriva su Prime Video una commedia natalizia in cui un padre affronta imprevisti e parenti durante le festività.",
+          "why": "Segnala le nuove uscite disponibili sulle piattaforme di streaming per l'intrattenimento."
+        },
+        {
+          "title": "Tom Felton lascia Hogwarts per un futuro inquietante: su Prime Video, lo sci-fi della ribellione genetica",
+          "url": "https://www.badtaste.it/articoli/tom-felton-lascia-hogwarts-per-un-futuro-inquietante-su-prime-video-lo-sci-fi-della-ribellione-genetica",
+          "source": "BadTaste",
+          "time": "2026-12-29T10:48:29.000Z",
+          "summary": "Debutta su Prime Video una serie fantascientifica incentrata su una ribellione contro il potere in un futuro segnato dai potenziamenti genetici.",
+          "why": "Offre una panoramica sui nuovi titoli di fantascienza aggiunti al catalogo streaming."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lettere da Iwo Jima, il testamento morale di Eastwood compie 20 anni",
+          "url": "https://www.badtaste.it/focus/lettere-da-iwo-jima-il-testamento-morale-di-eastwood-compie-20-anni",
+          "source": "BadTaste",
+          "time": "2026-12-29T11:38:23.000Z"
+        },
+        {
+          "title": "Monica Setta in tv con Storie al bivio di Natale: come è dimagrita e perché ha cambiato la sua alimentazione",
+          "url": "https://www.badtaste.it/articoli/monica-setta-in-tv-con-storie-al-bivio-di-natale-come-e-dimagrita-e-perche-ha-cambiato-la-sua-alimentazione",
+          "source": "BadTaste",
+          "time": "2026-12-29T11:33:10.000Z"
+        },
+        {
+          "title": "Cast comici Sanremo 2027: De Martino cambia rotta, fuori Step e dentro i volti per Rai 1 e ControFestival",
+          "url": "https://www.badtaste.it/articoli/cast-comici-sanremo-2027-de-martino-cambia-rotta-fuori-step-e-dentro-i-volti-per-rai-1-e-controfestival",
+          "source": "BadTaste",
+          "time": "2026-12-29T11:17:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Milan, Rabiot ancora a parte ma c'è speranza per il Monza",
+          "url": "https://www.msn.com/it-it/notizie/other/milan-rabiot-ancora-a-parte-ma-c%C3%A8-speranza-per-il-monza/ar-AA2kwZvj",
+          "source": "La Gazzetta dello Sport",
+          "time": "2026-12-29T03:35:00.000Z",
+          "summary": "Milan, Rabiot lavora ancora a parte ma c'è speranza per la sfida contro il Monza. Amorim punta ad averlo a disposizione per sabato sera.",
+          "why": "Aggiornamento sulle condizioni di Rabiot in vista della prossima partita di campionato contro il Monza."
+        },
+        {
+          "title": "Reggina, gruppo al lavoro per preparare la trasferta di Licata. Cambio sulla panchina dei prossimi avversari",
+          "url": "https://reggio.gazzettadelsud.it/articoli/calcio/2026/12/29/reggina-gruppo-al-lavoro-per-preparare-la-trasferta-di-licata-cambio-sulla-panchina-dei-prossimi-avversari-12a1b817-250d-4cf1-9ae8-ebbbfe34a165/",
+          "source": "Gazzetta del Sud - Reggio Calabria",
+          "time": "2026-12-29T00:44:00.000Z",
+          "summary": "La Reggina ha ripreso gli allenamenti al Sant'Agata per preparare la trasferta di Licata, in programma il 6 gennaio.",
+          "why": "Notizia ufficiale sulla ripresa degli allenamenti della Reggina in vista del prossimo impegno in Serie D."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Calcio: rivoluzione Cagliari, subito via Mina, Nzola e Kevin Carlos",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-rivoluzione-cagliari-subito-via-mina-nzola-e-kevin-carlos_b059d26b-b33a-45e9-ac33-8d638496369c.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T11:29:19.000Z"
+        },
+        {
+          "title": "Calcio: vola la Bovalinese dell’ex Reggina Maurizio Lanzaro. I numeri di un cammino quasi perfetto",
+          "url": "https://www.citynow.it/calcio-promozione-bovalinese-lanzaro-primato/",
+          "source": "CityNow",
+          "time": "2026-12-29T01:51:00.000Z"
+        },
+        {
+          "title": "Calcio: a Mbappé il Globe Soccer Award 2026, CR7 il migliore di sempre",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-mbappe-vince-il-globe-soccer-award-2026-come-miglior-giocatore_16af670d-5f6e-4209-8cd2-3be926492f8c.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-28T19:48:32.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
+          "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-29T08:56:45.000Z",
+          "summary": "Red Bull punta sulla stabilità per il 2026 blindando altre due figure chiave dopo i rinnovi di Max Verstappen e Laurent Mekies.",
+          "why": "Importanti aggiornamenti contrattuali e di organigramma in casa Red Bull F1."
+        },
+        {
+          "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-28T19:00:04.000Z",
+          "summary": "Lewis Hamilton e la sua fondazione Mission 44 denunciano la mancanza di dati sufficienti per valutare gli sforzi sulla diversità in F1.",
+          "why": "Dichiarazioni rilevanti di Lewis Hamilton sulle politiche di inclusione e diversità nel campionato di Formula 1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
+          "url": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T11:16:50.000Z"
+        },
+        {
+          "title": "WRT boss: 'Nobody compares to what Valentino Rossi is doing at 47'",
+          "url": "https://www.motorsport.com/gtwce-endurance/news/wrt-boss-nobody-compares-to-what-valentino-rossi-is-doing-at-47/10884800/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T10:10:33.000Z"
+        },
+        {
+          "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T09:04:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Famiglie italiane, cresce la liquidità sui conti correnti: 1.171 miliardi di euro depositati in banca",
+          "url": "https://www.wallstreetitalia.com/famiglie-italiane-cresce-la-liquidita-sui-conti-correnti-1-171-miliardi-di-euro-depositati-in-banca/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-29T11:08:33.000Z",
+          "summary": "Le famiglie italiane detengono 1.171 miliardi di euro in contanti e depositi a vista nei conti correnti bancari a metà 2026.",
+          "why": "Fornisce dati statistici sull'andamento della liquidità e dei risparmi delle famiglie in Italia."
+        },
+        {
+          "title": "Fed, il calendario delle riunioni del 2027: otto appuntamenti per decidere sui tassi",
+          "url": "https://www.wallstreetitalia.com/fed-il-calendario-delle-riunioni-del-2027-otto-appuntamenti-per-decidere-sui-tassi/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-29T07:30:04.000Z",
+          "summary": "La Federal Reserve ha fissato il calendario delle otto riunioni previste nel 2027 per decidere sulla politica dei tassi.",
+          "why": "Le decisioni della Fed influenzano direttamente l'andamento dei mercati finanziari globali e dei tuoi investimenti."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ultime sedute del 2026: su Piazza Affari, 3 titoli oltre +38% da comprare",
+          "url": "https://it.investing.com/news/stock-market-news/ultime-sedute-del-2026-su-piazza-affari-3-titoli-oltre-38-da-comprare-3699834",
+          "source": "Investing.com Italia",
+          "time": "2026-12-29T10:32:12.000Z"
+        },
+        {
+          "title": "Europa all’ottava seduta in rialzo, Petroliere colpite a Hormuz: 5 titoli dal +22%",
+          "url": "https://it.investing.com/news/stock-market-news/europa-allottava-seduta-in-rialzo-petroliere-colpite-a-hormuz-5-titoli-dal-22-3699833",
+          "source": "Investing.com Italia",
+          "time": "2026-12-29T10:28:22.000Z"
+        },
+        {
+          "title": "Hackerano un’antenna di Starlink: da SpaceX 100mila dollari di ricompensa",
+          "url": "https://www.ilsole24ore.com/art/hackerano-un-antenna-starlink-spacex-100mila-dollari-ricompensa-AJmmOhzC",
+          "source": "Il Sole 24 Ore — Finanza",
+          "time": "2026-12-29T10:13:00.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin registra una variazione negativa minima del 0,04% nelle 24 ore, muovendosi in un contesto di mercato che vede notizie contrastanti sul settore crypto, tra la chiusura dei servizi di Artemis e l'apertura della Corea del…",
+    "etf": "L'indice mondiale segna un rialzo dello 0,09% nella seduta odierna, in linea con l'andamento positivo dei listini internazionali e l'assenza di dati macroeconomici di rilievo in Europa che possano imprimere una direzione univoca.",
+    "perSymbol": {
+      "BTC": "Bitcoin registra una variazione negativa minima del 0,04% nelle 24 ore, muovendosi in un contesto di mercato che vede notizie contrastanti sul settore crypto, tra la chiusura dei servizi di Artemis e l'apertura della Corea del…",
+      "SWDA": "L'indice mondiale segna un rialzo dello 0,09% nella seduta odierna, in linea con l'andamento positivo dei listini internazionali e l'assenza di dati macroeconomici di rilievo in Europa che possano imprimere una direzione univoca.",
+      "CSPX": "L'S&P 500 avanza dello 0,10% nella seduta odierna, sostenuto dai flussi generali dei mercati azionari e in attesa delle future mosse della Federal Reserve, che ha già definito il calendario delle otto riunioni di politica…",
+      "CNDX": "Il Nasdaq 100 guida i rialzi tecnologici con un progresso dello 0,19% nella seduta, beneficiando del sentiment positivo del comparto nonostante le operazioni di riallocazione e vendita di partecipazioni rilevanti in grandi…"
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1012,
+    "assigned": 264,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
