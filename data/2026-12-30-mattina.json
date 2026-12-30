@@ -1,0 +1,575 @@
+{
+  "editionId": "2026-12-30-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-30",
+  "dateLong": "Mercoledì 30 dicembre",
+  "dateShort": "mer 30 dic",
+  "generatedAt": "2026-12-30T08:36:48.241Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 4.6,
+    "feels": 2.5,
+    "min": 3.4,
+    "max": 7,
+    "rain": 33,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 45819,
+        "change": 0.6803257525340404,
+        "currency": "EUR",
+        "spark": "M2.0,2.7 L6.6,15.0 L11.1,15.2 L15.7,12.4 L20.3,12.6 L24.9,19.6 L29.4,26.0 L34.0,25.5 L38.6,23.3 L43.1,18.3 L47.7,12.7 L52.3,15.5 L56.9,21.9 L61.4,9.2 L66.0,12.9 L70.6,4.4 L75.1,2.0 L79.7,3.8 L84.3,4.0 L88.9,4.5 L93.4,7.7 L98.0,5.2"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 133.08,
+        "change": 0.32,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-30"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 753.61,
+        "change": 0.28,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-30"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1506.4,
+        "change": 0.1,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-30"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "20:25",
+        "event": "18ga Diretta Gol",
+        "league": "Premier League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:10",
+        "event": "Aston Villa - Liverpool",
+        "league": "Premier League",
+        "channel": "Sky Sport Arena",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "f961cee0",
+    "title": "Isee 2027, scade il 31 dicembre: cosa fare per non perdere assegno unico, bonus nido e sconti in bolletta",
+    "url": "https://www.panorama.it/attualita/economia/isee-2027-scade-il-31-dicembre-cosa-fare-per-non-perdere-assegno-unico-bonus-nido-e-sconti-in-bolletta",
+    "source": "Panorama",
+    "time": "2026-12-29T23:00:00.000Z",
+    "summary": "Il 31 dicembre scade l'Isee 2027: serve per non perdere l'assegno unico, il bonus nido e gli sconti in bolletta.",
+    "why": "Scadenza fiscale fondamentale per accedere ai bonus familiari. Verifica subito se hai trasmesso l'attestazione.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Scade il 31 dicembre l'Isee 2027: fondamentale per non perdere assegno unico e bonus nido.",
+    "A Monza il servizio di raccolta domiciliare della spazzatura sarà sospeso il 1° gennaio.",
+    "Arriva l'app Flowais per chiedere rimborsi sui ritardi autostradali causati dai cantieri.",
+    "Borse europee in cauto rialzo, con attenzione ai verbali Fed e al calo di petrolio e gas.",
+    "Inizia la riorganizzazione e la stretta dei comuni in Calabria sulla mala movida per il Capodanno."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Sguardi sul vivere contemporaneo. Laboratorio e visita guidata al MAC",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/sguardi-sul-vivere-contemporaneo-laboratorio-8dc991b1",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-30T04:28:12.000Z",
+          "summary": "Laboratorio interattivo e visita guidata al MAC di Lissone per esplorare oggetti d'arredo e sedute tra indizi e sensazioni.",
+          "why": "Un evento culturale locale a Lissone utile per la vita cittadina. Verifica gli orari per partecipare se ti interessa l'arte contemporanea locale."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Capodanno, si ferma la raccolta dei rifiuti: quando verranno ritirati i sacchi",
+          "url": "https://www.monzatoday.it/attualita/capodanno-ritiro-raccolta-rifiuti.html",
+          "source": "MonzaToday",
+          "time": "2026-12-30T00:15:00.000Z",
+          "summary": "Il servizio di ritiro domiciliare dei rifiuti a Monza sarà sospeso venerdì 1° gennaio in occasione di Capodanno.",
+          "why": "Riguarda direttamente la gestione domestica a Monza: evita di esporre i sacchi della spazzatura fuori tempo."
+        },
+        {
+          "title": "Una casetta abusiva, una tettoia e rifiuti scaricati verso il Lambro: sequestrata un’area nel Parco",
+          "url": "https://www.mbnews.it/2026/12/una-casetta-abusiva-una-tettoia-e-rifiuti-scaricati-verso-il-lambro-sequestrata-unarea-nel-parco/",
+          "source": "MBNews",
+          "time": "2026-12-29T12:12:00.000Z",
+          "summary": "La Polizia Locale di Monza ha sequestrato un'area abusiva con rifiuti scaricati verso il Lambro nel Parco della Media Valle del Lambro.",
+          "why": "Segnala interventi di controllo ambientale sul territorio cittadino a Monza."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dall’edilizia alla ristorazione e ai trasporti: così la ‘ndrangheta si ‘ripulisce’ in Brianza",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/cosi-la-ndrangheta-si-ripulisce-c36d1b5f",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-30T05:40:23.000Z"
+        },
+        {
+          "title": "Il Monza avrebbe rifiutato 25 milioni di euro della Juventus per Gustavo Varela",
+          "url": "https://www.diretta.it/news/calcio-serie-a-il-monza-avrebbe-rifiutato-25-milioni-di-euro-della-juventus-per-gustavo-varela/x8batgV9/",
+          "source": "Diretta.it",
+          "time": "2026-12-29T14:39:00.000Z"
+        },
+        {
+          "title": "Varela: \"Resto al Monza\". Perché Inter, Juventus e Napoli ci sperano ancora: chi è in vantaggio",
+          "url": "https://www.calciomercato.com/notizie/varela-resto-al-monza-perche-inter-juventus-e-napoli-ci-sperano-ancora-chi-e-in-vantaggio/bltb8e89a5f709d1332",
+          "source": "Calciomercato.com",
+          "time": "2026-12-29T12:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Isee 2027, scade il 31 dicembre: cosa fare per non perdere assegno unico, bonus nido e sconti in bolletta",
+          "url": "https://www.panorama.it/attualita/economia/isee-2027-scade-il-31-dicembre-cosa-fare-per-non-perdere-assegno-unico-bonus-nido-e-sconti-in-bolletta",
+          "source": "Panorama",
+          "time": "2026-12-29T23:00:00.000Z",
+          "summary": "Il 31 dicembre scade l'Isee 2027: serve per non perdere l'assegno unico, il bonus nido e gli sconti in bolletta.",
+          "why": "Scadenza fiscale fondamentale per accedere ai bonus familiari. Verifica subito se hai trasmesso l'attestazione."
+        },
+        {
+          "title": "Assegno Unico gennaio 2027: data di pagamento, importi e cosa cambia",
+          "url": "https://tg24.sky.it/economia/2026/12/29/assegno-unico-gennaio-2027-pagamento",
+          "source": "Sky TG24",
+          "time": "2026-12-28T23:01:00.000Z",
+          "summary": "Dettagli su date di pagamento, importi e novità dell'Assegno Unico e Universale per le famiglie a carico.",
+          "why": "Riguarda direttamente i sussidi familiari e la gestione delle entrate con figli a carico."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Bonus asilo nido, sempre più famiglie chiedono aiuto: ecco quanto vale il contributo INPS",
+          "url": "https://www.unionemonregalese.it/news/tendenza/322890/bonus-asilo-nido-sempre-piu-famiglie-chiedono-aiuto-ecco-quanto-vale-il-contributo-inps.html",
+          "source": "unionemonregalese",
+          "time": "2026-12-29T21:37:00.000Z"
+        },
+        {
+          "title": "Tovo San Giacomo, tre contributi per le famiglie: domande entro il 31 gennaio",
+          "url": "https://www.albengacorsara.it/2026/12/28/tovo-san-giacomo-bandi-famiglie-affitti-asili-nido-trasporto-disabili-2026/",
+          "source": "AlbengaCorsara News",
+          "time": "2026-12-28T01:41:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Autostrade, arriva Flowais: un'unica app per chiedere i rimborsi sui ritardi causati dai cantieri (ma per i pagamenti serviranno 6 mesi)",
+          "url": "https://www.corriere.it/economia/trasporti/trasporto-locale/26_dicembre_30/autostrade-arriva-flowais-un-unica-app-per-chiedere-i-rimborsi-sui-ritardi-causati-dai-cantieri-ma-per-i-pagamenti-serviranno-6-9c045450-39a6-490a-99c1-262ed6ff1xlk.shtml",
+          "source": "Corriere della Sera",
+          "time": "2026-12-29T16:00:00.000Z",
+          "summary": "Arriva l'app Flowais per richiedere i rimborsi sui ritardi autostradali causati dai cantieri, con un'unica interfaccia per diverse concessionarie.",
+          "why": "Interessa chi viaggia in autostrada e vuole recuperare indennizzi sui disagi subiti dai cantieri."
+        },
+        {
+          "title": "Lavoro, crescono lavoratori, soprattutto over 50, ma il carovita pesa: in Fvg salari giù del 5 per cento",
+          "url": "https://www.triesteallnews.it/2026/12/lavoro-a-trieste-cresce-loccupazione-ma-il-carovita-pesa-in-fvg-salari-reali-giu-del-5-per-cento/",
+          "source": "TRIESTE.news",
+          "time": "2026-12-29T23:10:00.000Z",
+          "summary": "Il mercato del lavoro in Fvg cresce ma i salari registrano una flessione a causa del carovita.",
+          "why": "Offre una panoramica sull'andamento occupazionale e salariale e sull'impatto dell'inflazione."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "A Saipem contratto offshore in Africa subsahariana da 3 miliardi dollari",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/a-saipem-contratto-offshore-in-africa-subsahariana-da-3-miliardi-dollari_406ee187-9de0-4bb3-b17e-9a19259e8c32.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-30T07:21:17.000Z"
+        },
+        {
+          "title": "Il prezzo del gas viaggia in calo a 63 euro al megawattora",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/il-prezzo-del-gas-viaggia-in-calo-a-63-euro-al-megawattora_9c6d1c61-5792-4ffc-b2df-0970ef2f836b.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-30T07:13:15.000Z"
+        },
+        {
+          "title": "Il gas inverte la rotta e scende sotto i 65 euro sul Ttf di Amsterdam",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/il-gas-inverte-la-rotta-e-scende-sotto-i-65-euro-sul-ttf-di-amsterdam_4c79a65c-16c1-40f3-a78c-1086293349d7.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-29T12:32:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Mala movida in Calabria, l’emergenza del disagio. La stretta sul Capodanno",
+          "url": "https://www.corrieredellacalabria.it/2026/12/30/mala-movida-in-calabria-lemergenza-del-disagio-la-stretta-sul-capodanno/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-30T05:51:19.000Z",
+          "summary": "I comuni calabresi applicano una stretta sulla mala movida e sul disagio in vista della notte di San Silvestro.",
+          "why": "Riguarda la sicurezza e l'ordine pubblico in Calabria per le festività."
+        },
+        {
+          "title": "203 vini per raccontare la Calabria: il libro di Rosario Branda tra radici e futuro",
+          "url": "https://www.quotidianodelsud.it/cosenza/societa-e-cultura/libri/2026/12/30/203-vini-per-raccontare-la-calabria-il-libro-di-rosario-branda-tra-radici-e-futuro",
+          "source": "Quotidiano del Sud",
+          "time": "2026-12-29T23:00:48.000Z",
+          "summary": "Un libro di Rosario Branda edito da Rubbettino raccoglie 203 vini per raccontare la vitivinicoltura e le radici della Calabria.",
+          "why": "Segnala iniziative e produzioni culturali legate al territorio calabrese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Comunali Catanzaro, Costantino (+Europa): «È tempo di scegliere il candidato sindaco»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/30/comunali-catanzaro-costantino-europa-e-tempo-di-scegliere-il-candidato-sindaco/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-30T08:34:44.000Z"
+        },
+        {
+          "title": "Pronto Soccorso del GOM, la misura è colma: pazienti e medici raccontano la stessa emergenza",
+          "url": "https://www.corrieredellacalabria.it/2026/12/30/reggio-calabria-pronto-soccorso-gom-pazienti-medici-emergenza/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-30T08:32:34.000Z"
+        },
+        {
+          "title": "Sanità reggina, personale e concorsi al centro delle priorità. Sbarra: «Programmazione, valorizzazione delle professionalità e confronto costante»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/30/sanita-reggina-personale-e-concorsi-al-centro-delle-priorita-sbarra-programmazione-valorizzazione-delle-professionalita-e-confronto-costante/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-30T08:14:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Che Dio ci aiuti 9, torna suor Angela: ma non sarà come prima",
+          "url": "https://www.tvblog.it/post/che-dio-ci-aiuti-9-torna-suor-angela-ma-non-sara-come-prima",
+          "source": "TvBlog",
+          "time": "2026-12-30T06:00:23.000Z",
+          "summary": "La nuova stagione di Che Dio ci aiuti 9 debutta su Rai1 giovedì 7 gennaio 2027 con Francesca Chillemi.",
+          "why": "Utile per pianificare la visione delle nuove puntate della fiction televisiva in arrivo."
+        },
+        {
+          "title": "Un Professore 4, Alessandro Gassmann annuncia quando tornerà sul set e lascia un indizio sul futuro di Dante",
+          "url": "https://www.badtaste.it/articoli/un-professore-4-alessandro-gassmann-annuncia-quando-tornera-sul-set-e-lascia-un-indizio-sul-futuro-di-dante",
+          "source": "BadTaste",
+          "time": "2026-12-30T08:30:45.000Z",
+          "summary": "Alessandro Gassmann annuncia l'inizio delle riprese di Un Professore 4 e svela dettagli sul copione.",
+          "why": "Anticipa l'evoluzione e il ritorno di una nota serie TV italiana."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Clint Eastwood, la figlia Francesca mostra l’ultima foto che gli ha scattato: “Non ci siamo mai detti addio”",
+          "url": "https://www.badtaste.it/articoli/clint-eastwood-la-figlia-francesca-mostra-lultima-foto-che-gli-ha-scattato-non-ci-siamo-mai-detti-addio",
+          "source": "BadTaste",
+          "time": "2026-12-30T08:15:05.000Z"
+        },
+        {
+          "title": "Impossibile vederli arrivare: i 5 migliori colpi di scena del cinema del 2026",
+          "url": "https://www.bestmovie.it/christmas-2026/5-film-migliori-colpi-di-scena-cinema-2026-best-movie/985678/",
+          "source": "Bestmovie",
+          "time": "2026-12-30T08:13:30.000Z"
+        },
+        {
+          "title": "“Basta arroganza yankee”. Ma sull’attacco a Cuba i musicisti dell’isola sono divisi",
+          "url": "https://www.repubblica.it/spettacoli/musica/2026/12/30/news/attacco_a_cuba_i_musicisti_dell_isola_sono_divisi_silvio_rodriguez_emilio_estefan-425833990/?rss",
+          "source": "Repubblica Spettacoli",
+          "time": "2026-12-30T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Messias si ferma per un problema al polpaccio, salta Cagliari",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-messias-si-ferma-per-un-problema-al-polpaccio-salta-cagliari_3381c44b-c416-41dc-890b-fe66e28986d6.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T18:37:48.000Z",
+          "summary": "Il centrocampista del Genoa Junior Messias si è fermato a causa di un problema al polpaccio e salterà la prossima sfida di campionato contro il Cagliari.",
+          "why": "Infortunio di un giocatore chiave del Genoa in vista della prossima partita."
+        },
+        {
+          "title": "Serie A: rivoluzione Cagliari, subito via Mina, Nzola e Kevin Carlos",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-rivoluzione-cagliari-subito-via-mina-nzola-e-kevin-carlos_b059d26b-b33a-45e9-ac33-8d638496369c.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T12:04:37.000Z",
+          "summary": "Il Cagliari attiva una vera e propria rivoluzione di mercato cedendo Mina, Nzola e Kevin Carlos, mentre si prepara ad accogliere Vitinha dal Genoa.",
+          "why": "Importanti movimenti di calciomercato e cessioni ufficiali per il club."
+        },
+        {
+          "title": "Reggina, rinforzo dal Genoa: ecco Filippo Calabrese",
+          "url": "https://www.seried.it/2026/12/reggina-rinforzo-dal-genoa-ecco-filippo-calabrese/",
+          "source": "seried.it",
+          "time": "2026-12-29T05:15:00.000Z",
+          "summary": "La Reggina ufficializza l'arrivo del giovane terzino destro Filippo Calabrese, prelevato in prestito dal Genoa per rinforzare la rosa amaranto.",
+          "why": "Ufficialità di un nuovo innesto di mercato per la squadra."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Pronostico e quote Monza-Milan: la vena di Varela e l'attacco rossonero, da cerchiare in rosso in lavagna",
+          "url": "https://www.assopoker.com/scommesse/monza-milan-sabato-2-gennaio-2026-pronostico_473181/",
+          "source": "Assopoker",
+          "time": "2026-12-29T16:00:00.000Z"
+        },
+        {
+          "title": "Serie A: a Pairetto Fiorentina-Lazio, Fabbri arbitra Roma-Frosinone",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-a-pairetto-fiorentina-lazio-fabbri-arbitra-roma-frosinone_ac2710f5-e53e-4e7a-9109-0ec5bfdc46cd.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T14:23:05.000Z"
+        },
+        {
+          "title": "Calcio: offese a Inzaghi e Palermo, procura Figc apre indagine su Izzo",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-offese-a-inzaghi-e-palermo-procura-fic-apre-indagine-su-izzo_489a8459-9a18-4089-9a58-e121616cedd2.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-29T13:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+          "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-29T15:34:20.000Z",
+          "summary": "Max Verstappen scherza sul suo stile di guida paragonandosi a Tadej Pogacar, dopo aver dimostrato di padroneggiare la gestione dell'energia nelle gare di Formula 1 del 2026.",
+          "why": "Dichiarazioni ironiche di un pilota di primo piano sulla stagione di F1."
+        },
+        {
+          "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
+          "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T14:11:46.000Z",
+          "summary": "Il presidente della FIA Mohammed Ben Sulayem ha proposto di introdurre un limite massimo agli stipendi dei piloti di Formula 1 per contenere i costi.",
+          "why": "Importante proposta istituzionale riguardante il regolamento economico della F1."
+        },
+        {
+          "title": "Marquez ready to help MotoGP take better care of riders: \"If they need my advice, I will try to help\"",
+          "url": "https://www.autosport.com/motogp/news/marc-marquez-ready-to-help-motogp-take-better-care-of-riders-if-they-need-my-advice-i-will-try-to-h/10885445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
+          "source": "Autosport",
+          "time": "2026-12-29T13:45:22.000Z",
+          "summary": "Marc Marquez torna a parlare della MotoGP, offrendo la sua disponibilità per aiutare la gestione e la tutela della salute dei piloti di fronte a calendari sempre più intensi.",
+          "why": "Riflessioni sulla sicurezza e sul futuro del campionato di MotoGP."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
+          "url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T23:18:22.000Z"
+        },
+        {
+          "title": "From St. Petersburg to Laguna Seca: Ranking the five best IndyCar races of 2026",
+          "url": "https://www.motorsport.com/indycar/news/from-st-petersburg-to-laguna-seca-ranking-the-five-best-indycar-races-of-2026/10885505/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T17:53:44.000Z"
+        },
+        {
+          "title": "A sobering blow for Diogo Moreira, a headache for Honda",
+          "url": "https://www.motorsport.com/motogp/news/a-blow-for-moreira-a-headache-for-honda/10885481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-29T16:30:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Borse, Europa in cauto rialzo con occhi sui verbali Fed. Petrolio e gas in calo",
+          "url": "https://www.ilsole24ore.com/art/borse-asiatiche-incerte-fine-anno-yen-rialzo-attesi-verbali-fed-AJZX5Z0C",
+          "source": "Il Sole 24 Ore — Finanza",
+          "time": "2026-12-30T06:53:00.000Z",
+          "summary": "Borse europee in cauto rialzo in attesa dei verbali della Fed, con petrolio e gas in calo e spread a 108 punti.",
+          "why": "Fornisce il quadro dell'andamento dei mercati finanziari e dei titoli di Stato."
+        },
+        {
+          "title": "Torna il rendimento sull’obbligazionario, nell’azionario conterà la selezione secondo Axiom",
+          "url": "https://www.wallstreetitalia.com/opinioni/torna-il-rendimento-sullobbligazionario-nellazionario-contera-la-selezione-secondo-axiom/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-30T07:26:18.000Z",
+          "summary": "Il reddito fisso torna offerto grazie al tasso sui depositi Bce, mentre sull'azionario diventa cruciale la selezione secondo Axiom.",
+          "why": "Offre spunti utili per valutare l'allocazione degli investimenti tra obbligazioni e azioni."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Stellantis cede a Samsung SDI il 49% della joint venture StarPlus Energy",
+          "url": "https://www.wallstreetitalia.com/news/stellantis-cede-a-samsung-sdi-il-49-della-joint-venture-starplus-energy/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-30T08:15:50.000Z"
+        },
+        {
+          "title": "Market mover: l’agenda macro di mercoledì 30 dicembre 2026",
+          "url": "https://www.wallstreetitalia.com/news/market-mover-lagenda-macro-di-mercoledi-30-dicembre-2026/",
+          "source": "Wall Street Italia",
+          "time": "2026-12-30T08:10:41.000Z"
+        },
+        {
+          "title": "Stellantis vende il 49% di StarPlus Energy a Samsung SDI; titolo in rialzo",
+          "url": "https://it.investing.com/news/stock-market-news/stellantis-vende-il-49-di-starplus-energy-a-samsung-sdi-titolo-in-rialzo-3700384",
+          "source": "Investing.com Italia",
+          "time": "2026-12-30T08:00:14.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in rialzo dello 0,68% a 45.819 euro, senza notizie specifiche di rilievo nelle pubblicazioni odierne se non il contesto generale dei mercati.",
+    "etf": "MSCI World in rialzo dello 0,32% in una seduta caratterizzata da cauto rialzo in Europa, in attesa dei verbali della Fed e dei dati macro sull'inflazione.",
+    "perSymbol": {
+      "BTC": "Bitcoin in rialzo dello 0,68% a 45.819 euro, senza notizie specifiche di rilievo nelle pubblicazioni odierne se non il contesto generale dei mercati.",
+      "SWDA": "MSCI World in rialzo dello 0,32% in una seduta caratterizzata da cauto rialzo in Europa, in attesa dei verbali della Fed e dei dati macro sull'inflazione.",
+      "CSPX": "S&P 500 in rialzo dello 0,28%, muovendosi in sintonia con il clima prudente delle borse globali in attesa delle indicazioni serali dagli Stati Uniti.",
+      "CNDX": "Nasdaq 100 in lieve rialzo dello 0,10%, frenato in avvio da Wall Street e nonostante la notizia della violazione informatica subita da Alphabet sui modelli Gemini 4."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 989,
+    "assigned": 233,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
