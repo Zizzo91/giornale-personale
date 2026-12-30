@@ -1,0 +1,572 @@
+{
+  "editionId": "2026-12-30-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2026-12-30",
+  "dateLong": "Mercoledì 30 dicembre",
+  "dateShort": "mer 30 dic",
+  "generatedAt": "2026-12-30T22:27:41.431Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 5.2,
+    "feels": 2.9,
+    "min": 3.4,
+    "max": 6.3,
+    "rain": 98,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 46847,
+        "change": 3.2717076548118187,
+        "currency": "EUR",
+        "spark": "M2.0,3.9 L6.6,15.5 L11.1,15.8 L15.7,13.1 L20.3,13.3 L24.9,19.9 L29.4,26.0 L34.0,25.6 L38.6,23.4 L43.1,18.7 L47.7,13.4 L52.3,16.1 L56.9,22.1 L61.4,10.0 L66.0,13.6 L70.6,5.5 L75.1,3.3 L79.7,5.0 L84.3,5.1 L88.9,5.7 L93.4,8.6 L98.0,2.0"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.99,
+        "change": 0.25,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-30"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 757.69,
+        "change": 0.82,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-30"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1526,
+        "change": 1.4,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-30"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "20:25",
+        "event": "18ga Diretta Gol",
+        "league": "Premier League",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:10",
+        "event": "Aston Villa - Liverpool",
+        "league": "Premier League",
+        "channel": "Sky Sport Arena",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "7913acaa",
+    "title": "Autostrade, pedaggi verso un aumento del 2,1% dal 2027",
+    "url": "https://www.quattroruote.it/news/viabilita/2026/12/30/autostrade_possibile_aumento_pedaggi_2027.html",
+    "source": "Quattroruote",
+    "time": "2026-12-30T06:30:00.000Z",
+    "summary": "I pedaggi autostradali italiani sono verso un aumento del 2,1% a partire dal 2027 in attesa della comunicazione ufficiale.",
+    "why": "Rincaro diretto sui costi di spostamento e lavoro in autostrada. Da tenere d'occhio per le spese di viaggio.",
+    "section": "Lavoro e CCNL",
+    "sectionId": "lavoro"
+  },
+  "tl_dr": [
+    "I pedaggi autostradali italiani sono destinati a un adeguamento in rialzo a partire dal 1° gennaio 2027.",
+    "Il Comune di Monza vieta petardi, mortaretti e fuochi d'artificio per la notte di Capodanno.",
+    "Arriva Flowais, l'app unica per chiedere i rimborsi sui ritardi autostradali causati dai cantieri.",
+    "A Vibo Valentia scatta l'ordinanza con stop ad alcolici e vetro per il concerto di Capodanno.",
+    "Il mercato crypto segna una forte flessione con Bitcoin sotto i 41.000 dollari in calo dai picchi."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza dichiara guerra ai botti di Capodanno: vietati anche i fuochi comprati legalmente, chi rischia grosso",
+          "url": "https://www.mbnews.it/2026/12/monza-dichiara-guerra-ai-botti-di-capodanno-vietati-anche-i-fuochi-comprati-legalmente-chi-rischia-grosso/",
+          "source": "MBNews",
+          "time": "2026-12-30T06:30:00.000Z",
+          "summary": "Il Comune di Monza richiama al rispetto del regolamento vietando petardi e fuochi d'artificio con effetto di scoppio a Capodanno.",
+          "why": "Interessa la vita cittadina e le regole locali. Evita multe e comportamenti vietati in città."
+        },
+        {
+          "title": "A Monza niente botti e fuochi d'artificio (non solo a Capodanno) e c'è chi invidia l'Olanda",
+          "url": "https://www.monzatoday.it/attualita/monza-niente-botti-fuochi-capodanno.html",
+          "source": "MonzaToday",
+          "time": "2026-12-30T04:26:00.000Z",
+          "summary": "L'amministrazione comunale ricorda il divieto di botti e fuochi d'artificio a Monza non solo per la notte di Capodanno.",
+          "why": "Regolamento locale in vigore a Monza. Da rispettare per evitare sanzioni durante le feste."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Monza-Milan, al Brianteo a caccia del poker: probabili formazioni, precedenti e dove vederla in tv",
+          "url": "https://www.monzatoday.it/sport/calcio/monza-milan-formazioni-dove-vederla-tv.html",
+          "source": "MonzaToday",
+          "time": "2026-12-30T06:35:00.000Z"
+        },
+        {
+          "title": "I veglioni di Capodanno in Autodromo e in Villa Reale e quella richiesta dell'Enpa al Consorzio",
+          "url": "https://www.monzatoday.it/attualita/polemica-festa-veglione-capodanno-autodromo-enpa.html",
+          "source": "MonzaToday",
+          "time": "2026-12-30T06:35:00.000Z"
+        },
+        {
+          "title": "Dall’edilizia alla ristorazione e ai trasporti: così la ‘ndrangheta si ‘ripulisce’ in Brianza",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/cosi-la-ndrangheta-si-ripulisce-c36d1b5f",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-30T05:40:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Assegno unico gennaio 2027, le date e da quando arriva l'aumento",
+          "url": "https://www.msn.com/it-it/notizie/other/assegno-unico-gennaio-2027-le-date-e-da-quando-arriva-laumento/ar-AA2kCABg",
+          "source": "Money.it",
+          "time": "2026-12-30T10:06:00.000Z",
+          "summary": "L'Inps ha ufficializzato le date dei pagamenti dell'assegno unico di gennaio 2027, previsti dal 18 al 20 del mese.",
+          "why": "Riguarda i sussidi familiari. Controlla le date di accredito e verifica la situazione Isee."
+        },
+        {
+          "title": "Assegno unico gennaio: cosa cambia in busta paga e quali date segnare per il 2027",
+          "url": "https://www.iodonna.it/attualita/famiglia-e-lavoro/2026/12/30/assegno-unico-gennaio-cosa-cambia-in-busta-paga-e-quali-date-segnare-per-il-2027/",
+          "source": "iO Donna",
+          "time": "2026-12-30T06:38:00.000Z",
+          "summary": "Da gennaio 2027 cambiano gli importi e le soglie Isee dell'assegno unico, con scadenza a fine febbraio per il rinnovo.",
+          "why": "Impatto diretto sui conti familiari. Rinnova l'Isee entro febbraio per non perdere le agevolazioni."
+        },
+        {
+          "title": "Bonus 2027, quali arrivano in automatico e per quali devi presentare domanda",
+          "url": "https://quifinanza.it/fisco-tasse/bonus-fiscali/quali-bonus-arrivano-senza-domanda-2027/1029652/",
+          "source": "QuiFinanza",
+          "time": "2026-12-30T05:55:00.000Z",
+          "summary": "Pubblicata la guida alle 14 agevolazioni per le famiglie nel 2027, distinguendo tra bonus automatici e domande con Isee.",
+          "why": "Panoramica utile per capire quali sussidi richiedere e quali scadenze fiscali rispettare."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Telenova entra nel circuito 7Gold, Fabio Ravezzani nuovo direttore",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/30/telenova-entra-nel-circuito-7gold-fabio-ravezzani-nuovo-direttore_dc4ce3bf-2c5c-471f-845c-cabccffff017.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-30T15:15:07.000Z"
+        },
+        {
+          "title": "Agenzia delle entrate, nel 2026 erogati a famiglie e imprese rimborsi per 27 miliardi di euro (+2,7%) con oltre 4,3 milioni di pagamenti",
+          "url": "https://www.ilmessaggero.it/economia/news/fisco_rimborsi_agenzia_entrate_famiglie_imprese_pagamenti_ultime_notizie-9978638.html",
+          "source": "Il Messaggero",
+          "time": "2026-12-30T08:29:00.000Z"
+        },
+        {
+          "title": "Rimborsi fiscali 2026, record di 27 miliardi: chi ne ha beneficiato di più",
+          "url": "https://www.finanza.com/fisco/tasse-e-imposte/rimborsi-fiscali-2026-record-27-miliardi",
+          "source": "Finanza.com",
+          "time": "2026-12-30T07:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Autostrade, pedaggi verso un aumento del 2,1% dal 2027",
+          "url": "https://www.quattroruote.it/news/viabilita/2026/12/30/autostrade_possibile_aumento_pedaggi_2027.html",
+          "source": "Quattroruote",
+          "time": "2026-12-30T06:30:00.000Z",
+          "summary": "I pedaggi autostradali italiani sono verso un aumento del 2,1% a partire dal 2027 in attesa della comunicazione ufficiale.",
+          "why": "Rincaro diretto sui costi di spostamento e lavoro in autostrada. Da tenere d'occhio per le spese di viaggio."
+        },
+        {
+          "title": "Autostrade, arriva Flowais: l’app unica per chiedere i rimborsi sui ritardi causati dai cantieri (ma i pagamenti arriveranno 6 mesi dopo)",
+          "url": "https://www.msn.com/it-it/tecnologia/software/autostrade-arriva-flowais-l-app-unica-per-chiedere-i-rimborsi-sui-ritardi-causati-dai-cantieri-ma-i-pagamenti-arriveranno-6-mesi-dopo/ar-AA2kBrgI",
+          "source": "Corriere della Sera",
+          "time": "2026-12-30T02:03:40.000Z",
+          "summary": "Arriva Flowais, l'app unica per richiedere i rimborsi sui ritardi autostradali accumulati a causa dei cantieri.",
+          "why": "Permette di recuperare soldi per i disagi in autostrada. Salva l'app per inoltrare le richieste."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ex Ilva, incontro al ministero del Lavoro anticipato al 15 gennaio",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/ex-ilva-incontro-al-ministero-del-lavoro-anticipato-al-15-gennaio_8f270627-c04b-42df-a68f-02273f364ec0.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-30T15:15:40.000Z"
+        },
+        {
+          "title": "Autostrade, in coda per i cantieri? Ora il rimborso del pedaggio si chiede con un clic (grazie a Flowais)",
+          "url": "https://www.milanofinanza.it/news/autostrade-in-coda-per-i-cantieri-ora-il-rimborso-del-pedaggio-si-chiede-con-un-clic-grazie-a-202612301750016424",
+          "source": "Milano Finanza",
+          "time": "2026-12-30T13:59:00.000Z"
+        },
+        {
+          "title": "Pedaggi autostrade: aumento in vista dal 2027",
+          "url": "https://www.msn.com/it-it/notizie/other/pedaggi-autostrade-aumento-in-vista-dal-2027/ar-AA2kDlF1",
+          "source": "Motorionline",
+          "time": "2026-12-30T09:43:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Capodanno a Vibo, scatta l'ordinanza: stop ad alcolici, vetro e lattine per il concerto con Emis Killa",
+          "url": "https://www.zoom24.it/news/391869533702/capodanno-a-vibo-scatta-l-ordinanza-stop-ad-alcolici-vetro-e-lattine-per-il-concerto-con-emis-killa",
+          "source": "Zoom24",
+          "time": "2026-12-30T17:02:35.000Z",
+          "summary": "A Vibo Valentia scatta l'ordinanza per il Capodanno in piazza con divieto assoluto di alcolici, vetro e lattine.",
+          "why": "Aggiornamento di cronaca locale e sicurezza per chi partecipa agli eventi in centro a Vibo."
+        },
+        {
+          "title": "Strade Sicure, La Gamba (FdI): «14 militari in più a Vibo, lo Stato rafforza la sua presenza»",
+          "url": "https://www.zoom24.it/news/90148081158/strade-sicure-la-gamba-fdi-14-militari-in-pi-a-vibo-lo-stato-rafforza-la-sua-presenza",
+          "source": "Zoom24",
+          "time": "2026-12-30T19:58:00.000Z",
+          "summary": "Rafforzamento della presenza dello Stato a Vibo Valentia con l'arrivo di 14 militari in più per l'operazione Strade Sicure.",
+          "why": "Notizia di sicurezza e controllo del territorio nella provincia di Vibo Valentia."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Vibo, è scontro sul nuovo mutuo da 300mila euro per il palazzetto di Moderata Durant",
+          "url": "https://www.zoom24.it/news/502464941574/vibo-e-scontro-sul-nuovo-mutuo-da-300mila-euro-per-il-palazzetto-di-moderata-durant",
+          "source": "Zoom24",
+          "time": "2026-12-30T21:02:33.000Z"
+        },
+        {
+          "title": "Dolorosa perdita colpisce il Vibonese: comunità in lutto per una morte prematura (NOME)",
+          "url": "https://www.zoom24.it/news/477768879622/dolorosa-perdita-colpisce-il-vibonese-comunit-in-lutto-per-una-morte-prematura-nome",
+          "source": "Zoom24",
+          "time": "2026-12-30T20:20:00.000Z"
+        },
+        {
+          "title": "UILTuCS Calabria sull’inchiesta Food Distribution: «La disperazione dei lavoratori non può diventare un modello di business»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/30/uiltucs-calabria-sullinchiesta-food-distribution-la-disperazione-dei-lavoratori-non-puo-diventare-un-modello-di-business/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-30T19:04:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Capodanno in televisione, Rai e Mediaset preparano la sfida: Liorni e Panicucci protagonisti della notte di San Silvestro",
+          "url": "https://www.tvblog.it/post/capodanno-in-televisione-rai-e-mediaset-preparano-la-sfida-liorni-e-panicucci-protagonisti-della-notte-di-san-silvestro",
+          "source": "TvBlog",
+          "time": "2026-12-30T19:00:41.000Z",
+          "summary": "Rai e Mediaset sfidano il pubblico la notte di San Silvestro con Marco Liorni su Rai1 e Federica Panicucci su Canale 5.",
+          "why": "Programmazione TV della notte di Capodanno per orientarsi tra i programmi in onda."
+        },
+        {
+          "title": "Asterix e il Regno di Nubia: Obelix alle prese con un eroe bambino nella clip esclusiva del film",
+          "url": "https://movieplayer.it/news/asterix-e-il-regno-di-nubia-clip-esclusiva_172692/",
+          "source": "Movieplayer",
+          "time": "2026-12-30T19:09:22.000Z",
+          "summary": "Il film d'animazione Asterix e il Regno di Nubia uscirà al cinema il 6 gennaio in anteprima e dal 13 in tutte le sale.",
+          "why": "Segnala le nuove uscite cinematografiche in sala per il periodo festivo."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Marvel, Kevin Feige svela il piano per il futuro del MCU dopo Avengers: Secret Wars",
+          "url": "https://www.bestmovie.it/news/marvel-kevin-feige-svela-il-piano-per-il-futuro-del-mcu-dopo-avengers-secret-wars/985733/",
+          "source": "Bestmovie",
+          "time": "2026-12-30T21:12:46.000Z"
+        },
+        {
+          "title": "Il prossimo thriller di Sydney Sweeney riporterà al cinema una delle leggende più inquietanti di sempre",
+          "url": "https://www.bestmovie.it/news/il-prossimo-thriller-di-sydney-sweeney-riportera-al-cinema-una-delle-leggende-piu-inquietanti-di-sempre/985726/",
+          "source": "Bestmovie",
+          "time": "2026-12-30T20:50:03.000Z"
+        },
+        {
+          "title": "Sting come finisce? La verità sul ragno gigante e un finale che lascia tutto in sospeso",
+          "url": "https://www.badtaste.it/articoli/sting-come-finisce-la-verita-sul-ragno-gigante-e-un-finale-che-lascia-tutto-in-sospeso",
+          "source": "BadTaste",
+          "time": "2026-12-30T20:30:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Calcio: De Rossi, 'Lucca l'ho voluto fortemente, già dal Monza insieme a Osmajic'",
+          "url": "https://www.msn.com/it-it/sport/calcio/calcio-de-rossi-lucca-l-ho-voluto-fortemente-gi%C3%A0-dal-monza-insieme-a-osmajic/ar-AA2kCAWK",
+          "source": "Ansa",
+          "time": "2026-12-30T05:05:00.000Z",
+          "summary": "Lorenzo Lucca è il primo rinforzo del mercato invernale del Genoa. L'attaccante arriva in prestito con diritto di riscatto e controriscatto dal Napoli.",
+          "why": "Ufficialità di calciomercato e trasferimenti di rilievo in Serie A."
+        },
+        {
+          "title": "Licata, ufficiale Domenico Giacomarro: il tecnico del ritorno in gialloblù debutta contro la Reggina",
+          "url": "https://www.goalsicilia.it/licata-ufficiale-domenico-giacomarro-il-tecnico-del-ritorno-in-gialloblu-debutta-contro-la-reggina/",
+          "source": "GoalSicilia.it",
+          "time": "2026-12-30T13:50:00.000Z",
+          "summary": "Il Licata Calcio ha scelto Domenico Giacomarro come nuovo allenatore della prima squadra, subentrando dopo i recenti scossoni in panchina.",
+          "why": "Cambio di guida tecnica in Serie D."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Serie A: Fiorentina-Lazio in campo il 2 gennaio alle 15 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-fiorentina-lazio-in-campo-il-2-gennaio-alle-15-diretta_ed461db2-a7ca-40cc-a74e-e4567fd5e46d.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-30T19:20:10.000Z"
+        },
+        {
+          "title": "Serie A: Inter-Sassuolo in campo il 3 gennaio alle 12.30 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-inter-sassuolo-in-campo-il-3-gennaio-alle-12.30-diretta_8e2178fb-7ad4-466b-9584-9ff4fb438458.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-30T19:05:05.000Z"
+        },
+        {
+          "title": ">>>ANSA/Diogenes morto in mare, per calcio del Brasile un' altra fine d'anno tragica",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/ansadiogenes-morto-in-mare-per-calcio-del-brasile-un-altra-fine-danno_227de6e1-f6b9-473b-acd0-af89626626de.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-30T16:14:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T14:00:02.000Z",
+          "summary": "Max Verstappen ha superato il campione Kimi Antonelli vincendo il sondaggio annuale dei team principal di Formula 1 per la stagione 2026.",
+          "why": "Riconoscimento ufficiale e votazione tra i team principal di F1."
+        },
+        {
+          "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
+          "url": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T13:00:03.000Z",
+          "summary": "Franco Colapinto riflette sulle difficoltà e sulla stagione di F1 2026, segnata da vari momenti complessi tra cui il contatto a Baku.",
+          "why": "Bilancio di fine stagione di un pilota di Formula 1."
+        },
+        {
+          "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T12:24:08.000Z",
+          "summary": "Confermato anche quest'anno il tradizionale regalo di Natale inviato da Lewis Hamilton allo staff della Ferrari in vista della nuova stagione.",
+          "why": "Curiosità e retroscena ufficiale dal box Ferrari in F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
+          "url": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T20:00:04.000Z"
+        },
+        {
+          "title": "Rolex 24 at Daytona sells out infield tickets for first time ever",
+          "url": "https://www.motorsport.com/imsa/news/rolex-24-at-daytona-sells-out-infield-admission-tickets-for-first-time-ever-/10885656/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T19:30:55.000Z"
+        },
+        {
+          "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
+          "url": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T18:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "The Trillion-Dollar Haircut",
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+          "source": "The Block",
+          "time": "2026-12-30T17:35:00.000Z",
+          "summary": "Il valore complessivo del mercato crypto scende a 1,8 mila miliardi di dollari, con Bitcoin sotto i 41.000 dollari.",
+          "why": "Mostra l'andamento ribassista di Bitcoin e delle criptovalute rispetto ai massimi precedenti."
+        },
+        {
+          "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+          "source": "The Block",
+          "time": "2026-12-30T22:00:42.000Z",
+          "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+          "source": "The Block",
+          "time": "2026-12-30T19:13:50.000Z"
+        },
+        {
+          "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+          "source": "The Block",
+          "time": "2026-12-30T17:22:18.000Z"
+        },
+        {
+          "title": "Mare Group, raccolti altri sei milioni. Aumento di capitale per il piano 2027-28",
+          "url": "https://www.ilsole24ore.com/art/mare-group-raccolti-altri-sei-milioni-aumento-capitale-il-piano-2027-28-AJDR2v0C",
+          "source": "Il Sole 24 Ore — Finanza",
+          "time": "2026-12-30T15:55:12.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo del 3,27% a 46.847 euro. Il mercato crypto si muove in un contesto segnato da aggiornamenti tecnici su Ethereum, nuove regole sui stablecoin e stime sul patrimonio di Satoshi.",
+    "etf": "In rialzo dello 0,25% a 132,99 euro. L'indice globale segue la tendenza positiva delle borse, in attesa dei verbali della Federal Reserve e delle indicazioni dai mercati azionari.",
+    "perSymbol": {
+      "BTC": "In rialzo del 3,27% a 46.847 euro. Il mercato crypto si muove in un contesto segnato da aggiornamenti tecnici su Ethereum, nuove regole sui stablecoin e stime sul patrimonio di Satoshi.",
+      "SWDA": "In rialzo dello 0,25% a 132,99 euro. L'indice globale segue la tendenza positiva delle borse, in attesa dei verbali della Federal Reserve e delle indicazioni dai mercati azionari.",
+      "CSPX": "In rialzo dello 0,82% a 757,69 euro. Wall Street mostra dinamismo nonostante un avvio piatto e la debolezza del settore chip, in attesa della pubblicazione dei verbali della Fed.",
+      "CNDX": "In rialzo del 1,40% a 1526 euro. Il listino tecnologico guida i guadagni di seduta, muovendosi in un contesto di attesa per le prossime mosse della politica monetaria della Federal Reserve."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1008,
+    "assigned": 261,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
