@@ -1,0 +1,575 @@
+{
+  "editionId": "2026-12-31-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2026-12-31",
+  "dateLong": "Giovedì 31 dicembre",
+  "dateShort": "gio 31 dic",
+  "generatedAt": "2026-12-31T10:39:38.374Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 6.1,
+    "feels": 4.2,
+    "min": 2.8,
+    "max": 7.6,
+    "rain": 100,
+    "icon": "🌧️",
+    "label": "rovesci"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 47872,
+        "change": 4.634860751918097,
+        "currency": "EUR",
+        "spark": "M2.0,17.3 L6.6,17.5 L11.1,15.2 L15.7,15.4 L20.3,20.9 L24.9,26.0 L29.4,25.6 L34.0,23.9 L38.6,19.9 L43.1,15.4 L47.7,17.7 L52.3,22.8 L56.9,12.7 L61.4,15.6 L66.0,8.9 L70.6,7.0 L75.1,8.5 L79.7,8.6 L84.3,9.0 L88.9,11.5 L93.4,4.6 L98.0,2.0"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.99,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-31"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 757.69,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-31"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1526,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-31"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "12:10",
+        "event": "Garmisch Partenkirchen: HS142 donne: Qualificazioni",
+        "league": "",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "16:15",
+        "event": "Garmisch Partenkirchen: HS142 uomini: Qualificazioni",
+        "league": "",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:30",
+        "event": "Finale Coppa d'Africa Senegal-Marocco",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "06:00",
+        "event": "Gp Cina Race 2 F1 Academy",
+        "league": "",
+        "channel": "Sky Sport F1",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "ef7575de",
+    "title": "Pedaggi autostrade: aumento in vista dal 2027",
+    "url": "https://www.msn.com/it-it/notizie/other/pedaggi-autostrade-aumento-in-vista-dal-2027/ar-AA2kDlF1",
+    "source": "Motorionline",
+    "time": "2026-12-30T09:43:27.000Z",
+    "summary": "I pedaggi autostradali italiani subiscono un nuovo adeguamento tariffario a partire dal 1° gennaio 2027.",
+    "why": "Impatto diretto sui costi di spostamento in autostrada. Richiede attenzione alle nuove tariffe.",
+    "section": "Lavoro e CCNL",
+    "sectionId": "lavoro"
+  },
+  "tl_dr": [
+    "I pedaggi autostradali italiani aumentano a partire dal 1° gennaio 2027.",
+    "Il Monza affronterà il Milan al Brianteo il 2 gennaio 2027 per la ripresa del campionato.",
+    "Nel 2026 i rimborsi fiscali dell'Agenzia delle Entrate hanno raggiunto la cifra record di 27 miliardi.",
+    "Il botteghino cinematografico del 2026 segna un record con oltre 85 milioni di spettatori.",
+    "Gli ETF su Bitcoin registrano afflussi per 53 milioni nel penultimo giorno di contrattazione del 2026."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza-Milan, al Brianteo a caccia del poker: probabili formazioni, precedenti e dove vederla in tv",
+          "url": "https://www.monzatoday.it/sport/calcio/monza-milan-formazioni-dove-vederla-tv.html",
+          "source": "MonzaToday",
+          "time": "2026-12-30T06:35:00.000Z",
+          "summary": "Il Monza ospita il Milan al Brianteo sabato 2 gennaio 2027 per la prima partita del nuovo anno dopo le vittorie contro Como, Juventus e Venezia.",
+          "why": "Riguarda la squadra del cuore: verifica data, orario e dove vedere il match in tv."
+        },
+        {
+          "title": "L’ultimo bilancio del sindaco Pilotto. Metropolitana, scuole, Pgt e welfare: “Chi arriva a Monza troverà tutto in ordine”",
+          "url": "https://www.ilgiorno.it/monza-brianza/politica/ultimo-bilancio-sindaco-pilotto-ks2ic7gf",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-31T01:00:00.000Z",
+          "summary": "Il sindaco di Monza Pilotto traccia il bilancio di fine mandato tra metropolitana, scuole, Pgt e welfare prima delle elezioni.",
+          "why": "Importante per la vita cittadina e i progetti in corso a Monza. Controlla lo stato dei servizi comunali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Speranze chiamate Chiara, Giulia e Francesco. Il Ronin Monza si rilancia guardando al futuro",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/speranze-chiamate-chiara-giulia-e-048c76e1",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-31T07:26:00.000Z"
+        },
+        {
+          "title": "\"Riporteremo in municipio centrodestra e buon governo\"",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/riporteremo-in-municipio-8c67f8cc",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-31T05:31:10.000Z"
+        },
+        {
+          "title": "Battisti in veste power trio. Il concerto dei Formula B al Teatro Villoresi di Monza",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/battisti-in-veste-power-trio-07ed2f00",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-31T04:17:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Rimborsi fiscali, record da 27 miliardi nel 2026: cosa cambia per chi aspetta ancora il 730",
+          "url": "https://www.money.it/rimborsi-fiscali-record-27-miliardi-2026-730-senza-sostituto",
+          "source": "Money.it",
+          "time": "2026-12-31T01:28:00.000Z",
+          "summary": "L'Agenzia delle Entrate ha erogato nel 2026 rimborsi fiscali per 27 miliardi di euro, segnando un record storico con una crescita dell'Irpef.",
+          "why": "Utile per capire l'andamento dei rimborsi fiscali e le tempistiche del 730."
+        },
+        {
+          "title": "ISEE 2027 a Torino: quando rinnovarlo, documenti per la DSU e bonus per le famiglie",
+          "url": "https://torinotopnews.it/economia/isee-2027-torino-rinnovo-dsu-documenti-bonus-famiglie/",
+          "source": "torinotopnews.it",
+          "time": "2026-12-30T16:00:00.000Z",
+          "summary": "ISEE 2027 a Torino: rinnovo DSU, redditi e patrimoni 2025, documenti, prima casa, assegno unico e bonus. Le regole INPS e cosa verificare.",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Telenova entra nel circuito 7Gold, Fabio Ravezzani nuovo direttore",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/30/telenova-entra-nel-circuito-7gold-fabio-ravezzani-nuovo-direttore_dc4ce3bf-2c5c-471f-845c-cabccffff017.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-30T15:15:07.000Z"
+        },
+        {
+          "title": "Bonus 2027 senza Isee, quali agevolazioni si possono ottenere anche con redditi alti",
+          "url": "https://quifinanza.it/fisco-tasse/bonus-fiscali/bonus-2027-senza-isee/1029730/",
+          "source": "QuiFinanza",
+          "time": "2026-12-30T13:15:00.000Z"
+        },
+        {
+          "title": "Rimborsi fiscali 2026, record di 27 miliardi: chi ne ha beneficiato di più",
+          "url": "https://www.finanza.com/fisco/tasse-e-imposte/rimborsi-fiscali-2026-record-27-miliardi",
+          "source": "Finanza.com",
+          "time": "2026-12-30T07:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Pedaggi autostrade: aumento in vista dal 2027",
+          "url": "https://www.msn.com/it-it/notizie/other/pedaggi-autostrade-aumento-in-vista-dal-2027/ar-AA2kDlF1",
+          "source": "Motorionline",
+          "time": "2026-12-30T09:43:27.000Z",
+          "summary": "I pedaggi autostradali italiani subiscono un nuovo adeguamento tariffario a partire dal 1° gennaio 2027.",
+          "why": "Impatto diretto sui costi di spostamento in autostrada. Richiede attenzione alle nuove tariffe."
+        },
+        {
+          "title": "Autostrade, in coda per i cantieri? Ora il rimborso del pedaggio si chiede con un clic (grazie a Flowais)",
+          "url": "https://www.milanofinanza.it/news/autostrade-in-coda-per-i-cantieri-ora-il-rimborso-del-pedaggio-si-chiede-con-un-clic-grazie-a-202612301750016424",
+          "source": "Milano Finanza",
+          "time": "2026-12-30T13:59:00.000Z",
+          "summary": "Aiscat e le concessionarie lanciano la piattaforma Flowais per chiedere con un clic il rimborso del pedaggio in caso di ritardi per cantieri.",
+          "why": "Permette di ottenere rimborsi per i disagi autostradali. Conserva il link per eventuali richieste."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ex Ilva, incontro al ministero del Lavoro anticipato al 15 gennaio",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/ex-ilva-incontro-al-ministero-del-lavoro-anticipato-al-15-gennaio_8f270627-c04b-42df-a68f-02273f364ec0.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-30T15:15:40.000Z"
+        },
+        {
+          "title": "Lavoro nel Lazio, disoccupazione in aumento e contratti sempre più precari",
+          "url": "https://www.rainews.it/tgr/lazio/articoli/2026/12/lavoro-nel-lazio-disoccupazione-in-aumento-e-contratti-sempre-piu-precari-1dc7b194-6210-4d12-af8c-993d1f994165.html",
+          "source": "Rai News",
+          "time": "2026-12-30T03:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Notte di fuoco a Roma, bruciano dieci auto",
+          "url": "https://www.corrieredellacalabria.it/2026/12/31/notte-fuoco-roma-bruciano-dieci-auto/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-31T10:30:58.000Z",
+          "summary": "Accertamenti sulle cause del rogo L'articolo Notte di fuoco a Roma, bruciano dieci auto proviene da Corriere della Calabria .",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Centrosinistra Calabria, in Consiglio regionale una mozione per Cuba",
+          "url": "https://www.ansa.it/calabria/notizie/2026/12/31/centrosinistra-calabria-in-consiglio-regionale-una-mozione-per-cuba_17798648-5fe0-4f12-a892-c8a96437aed8.html",
+          "source": "ANSA Calabria",
+          "time": "2026-12-31T10:12:34.000Z"
+        },
+        {
+          "title": "Operazione SKY, scarcerato Filippo Gallo: decisivo il ricorso in Cassazione",
+          "url": "https://www.corrieredellacalabria.it/2026/12/31/operazione-sky-scarcerato-filippo-gallo-decisivo-il-ricorso-in-cassazione/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-31T09:58:35.000Z"
+        },
+        {
+          "title": "Dopo Sinner, tocca a Musetti: il Six Kings Slam resta italiano",
+          "url": "https://www.corrieredellacalabria.it/2026/12/31/dopo-sinner-tocca-a-musetti-il-six-kings-slam-resta-italiano/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-31T09:38:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Ma il cinema non era \"morto\"? Altroché: il box office del 2026 segna numeri da record",
+          "url": "https://movieplayer.it/articoli/film-visti-cinema-2026-incasso-box-office_38397/",
+          "source": "Movieplayer",
+          "time": "2026-12-31T09:30:00.000Z",
+          "summary": "Il box office cinematografico del 2026 in Italia chiude con oltre 85,5 milioni di spettatori e 658 milioni di euro, tornando ai livelli pre-pandemia.",
+          "why": "Offre una panoramica sullo stato di salute delle sale cinematografiche e sui dati di affluenza."
+        },
+        {
+          "title": "I 10 migliori film del 2026 secondo Best Movie: la classifica di fine anno",
+          "url": "https://www.bestmovie.it/news/10-migliori-film-del-2026-best-movie-classifica/985737/",
+          "source": "Bestmovie",
+          "time": "2026-12-31T09:06:55.000Z",
+          "summary": "La rivista Best Movie pubblica la classifica dei 10 migliori film usciti nel corso del 2026 tra kolossal e cinema italiano.",
+          "why": "Utile per scegliere titoli di qualità da recuperare sulle piattaforme o in home video."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Rocky sono io, la recensione: come la vita di Sylvester Stallone è diventata un grande film",
+          "url": "https://www.badtaste.it/recensioni/rocky-sono-io-la-recensione-come-la-vita-di-sylvester-stallone-e-diventata-un-grande-film",
+          "source": "BadTaste",
+          "time": "2026-12-31T10:38:18.000Z"
+        },
+        {
+          "title": "Altro che Carrie: su Netflix, l'horror italiano in cui un ragazzo ha una \"dono\" impossibile da accettare",
+          "url": "https://www.badtaste.it/articoli/altro-che-carrie-su-netflix-lhorror-italiano-in-cui-un-ragazzo-ha-una-dono-impossibile-da-accettare",
+          "source": "BadTaste",
+          "time": "2026-12-31T10:30:38.000Z"
+        },
+        {
+          "title": "L'Anno che Verrà 2026, la fine dell'anno da Palermo: ospiti, orari e la scaletta dei cantanti",
+          "url": "https://www.badtaste.it/articoli/lanno-che-verra-2026-la-fine-dellanno-da-palermo-ospiti-orari-e-la-scaletta-dei-cantanti",
+          "source": "BadTaste",
+          "time": "2026-12-31T10:18:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Fiorentina-Lazio in campo il 2 gennaio alle 15 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-fiorentina-lazio-in-campo-il-2-gennaio-alle-15-diretta_ed461db2-a7ca-40cc-a74e-e4567fd5e46d.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-30T19:20:10.000Z",
+          "summary": "La Serie A propone la sfida Fiorentina-Lazio in programma il 2 gennaio alle ore 15.",
+          "why": "Partita di Serie A in calendario."
+        },
+        {
+          "title": "Serie A: Inter-Sassuolo in campo il 3 gennaio alle 12.30 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-inter-sassuolo-in-campo-il-3-gennaio-alle-12.30-diretta_8e2178fb-7ad4-466b-9584-9ff4fb438458.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-30T19:05:05.000Z",
+          "summary": "Il match di Serie A Inter-Sassuolo si disputerà il 3 gennaio alle ore 12.30.",
+          "why": "Partita di Serie A in calendario."
+        },
+        {
+          "title": "Serie A: Cagliari-Genoa in campo il 2 gennaio alle 12.30 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/calcio-de-rossi-cagliari-avversario-scomodo-e-da-rispettare_80f3e866-43c9-4ce0-aad4-bcdf76803503.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-30T15:37:15.000Z",
+          "summary": "Cagliari-Genoa si giocherà il 2 gennaio alle ore 12.30 con la convocazione di Ostigard.",
+          "why": "Partita di Serie A in calendario."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La Reggina pronta ad aprire le porte girevoli d’inverno",
+          "url": "https://www.msn.com/it-it/notizie/other/la-reggina-pronta-ad-aprire-le-porte-girevoli-d-inverno/ar-AA2kFqcf",
+          "source": "Gazzetta del Sud",
+          "time": "2026-12-31T00:55:00.000Z"
+        },
+        {
+          "title": "Reggina-Roccella, ultimo atto del 2026 al Sant’Agata",
+          "url": "https://www.ntacalabria.it/sport-calabrese/calcio/reggina-roccella-ultimo-atto-del-2026-al-santagata.html",
+          "source": "Nt&#224; Calabria",
+          "time": "2026-12-30T22:52:00.000Z"
+        },
+        {
+          "title": "Premier: l'Arsenal allunga in testa, lo United vince ancora",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/premier-larsenal-allunga-in-testa-lo-united-vince-ancora_99a58cf2-6786-4a09-8f46-05ea91e03555.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-30T22:45:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-31T09:53:53.000Z",
+          "summary": "Lando Norris è stato nominato Membro dell'Ordine dell'Impero Britannico (MBE) nella lista dei riconoscimenti di Capodanno.",
+          "why": "Riconoscimento ufficiale per un pilota di F1."
+        },
+        {
+          "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T17:00:05.000Z",
+          "summary": "Bilancio della stagione 2026 per Racing Bulls, che ha guidato il midfield di Formula 1.",
+          "why": "Resoconto di fine stagione di una scuderia."
+        },
+        {
+          "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
+          "url": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T20:00:04.000Z",
+          "summary": "Eddie Irvine commenta la gestione delle tensioni tra Charles Leclerc e Lewis Hamilton in casa Ferrari.",
+          "why": "Approfondimento sulle dinamiche dei piloti Ferrari."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "BMW says brake issues in IMSA and WEC completely unrelated",
+          "url": "https://www.motorsport.com/wec/news/bmw-says-brake-issues-in-imsa-and-wec-completely-unrelated/10885699/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-31T10:30:03.000Z"
+        },
+        {
+          "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-31T09:13:06.000Z"
+        },
+        {
+          "title": "Rolex 24 at Daytona sells out infield tickets for first time ever",
+          "url": "https://www.motorsport.com/imsa/news/rolex-24-at-daytona-sells-out-infield-admission-tickets-for-first-time-ever-/10885656/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-30T19:30:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Gli ETF su Bitcoin registrano afflussi per 53 milioni di dollari nel penultimo giorno di negoziazione del 2026",
+          "url": "https://it.tradingview.com/news/cointelegraph:45c52001c6c55:0/",
+          "source": "it.tradingview",
+          "time": "2026-12-30T16:38:00.000Z",
+          "summary": "Gli ETF spot su Bitcoin negli Stati Uniti registrano afflussi netti per 53 milioni di dollari nel penultimo giorno di contrattazione del 2026.",
+          "why": "Monitora i flussi di capitale sugli ETF Bitcoin in vista della chiusura d'anno."
+        },
+        {
+          "title": "Wall Street ha chiuso con Bitcoin? Nel 2026, 7,4 miliardi di dollari sono usciti dagli ETF, con una sola eccezione",
+          "url": "https://it.finance.yahoo.com/notizie/wall-street-chiuso-con-bitcoin-092224999.html",
+          "source": "YAHOO!",
+          "time": "2026-12-30T20:22:00.000Z",
+          "summary": "Nel corso del 2026 gli ETF Bitcoin hanno registrato deflussi complessivi per 7,4 miliardi di dollari, legati anche alla chiusura di posizioni di hedge fund.",
+          "why": "Fornisce il bilancio annuale dei movimenti di mercato sugli ETF crypto."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "I titoli Cybersecurity prolungano il rally dopo gli incidenti di Google e Anthropic",
+          "url": "https://it.investing.com/news/stock-market-news/i-titoli-cybersecurity-prolungano-il-rally-dopo-gli-incidenti-di-google-e-anthropic-3701100",
+          "source": "Investing.com Italia",
+          "time": "2026-12-31T09:37:39.000Z"
+        },
+        {
+          "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+          "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+          "source": "The Block",
+          "time": "2026-12-31T09:13:35.000Z"
+        },
+        {
+          "title": "Brunello Cucinelli colpita da richiesta di riscatto dopo un attacco informatico",
+          "url": "https://it.investing.com/news/stock-market-news/brunello-cucinelli-colpita-da-richiesta-di-riscatto-dopo-un-attacco-informatico-3701088",
+          "source": "Investing.com Italia",
+          "time": "2026-12-31T08:58:36.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "In rialzo del 4,63% nelle 24 ore, sostenuto da afflussi sugli ETF spot per 53 milioni nel penultimo giorno dell'anno, nonostante un bilancio 2026 segnato da deflussi netti per 7,4 miliardi.",
+    "etf": "Seduta piatta con variazione dello 0,00%, in linea con la debolezza delle borse europee nell'ultima seduta a orario ridotto del 2026 e mercati in attesa.",
+    "perSymbol": {
+      "BTC": "In rialzo del 4,63% nelle 24 ore, sostenuto da afflussi sugli ETF spot per 53 milioni nel penultimo giorno dell'anno, nonostante un bilancio 2026 segnato da deflussi netti per 7,4 miliardi.",
+      "SWDA": "Seduta piatta con variazione dello 0,00%, in linea con la debolezza delle borse europee nell'ultima seduta a orario ridotto del 2026 e mercati in attesa.",
+      "CSPX": "Seduta piatta a 0,00% in attesa delle contrattazioni regolari di Wall Street, senza notizie macroeconomiche specifiche di rilievo nell'ultima sessione dell'anno.",
+      "CNDX": "Seduta piatta con variazione dello 0,00%, in una giornata caratterizzata da scambi ridotti in Europa e attesa per la chiusura delle contrattazioni di fine anno a Wall Street."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 1044,
+    "assigned": 249,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
