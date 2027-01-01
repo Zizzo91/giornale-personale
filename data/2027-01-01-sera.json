@@ -1,0 +1,577 @@
+{
+  "editionId": "2027-01-01-sera",
+  "slot": "sera",
+  "slotLabel": "Edizione della Sera",
+  "date": "2027-01-01",
+  "dateLong": "Venerdì 1 gennaio",
+  "dateShort": "ven 1 gen",
+  "generatedAt": "2027-01-01T22:12:33.751Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 4.3,
+    "feels": 2.5,
+    "min": -2.4,
+    "max": 6.6,
+    "rain": 15,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 45276,
+        "change": -3.5790766072585094,
+        "currency": "EUR",
+        "spark": "M2.0,16.4 L6.6,13.9 L11.1,14.1 L15.7,20.3 L20.3,26.0 L24.9,25.6 L29.4,23.6 L34.0,19.2 L38.6,14.2 L43.1,16.7 L47.7,22.4 L52.3,11.1 L56.9,14.4 L61.4,6.8 L66.0,4.7 L70.6,6.3 L75.1,6.5 L79.7,7.0 L84.3,9.8 L88.9,2.0 L93.4,3.5 L98.0,9.4"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.99,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2027-01-01"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 757.69,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2027-01-01"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1526,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2027-01-01"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "08:25",
+        "event": "Les Rousses: Sprint TC: Qualificazioni",
+        "league": "",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:00",
+        "event": "Finale Campionato Primavera Fiorentina-Parma",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:55",
+        "event": "Leeds United - Everton",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno e Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "21:00",
+        "event": "Rally Dreamer",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "fb4a686f",
+    "title": "Autostrade, aumentano i pedaggi: rincari del 2,10% sulla Milano-Varese e del 6,62% sulla Pedemontana",
+    "url": "https://www.varesenews.it/2027/01/autostrade-aumentano-i-pedaggi-rincari-del-210-sulla-milano-varese-e-del-662-sulla-pedemontana/2786152/",
+    "source": "VareseNews",
+    "time": "2027-01-01T10:14:00.000Z",
+    "summary": "Dal 1 gennaio 2027 scattano gli adeguamenti tariffari autostradali con rincari del 2,10% sulla Milano-Varese e del 6,62% sulla Pedemontana.",
+    "why": "Incide direttamente sui tuoi costi di spostamento in autostrada.",
+    "section": "Lavoro e CCNL",
+    "sectionId": "lavoro"
+  },
+  "tl_dr": [
+    "Dal 1 gennaio scattano i rincari dei pedaggi autostradali, tra cui il 2,10% sulla Milano-Varese e il 6,62% sulla Pedemontana.",
+    "Al San Gerardo di Monza il primo nato del 2027 è Giorgio, venuto al mondo alle 00.55 e residente a Busnago.",
+    "Gli ETF Bitcoin spot statunitensi registrano nel 2026 i primi deflussi netti annuali per circa 7,3 miliardi di dollari.",
+    "Domani alle 20.45 il Monza ospita il Milan al Brianteo per la ripresa del campionato di Serie A.",
+    "Il rinnovo dell'ISEE è obbligatorio all'inizio del 2027 per non perdere bonus e agevolazioni in scadenza."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "San Gerardo di Monza, il primo nato del 2027 è Giorgio: un maschietto per la felicità di mamma Federica e papà Luca",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/giorgioprimo-nato-2027-san-gerardo-v2k6lm11",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2027-01-01T10:27:33.000Z",
+          "summary": "Il primo nato del 2027 all'ospedale San Gerardo di Monza è Giorgio, un maschietto venuto al mondo alle 00.55 che pesa 3500 grammi.",
+          "why": "Segnala le notizie dell'ospedale di Monza. Nessuna azione richiesta."
+        },
+        {
+          "title": "Milan, Amorim lancia l’assalto al 2027: “Dobbiamo vincere un titolo”. Ma il Monza è pronto a stupire ancora",
+          "url": "https://www.ilgiorno.it/monza-brianza/sport/monza-calcio/monza-milan-derby-lombardo-vnlu0f9x",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2027-01-01T15:04:51.000Z",
+          "summary": "Il Milan fa visita al Monza domani alle 20.45 con l'obiettivo di ritrovare i tre punti dopo i pareggi prima di Natale.",
+          "why": "Ti interessa per la partita del Monza. Verifica gli orari per seguire l'incontro."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Oltre 5.300 bambini nati in un anno: ecco dove si nasce di più in Brianza",
+          "url": "https://www.monzatoday.it/social/nascite-brianza-2026-classifica-ospedali.html",
+          "source": "MonzaToday",
+          "time": "2027-01-01T09:22:00.000Z"
+        },
+        {
+          "title": "Probabile formazione - Verso Monza-Milan: scelta su Rabiot, dubbio a sinistra",
+          "url": "https://www.msn.com/it-it/notizie/other/probabile-formazione-verso-monza-milan-scelta-su-rabiot-dubbio-a-sinistra/ar-AA2kJlXs",
+          "source": "Milan News",
+          "time": "2027-01-01T07:45:00.000Z"
+        },
+        {
+          "title": "Monza-Milan: probabili formazioni e diretta. Dove si vede in tv e streaming",
+          "url": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153614470/monza-milan_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming",
+          "source": "Tuttosport",
+          "time": "2027-01-01T06:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Assegno Unico 2027, calendario mensile INPS dei pagamenti",
+          "url": "https://www.msn.com/it-it/notizie/other/assegno-unico-2027-calendario-mensile-inps-dei-pagamenti/ar-AA2kIWxz",
+          "source": "PMI.it",
+          "time": "2027-01-01T00:54:00.000Z",
+          "summary": "L'INPS ha pubblicato il calendario mensile dei pagamenti dell'Assegno Unico 2027, con i primi accrediti previsti dal 18 gennaio.",
+          "why": "Riguarda i sussidi economici familiari. Controlla le date per verificare l'accredito."
+        },
+        {
+          "title": "ISEE 2027, cosa cambia e quali scadenze rispettare per non perdere bonus e agevolazioni",
+          "url": "https://www.msn.com/it-it/notizie/other/isee-2027-cosa-cambia-e-quali-scadenze-rispettare-per-non-perdere-bonus-e-agevolazioni/ar-AA2kwTZX",
+          "source": "Il Mattino",
+          "time": "2026-12-29T01:52:41.000Z",
+          "summary": "Allo scoccare del nuovo anno torna l'obbligo di rinnovo dell'Isee, poiché tutte le attestazioni del 2026 perdono validità.",
+          "why": "Fondamentale per non perdere i bonus. Devi rinnovare l'attestazione ISEE."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Crans, Fontana e Bertolaso il 1° gennaio al concerto in memoria delle vittime",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/31/crans-fontana-e-bertolaso-domani-al-concerto-in-memoria-delle-vittime_76899c4d-c982-4d89-aad9-bd2ec2340a89.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-31T16:27:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Autostrade, aumentano i pedaggi: rincari del 2,10% sulla Milano-Varese e del 6,62% sulla Pedemontana",
+          "url": "https://www.varesenews.it/2027/01/autostrade-aumentano-i-pedaggi-rincari-del-210-sulla-milano-varese-e-del-662-sulla-pedemontana/2786152/",
+          "source": "VareseNews",
+          "time": "2027-01-01T10:14:00.000Z",
+          "summary": "Dal 1 gennaio 2027 scattano gli adeguamenti tariffari autostradali con rincari del 2,10% sulla Milano-Varese e del 6,62% sulla Pedemontana.",
+          "why": "Incide direttamente sui tuoi costi di spostamento in autostrada."
+        },
+        {
+          "title": "Autostrade, scatta aumento pedaggi: da oggi +2,1%",
+          "url": "https://mantovauno.it/economia/autostrade-scatta-aumento-pedaggi-da-oggi-21/",
+          "source": "Mantovauno.it",
+          "time": "2027-01-01T06:54:00.000Z",
+          "summary": "Scatta oggi l'adeguamento dei pedaggi autostradali con un aumento del 2,1% stabilito dal Ministero delle Infrastrutture e dei Trasporti.",
+          "why": "Aggiornamento sui costi di viaggio stabiliti dal Ministero."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "IL SOLE 24 ORE * ITALIA: «DISOCCUPAZIONE RECORD TRA I BANCARI SVIZZERI: CREDIT SUISSE E INTELLIGENZA ARTIFICIALE RIVOLUZIONANO IL MERCATO DEL LAVORO»",
+          "url": "https://www.agenziagiornalisticaopinione.it/opinionews/il-sole-24-ore-italia-disoccupazione-record-tra-i-bancari-svizzeri-credit-suisse-e-intelligenza-artificiale-rivoluzionano-il-mercato-del-lavoro/",
+          "source": "Agenzia giornalistica Opinione",
+          "time": "2027-01-01T11:00:00.000Z"
+        },
+        {
+          "title": "Il lavoro è sempre più vecchio: 250 mila occupati in più tra gli over 60 e i giovani scappano all’estero",
+          "url": "https://www.corriere.it/economia/lavoro/27_gennaio_01/il-lavoro-e-sempre-piu-vecchio-250-mila-occupati-in-piu-tra-gli-over-60-e-i-giovani-scappano-all-estero-3eedff3e-2ebe-4e46-9d46-707233265xlk.shtml",
+          "source": "Corriere della Sera",
+          "time": "2027-01-01T04:58:00.000Z"
+        },
+        {
+          "title": "Autostrade, pedaggi più cari: Europa Verde attacca Salvini",
+          "url": "https://www.elivebrescia.tv/autostrade-pedaggi-piu-cari-europa-verde-attacca-salvini/",
+          "source": "&#200;liveBrescia TV",
+          "time": "2027-01-01T01:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Cuba, gli Usa schierano mezzi per possibili nuovi raid",
+          "url": "https://www.corrieredellacalabria.it/2027/01/01/cuba-gli-usa-schierano-mezzi-per-possibili-nuovi-raid/",
+          "source": "Corriere della Calabria",
+          "time": "2027-01-01T21:44:23.000Z",
+          "summary": "Il Wsj riporta l’intenzione di Trump per una seconda ondata di attacchi L'articolo Cuba, gli Usa schierano mezzi per possibili nuovi raid proviene da Corriere della Calabria .",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "La Calabria accoglie il 2027 con il più grande capodanno diffuso",
+          "url": "https://www.quotidianodelsud.it/calabria/spettacoli/concerti/2027/01/01/la-calabria-accoglie-il-2027-con-il-piu-grande-capodanno-diffuso",
+          "source": "Quotidiano del Sud",
+          "time": "2027-01-01T21:23:55.000Z"
+        },
+        {
+          "title": "Il Papa: «Tante guerre dimenticate»",
+          "url": "https://www.corrieredellacalabria.it/2027/01/01/il-papa-tante-guerre-dimenticate/",
+          "source": "Corriere della Calabria",
+          "time": "2027-01-01T20:56:33.000Z"
+        },
+        {
+          "title": "Capodanno in Calabria, oltre 100 mila persone nelle piazze e milioni di interazioni sul web",
+          "url": "https://www.quotidianodelsud.it/2027/01/01/capodanno-in-calabria-oltre-100-mila-persone-nelle-piazze-e-milioni-di-interazioni-sul-web",
+          "source": "Quotidiano del Sud",
+          "time": "2027-01-01T20:19:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Primo gennaio in televisione, Rai apre il 2027 tra musica classica e Disney: una giornata pensata per pubblici differenti",
+          "url": "https://www.tvblog.it/post/primo-gennaio-in-televisione-rai-apre-il-2027-tra-musica-classica-e-disney-una-giornata-pensata-per-pubblici-differenti",
+          "source": "TvBlog",
+          "time": "2027-01-01T19:00:10.000Z",
+          "summary": "Il palinsesto Rai del primo gennaio 2027 apre l'anno alternando musica classica con il Concerto della Fenice e intrattenimento con La bella addormentata.",
+          "why": "Offerta televisiva del giorno per decidere cosa guardare."
+        },
+        {
+          "title": "Questa nuova serie thriller è perfetta per iniziare l’anno con una maratona su Netflix",
+          "url": "https://www.bestmovie.it/news/questa-nuova-serie-thriller-e-perfetta-per-iniziare-lanno-con-una-maratona-su-netflix/985783/",
+          "source": "Bestmovie",
+          "time": "2027-01-01T17:22:24.000Z",
+          "summary": "Netflix rende disponibile per l'inizio dell'anno una nuova serie thriller psicologica pensata per le maratone in streaming.",
+          "why": "Nuova uscita in streaming per il tempo libero."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Questo inquietante western di Clint Eastwood è uno dei film più sottovalutati della sua carriera",
+          "url": "https://www.bestmovie.it/news/questo-inquietante-western-di-clint-eastwood-e-uno-dei-film-piu-sottovalutati-della-sua-carriera/985797/",
+          "source": "Bestmovie",
+          "time": "2027-01-01T21:28:10.000Z"
+        },
+        {
+          "title": "Forrest Gump, cosa significa il finale: la domanda sull'intelligenza del figlio e il messaggio del film",
+          "url": "https://www.badtaste.it/articoli/forrest-gump-cosa-significa-il-finale-la-domanda-sullintelligenza-del-figlio-e-il-messaggio-del-film",
+          "source": "BadTaste",
+          "time": "2027-01-01T20:00:01.000Z"
+        },
+        {
+          "title": "Santocielo, spiegazione del finale: la nascita della bambina, la neve e il segreto sussurrato da Aristide",
+          "url": "https://www.badtaste.it/articoli/santocielo-spiegazione-del-finale-la-nascita-della-bambina-la-neve-e-il-segreto-sussurrato-da-aristide",
+          "source": "BadTaste",
+          "time": "2027-01-01T19:30:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Roma-Frosinone in campo il 2 gennaio alle 18 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-roma-frosinone-in-campo-il-2-gennaio-alle-18-diretta_f9a54f7c-f968-43b7-8d95-95ab92638d52.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2027-01-01T16:55:36.000Z",
+          "summary": "Serie A: Roma-Frosinone in campo il 2 gennaio alle 18 con Gasperini ancora squalificato. Per i giallorossi il ritorno di Wesley e la necessità di vincere dopo tre sconfitte consecutive.",
+          "why": "Partita di Serie A programmata con orario ufficiale."
+        },
+        {
+          "title": "Serie A: Udinese-Atalanta in campo il 3 gennaio alle 15 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-udinese-atalanta-in-campo-il-3-gennaio-alle-15-diretta_c14cb8f2-24cc-40e1-b2da-25b7f57b9150.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2027-01-01T16:33:17.000Z",
+          "summary": "Serie A: Udinese-Atalanta in campo il 3 gennaio alle 15 in diretta, con l'obiettivo di dare continuità di prestazione contro squadre forti e di livello.",
+          "why": "Match ufficiale di Serie A."
+        },
+        {
+          "title": "MONZA-MILAN: I CONVOCATI",
+          "url": "https://www.acmonza.com/it/news/monza-milan-i-convocati-010127/",
+          "source": "Associazione Calcio Monza",
+          "time": "2027-01-01T12:45:00.000Z",
+          "summary": "Monza-Milan: Mister Juric ha convocato 23 calciatori per la gara della diciassettesima giornata di Serie A 2026-27, in programma sabato 2 gennaio alle 20.45.",
+          "why": "Anticipo ufficiale di campionato."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Altra tragedia nel calcio, muore a 24 anni il brasiliano Sales",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/altra-tragedia-nel-calcio-muore-a-24-anni-il-brasiliano-sales_ea857e3d-cc6a-421e-8261-5034d5f043e4.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2027-01-01T20:16:07.000Z"
+        },
+        {
+          "title": "Calcio: Fiorentina contestata e domani arriva la capolista Lazio",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-fiorentina-contestata-e-domani-arriva-la-capolista-lazio_ef09753b-cd18-4b72-9fdb-aa9e21407248.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2027-01-01T18:21:42.000Z"
+        },
+        {
+          "title": "Calcio: Zanetti, \"mancanza continuità è stato brutto fantasma\"",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-zanetti-mancanza-continuita-e-stato-brutto-fantasma_16b78d90-43dc-4524-a06d-05b753150701.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2027-01-01T16:31:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "How winning the F1 title early affected Kimi Antonelli's focus",
+          "url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T20:37:31.000Z",
+          "summary": "Kimi Antonelli ha spiegato come la vittoria anticipata del titolo mondiale di Formula 1 con quattro gare d'anticipo abbia influenzato la sua concentrazione nella fase finale della scorsa stagione.",
+          "why": "Approfondimento sulla stagione F1 del pilota Mercedes."
+        },
+        {
+          "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
+          "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T18:37:09.000Z",
+          "summary": "Gabriel Bortoleto ritiene che la stagione d'esordio dell'Audi in Formula 1 sia stata migliore delle aspettative generali, evidenziando il buon lavoro svolto dalla squadra.",
+          "why": "Bilancio sul debutto in F1 del team Audi."
+        },
+        {
+          "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+          "url": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T16:59:59.000Z",
+          "summary": "Secondo Nikolas Tombazis, direttore monoposto FIA, le modifiche alle power unit previste per la Formula 1 nel 2027 faranno una differenza evidente in base ai primi feedback dei piloti.",
+          "why": "Novità regolamentari ufficiali per la F1."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Honda issues formal warning to MotoGP rider Diogo Moreira over drink driving incident",
+          "url": "https://www.motorsport.com/motogp/news/honda-issues-formal-warning-to-motogp-rider-diogo-moreira-over-drink-driving-incident/10885919/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T21:14:32.000Z"
+        },
+        {
+          "title": "F1 2027 regulations: The key rule changes explained",
+          "url": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T14:52:08.000Z"
+        },
+        {
+          "title": "38 race weekends and several clashes in packed 2027 GT and endurance calendar",
+          "url": "https://www.motorsport.com/wec/news/full-2027-gt-endurance-racing-schedule/10884836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T13:32:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Gli ETF Bitcoin statunitensi registrano i primi deflussi netti annuali, mentre gli investitori ritirano 7,3 miliardi di dollari",
+          "url": "https://it.tradingview.com/news/cointelegraph:e8cd893816c55:0/",
+          "source": "it.tradingview",
+          "time": "2026-12-31T21:33:00.000Z",
+          "summary": "Gli exchange-traded fund spot su Bitcoin statunitensi hanno registrato deflussi netti per 7,29 miliardi di dollari nel 2026.",
+          "why": "Segnala l'andamento annuale degli ETF Bitcoin. Utile per monitorare i tuoi investimenti."
+        },
+        {
+          "title": "ETF Bitcoin Usa, deflussi per 7,34 miliardi nel 2026: cosa significa per gli investitori",
+          "url": "https://www.finanza.com/finanza-personale/criptovalute/etf-bitcoin-deflussi-2026-analisi",
+          "source": "Finanza.com",
+          "time": "2027-01-01T05:30:00.000Z",
+          "summary": "Nel 2026 gli ETF Bitcoin quotati negli Usa registrano deflussi netti di 7,34 miliardi di dollari, invertendo il trend dei due anni precedenti.",
+          "why": "Dato di bilancio sugli ETF crypto per valutare le tendenze di mercato."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+          "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+          "source": "The Block",
+          "time": "2027-01-01T20:04:02.000Z"
+        },
+        {
+          "title": "Goldman Sachs individua il miglior titolo sul rame dopo il dazio del 15% annunciato dagli USA",
+          "url": "https://it.investing.com/news/analyst-ratings/goldman-sachs-individua-il-miglior-titolo-sul-rame-dopo-il-dazio-usa-al-15-3701623",
+          "source": "Investing.com Italia",
+          "time": "2027-01-01T19:11:44.000Z"
+        },
+        {
+          "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+          "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+          "source": "The Block",
+          "time": "2027-01-01T18:01:02.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù del 3.58% in 24 ore. Pesa il bilancio negativo del 2026 per gli ETF Bitcoin spot USA, che hanno registrato deflussi netti per oltre 7,3 miliardi di dollari.",
+    "etf": "Seduta piatta per festività. Nessuna causa specifica nelle notizie di oggi per i listini azionari mondiali, fermi nella prima sessione dell'anno.",
+    "perSymbol": {
+      "BTC": "Giù del 3.58% in 24 ore. Pesa il bilancio negativo del 2026 per gli ETF Bitcoin spot USA, che hanno registrato deflussi netti per oltre 7,3 miliardi di dollari.",
+      "SWDA": "Seduta piatta per festività. Nessuna causa specifica nelle notizie di oggi per i listini azionari mondiali, fermi nella prima sessione dell'anno.",
+      "CSPX": "Seduta piatta per festività. L'indice azionario americano non registra variazioni in questa prima seduta dell'anno, in assenza di dati macro rilevanti.",
+      "CNDX": "Seduta piatta in avvio d'anno. Il Nasdaq 100 non mostra variazioni di prezzo odierne, privo di indicazioni dirette dai flussi o dalle notizie di seduta."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 963,
+    "assigned": 216,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
