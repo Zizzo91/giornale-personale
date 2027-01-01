@@ -1,0 +1,612 @@
+{
+  "editionId": "2027-01-01-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2027-01-01",
+  "dateLong": "Venerdì 1 gennaio",
+  "dateShort": "ven 1 gen",
+  "generatedAt": "2027-01-01T06:40:35.642Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": -0.9,
+    "feels": -3.6,
+    "min": -1.8,
+    "max": 7,
+    "rain": 3,
+    "icon": "🌫️",
+    "label": "nebbia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 46815,
+        "change": -3.095560935253025,
+        "currency": "EUR",
+        "spark": "M2.0,16.4 L6.6,13.9 L11.1,14.1 L15.7,20.3 L20.3,26.0 L24.9,25.6 L29.4,23.6 L34.0,19.2 L38.6,14.2 L43.1,16.7 L47.7,22.4 L52.3,11.1 L56.9,14.4 L61.4,6.8 L66.0,4.7 L70.6,6.3 L75.1,6.5 L79.7,7.0 L84.3,9.8 L88.9,2.0 L93.4,3.5 L98.0,3.4"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.99,
+        "change": 0.46,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-31"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 757.69,
+        "change": 1.3,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-31"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1526,
+        "change": 2.09,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2026-12-31"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "08:25",
+        "event": "Les Rousses: Sprint TC: Qualificazioni",
+        "league": "",
+        "channel": "Eurosport",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "12:00",
+        "event": "Finale Campionato Primavera Fiorentina-Parma",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "20:55",
+        "event": "Leeds United - Everton",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno e Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "21:30",
+        "event": "Calcio Tonight",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [
+      {
+        "time": "21:00",
+        "event": "Rally Dreamer",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "motogp": []
+  },
+  "lead": {
+    "id": "826cf0c2",
+    "title": "Isee da rifare nel 2027 per assegno unico e gli altri bonus. Come recuperare la documentazione",
+    "url": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2027/01/01/news/isee_da_rifare_nel_2027_per_assegno_unico_e_gli_altri_bonus_come_recuperare_la_documentazione-425838798/",
+    "source": "la Repubblica",
+    "time": "2026-12-31T15:00:00.000Z",
+    "summary": "Nel 2027 è necessario rifare l'Isee per l'assegno unico e altri bonus. La via più veloce è la Dsu precompilata sul sito Inps o tramite Caf.",
+    "why": "Scadenza fondamentale per non perdere i sussidi. Accedi al portale Inps o contatta il Caf per l'aggiornamento.",
+    "section": "Bonus, bandi e scadenze",
+    "sectionId": "utility"
+  },
+  "tl_dr": [
+    "Isee da rinnovare nel 2027 per assegno unico e bonus: come recuperare i documenti tramite Dsu precompilata o Caf.",
+    "Fughe di monossido di carbonio tra Monza e Lissone: sei persone soccorse, due in gravi condizioni.",
+    "Le 50 aziende più ricche di Monza e Brianza valgono 38,7 miliardi: la classifica dei colossi.",
+    "Previsioni sul prezzo di Bitcoin nel 2027 tra 74.000 e 99.000 dollari secondo CryptoQuant.",
+    "Tutti i film e la programmazione in TV per la giornata del 1° gennaio 2027."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [
+        {
+          "title": "Monossido di carbonio in due appartamenti tra Monza e Lissone: sei persone soccorse, due in gravi condizioni",
+          "url": "https://www.mbnews.it/2026/12/monossido-di-carbonio-in-due-appartamenti-tra-monza-e-lissone-sei-persone-soccorse-due-in-gravi-condizioni/",
+          "source": "MBNews",
+          "time": "2026-12-31T09:44:00.000Z",
+          "summary": "Due interventi dei Vigili del Fuoco per fughe di monossido di carbonio: una persona in ospedale a Monza e cinque intossicati a Lissone.",
+          "why": "Riguarda direttamente la sicurezza domestica nella tua zona. Verifica il corretto funzionamento della caldaia."
+        },
+        {
+          "title": "Fughe di monossido a Monza e Lissone, sei persone soccorse",
+          "url": "https://www.msn.com/it-it/notizie/other/fughe-di-monossido-a-monza-e-lissone-sei-persone-soccorse/ar-AA2kGwRQ",
+          "source": "Il Cittadino di Monza e Brianza",
+          "time": "2026-12-31T09:30:00.000Z",
+          "summary": "Fughe di monossido di carbonio in due appartamenti di Monza e Lissone con sei persone soccorse dai soccorritori.",
+          "why": "Un episodio simile richiede attenzione agli impianti di riscaldamento di casa."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Le 50 aziende più ricche di Monza e Brianza valgono 38,7 miliardi: ecco la classifica dei colossi",
+          "url": "https://www.monzatoday.it/dossier/economia/50_aziende-classifica-fatturato-monza-brianza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-31T16:00:00.000Z",
+          "summary": "Pubblicata la classifica delle 50 aziende più ricche di Monza e Brianza, con un valore complessivo di 38,7 miliardi di euro.",
+          "why": "Offre una panoramica sullo stato economico del territorio in cui vivi e operi."
+        },
+        {
+          "title": "Le maglie del Monza fanno del bene: raccolti oltre 6.500 euro per le persone autistiche",
+          "url": "https://www.monzatoday.it/sport/calcio/magliette-asta-beneficenza.html",
+          "source": "MonzaToday",
+          "time": "2026-12-31T08:13:00.000Z",
+          "summary": "Raccolti oltre 6.500 euro grazie alla vendita di ventiquattro maglie del Monza per rendere negozi e luoghi pubblici più accessibili.",
+          "why": "Aggiornamento sulle iniziative locali e sociali promosse dalla squadra cittadina."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "A Monza un laboratorio creativo per raccontare le vacanze di Natale",
+          "url": "https://www.monzatoday.it/eventi/domenica-musei-gratis-3-gennaio.html",
+          "source": "MonzaToday",
+          "time": "2026-12-31T11:32:00.000Z"
+        },
+        {
+          "title": "Monza e Brianza, le notizie più importanti del 2026: cosa è successo",
+          "url": "https://www.monza-news.it/news/304075410950/brianza-il-2026-da-ricordare-monza-tra-f1-e-metro-m5",
+          "source": "Monza-News",
+          "time": "2026-12-31T08:02:00.000Z"
+        },
+        {
+          "title": "Speranze chiamate Chiara, Giulia e Francesco. Il Ronin Monza si rilancia guardando al futuro",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/speranze-chiamate-chiara-giulia-e-048c76e1",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2026-12-31T07:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Isee da rifare nel 2027 per assegno unico e gli altri bonus. Come recuperare la documentazione",
+          "url": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2027/01/01/news/isee_da_rifare_nel_2027_per_assegno_unico_e_gli_altri_bonus_come_recuperare_la_documentazione-425838798/",
+          "source": "la Repubblica",
+          "time": "2026-12-31T15:00:00.000Z",
+          "summary": "Nel 2027 è necessario rifare l'Isee per l'assegno unico e altri bonus. La via più veloce è la Dsu precompilata sul sito Inps o tramite Caf.",
+          "why": "Scadenza fondamentale per non perdere i sussidi. Accedi al portale Inps o contatta il Caf per l'aggiornamento."
+        },
+        {
+          "title": "Bonus mamme e Assegno unico: cosa cambia dal 2027 con due o tre figli a carico",
+          "url": "https://quifinanza.it/fisco-tasse/bonus-fiscali/bonus-mamme-assegno-unico-2027-cosa-cambia/1029595/",
+          "source": "QuiFinanza",
+          "time": "2026-12-30T02:57:00.000Z",
+          "summary": "Aggiornamenti su importi e maggiorazioni di Bonus mamme e Assegno unico per il 2027 con due o più figli a carico.",
+          "why": "Ti permette di calcolare i benefici economici spettanti alla tua famiglia per il nuovo anno."
+        },
+        {
+          "title": "Bonus asilo nido, sempre più famiglie chiedono aiuto: ecco quanto vale il contributo INPS",
+          "url": "https://www.unionemonregalese.it/news/tendenza/322890/bonus-asilo-nido-sempre-piu-famiglie-chiedono-aiuto-ecco-quanto-vale-il-contributo-inps.html",
+          "source": "unionemonregalese",
+          "time": "2026-12-29T21:37:00.000Z",
+          "summary": "Il contributo Inps per il bonus asilo nido ha raggiunto quasi 540 mila bambini con un importo medio di 216 euro mensili.",
+          "why": "Utile per comprendere l'entità del rimborso e verificare i requisiti per la domanda."
+        },
+        {
+          "title": "ISEE 2027, entro quando va richiesto e quali sono i bonus previsti | Documenti e scadenze: ecco cosa sapere",
+          "url": "https://www.ilsussidiario.net/news/isee-2027-entro-quando-va-richiesto-e-quali-sono-i-bonus-previsti-documenti-e-scadenze-ecco-cosa-sapere/3035277/",
+          "source": "IlSussidiario.net",
+          "time": "2026-12-28T23:49:00.000Z",
+          "summary": "Guida alle scadenze e ai documenti necessari per richiedere l'ISEE 2027 e accedere alle agevolazioni collegate.",
+          "why": "Riepilogo delle scadenze fiscali indispensabili per la gestione delle spese familiari."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Crans, Fontana e Bertolaso il 1° gennaio al concerto in memoria delle vittime",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/31/crans-fontana-e-bertolaso-domani-al-concerto-in-memoria-delle-vittime_76899c4d-c982-4d89-aad9-bd2ec2340a89.html",
+          "source": "ANSA Lombardia",
+          "time": "2026-12-31T16:27:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Caregiver familiari, da lunedì 4 gennaio al via le domande di riconoscimento all'Inps",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_e99d2767-fc82-49a6-b03c-911e501ed515.html",
+          "source": "ANSA Economia",
+          "time": "2026-12-31T12:27:59.000Z",
+          "summary": "'Non è un clic day', chiarisce l'Istituto nel fornire spiegazioni in una circolare",
+          "why": ""
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Lavoro nel Lazio, disoccupazione in aumento e contratti sempre più precari",
+          "url": "https://www.rainews.it/tgr/lazio/articoli/2026/12/lavoro-nel-lazio-disoccupazione-in-aumento-e-contratti-sempre-piu-precari-1dc7b194-6210-4d12-af8c-993d1f994165.html",
+          "source": "Rai News",
+          "time": "2026-12-30T03:30:00.000Z"
+        },
+        {
+          "title": "Fvg: nel 2025 cresce ancora l’occupazione ma l’inflazione “mangia” gli stipendi",
+          "url": "https://www.agenzianova.com/news/fvg-nel-2025-cresce-ancora-loccupazione-ma-linflazione-mangia-gli-stipendi/",
+          "source": "Agenzia Nova",
+          "time": "2026-12-30T00:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Capodanno in concerto a Vibo e Pizzo, allestiti due ambulatori Asp",
+          "url": "https://www.zoom24.it/news/270536707590/capodanno-a-vibo-e-pizzo-allestiti-due-ambulatori-asp",
+          "source": "Zoom24",
+          "time": "2026-12-31T22:30:20.000Z",
+          "summary": "Allestiti due ambulatori dell'Asp per garantire la sicurezza sanitaria durante i concerti di Capodanno a Vibo Valentia e Pizzo.",
+          "why": "Notizia utile per monitorare i servizi sanitari e la gestione degli eventi nella tua terra d'origine."
+        },
+        {
+          "title": "Capodanno in Calabria, vento e nuvole per il brindisi. Il 2027 si apre con la pioggia",
+          "url": "https://www.corrieredellacalabria.it/2026/12/31/meteo-calabria-capodanno-2027-pioggia-vento-neve/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-31T17:55:00.000Z",
+          "summary": "Il 2027 in Calabria si apre con pioggia e maltempo sul versante tirrenico, con possibile ritorno di freddo e neve sui rilievi.",
+          "why": "Informazioni meteo rilevanti per chi si sposta o ha legami familiari nella zona di Vibo e Pizzo."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Spari contro un balcone in Calabria: ferita una donna, sfiorata una bambina",
+          "url": "https://www.zoom24.it/news/12838669830/spari-contro-un-balcone-in-calabria-ferita-una-donna-sfiorata-una-bambina",
+          "source": "Zoom24",
+          "time": "2026-12-31T23:39:38.000Z"
+        },
+        {
+          "title": "Occhiuto: «Mattarella guida solida per Paese, sue parole sagge e di speranza»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/31/mattarella-discorso-fine-anno-occhiuto-reazione/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-31T21:24:46.000Z"
+        },
+        {
+          "title": "Mattarella: «L’odio divide e distrugge»",
+          "url": "https://www.corrieredellacalabria.it/2026/12/31/mattarella-messaggio-fine-anno-2026-odio-solidarieta/",
+          "source": "Corriere della Calabria",
+          "time": "2026-12-31T19:50:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Tutti i film in programma in TV il 1° gennaio 2027, dalle 7 di mattina a tarda sera",
+          "url": "https://www.badtaste.it/articoli/tutti-i-film-in-programma-in-tv-il-1-gennaio-2027-dalle-7-di-mattina-a-tarda-sera",
+          "source": "BadTaste",
+          "time": "2027-01-01T06:00:23.000Z",
+          "summary": "Selezione di film in onda in televisione il 1° gennaio 2027, dalle prime ore del mattino fino a tarda sera.",
+          "why": "Offre una panoramica dei titoli cinematografici disponibili oggi per l'intrattenimento domestico."
+        },
+        {
+          "title": "Beetlejuice 3 si farà? Dopo 451 milioni di incassi, il futuro del film di Tim Burton ha un nuovo ostacolo",
+          "url": "https://www.badtaste.it/articoli/beetlejuice-3-si-fara-dopo-451-milioni-di-incassi-il-futuro-del-film-di-tim-burton-ha-un-nuovo-ostacolo",
+          "source": "BadTaste",
+          "time": "2026-12-31T18:30:18.000Z",
+          "summary": "Aggiornamenti sul futuro del franchise di Beetlejuice dopo i 451 milioni di incassi e gli ostacoli produttivi.",
+          "why": "Interessa gli appassionati di cinema in vista dei futuri arrivi in sala o sulle piattaforme."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Capodanno in televisione, Rai e Mediaset si sfidano tra Palermo e Alghero: due piazze per salutare il 2026",
+          "url": "https://www.tvblog.it/post/capodanno-in-televisione-rai-e-mediaset-si-sfidano-tra-palermo-e-alghero-due-piazze-per-salutare-il-2026",
+          "source": "TvBlog",
+          "time": "2026-12-31T19:00:53.000Z"
+        },
+        {
+          "title": "Beetlejuice, il significato del titolo: il gioco di parole di Tim Burton nasconde una curiosità astronomica",
+          "url": "https://www.badtaste.it/articoli/beetlejuice-il-significato-del-titolo-il-gioco-di-parole-di-tim-burton-nasconde-una-curiosita-astronomica",
+          "source": "BadTaste",
+          "time": "2026-12-31T18:00:29.000Z"
+        },
+        {
+          "title": "Capodanno 2027 su Rai 1: ospiti e scaletta de L'Anno che verrà da Palermo",
+          "url": "https://movieplayer.it/news/capodanno-rai-1-2027-scaletta-ospiti-lanno-che-verra_172704/",
+          "source": "Movieplayer",
+          "time": "2026-12-31T17:46:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Serie A: Torino-Venezia in campo il 2 gennaio alle 15 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-torino-venezia-in-campo-il-2-gennaio-alle-15-diretta_d7444bbe-b0a2-4bb0-8374-969673134083.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-31T14:58:58.000Z",
+          "summary": "Torino-Venezia in campo il 2 gennaio alle 15 in diretta, con il recupero di Kike Perez e vari ballottaggi a centrocampo per entrambe le squadre.",
+          "why": "Partita ufficiale di Serie A"
+        },
+        {
+          "title": "Calcio: Lecce, Berisha e Pierotti migliorano per la partita a Como",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-lecce-berisha-e-pierotti-migliorano-per-la-partita-a-como_367aeed7-b135-4d16-a07d-c5ba6e8ac404.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-31T16:20:09.000Z",
+          "summary": "Il Lecce prepara la sfida contro il Como ritrovando Berisha e Pierotti, mentre restano ancora fuori Ilic e Gandelman con Calabrò che conferma il 4-3-3.",
+          "why": "Notizia utile su squadra di Serie A"
+        },
+        {
+          "title": "Calcio: il Napoli ufficializza l'acquisto di André",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-napoli-ufficializza-lacquisto-di-andre_79afe1ea-f0bf-43f7-a6b1-5ad77acc9001.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-31T15:12:27.000Z",
+          "summary": "Il Napoli ha ufficializzato l'acquisto del giocatore brasiliano André, che ha espresso grande entusiasmo per la nuova avventura in azzurro.",
+          "why": "Ufficialità di calciomercato e rosa"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Calcio: il Real perde Coutois per tre settimane, infortunio alla caviglia",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-real-perde-coutois-per-tre-settimane-infortunio-alla-caviglia_f91409c5-d783-455f-8940-d54945ef5d5d.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-31T16:25:26.000Z"
+        },
+        {
+          "title": "Calcio: Frosinone, Oyono si ferma per infortunio",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-frosinone-oyono-si-ferma-per-infortunio_f0678e8f-4115-4964-a268-b9a47e11031c.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-31T16:18:04.000Z"
+        },
+        {
+          "title": "Manchester United: Mainoo, \"i metodi di Pochettino cominciano a dare frutti\"",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/manchester-united-mainoo-i-metodi-di-pochettino-cominciano-a-dare-frutti_bcc6ad51-d37a-4232-9bb5-d289cac53471.html",
+          "source": "ANSA Sport Calcio",
+          "time": "2026-12-31T15:43:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+          "url": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-31T16:30:04.000Z",
+          "summary": "Sergio Perez ha avvertito che il team Cadillac non può sacrificare i progressi immediati per inseguire solo ambizioni a lungo termine in Formula 1.",
+          "why": "Dichiarazioni ufficiali di un pilota F1"
+        },
+        {
+          "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-31T14:00:04.000Z",
+          "summary": "Il quattro volte campione del mondo Max Verstappen ha rivelato che correre sulla Nordschleife lo ha aiutato a non lasciare la Formula 1 all'inizio del 2026.",
+          "why": "Approfondimento sul campione del mondo F1"
+        },
+        {
+          "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
+          "url": "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-31T11:50:40.000Z",
+          "summary": "Il campione del mondo F1 2025 Lando Norris è stato inserito nella New Year Honours list come Membro dell'Ordine dell'Impero Britannico.",
+          "why": "Riconoscimento ufficiale per pilota F1"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "NASCAR 2026 superlatives: From best race to best radio rant",
+          "url": "https://www.motorsport.com/nascar-cup/news/nascar-2026-superlatives-from-best-race-to-best-radio-rant/10885806/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T01:33:51.000Z"
+        },
+        {
+          "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
+          "url": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-31T16:00:03.000Z"
+        },
+        {
+          "title": "2027 MotoGP grid features 13 world champions and 24 titles",
+          "url": "https://www.motorsport.com/motogp/news/2027-motogp-grid-features-13-world-champions-and-24-titles/10884834/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2026-12-31T15:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+          "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+          "source": "The Block",
+          "time": "2026-12-31T19:01:38.000Z",
+          "summary": "Secondo CryptoQuant, il prezzo di Bitcoin potrebbe raggiungere un massimo compreso tra 74.000 e 99.000 dollari nel 2027.",
+          "why": "Fornisce stime sull'andamento futuro di Bitcoin in base alle politiche monetarie e tecnologiche."
+        },
+        {
+          "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+          "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+          "source": "The Block",
+          "time": "2026-12-31T19:31:02.000Z",
+          "summary": "Bilancio negativo per i titoli crypto nel 2026: MicroStrategy e Coinbase in calo, mentre Riot Platforms sale grazie ai data center AI.",
+          "why": "Analisi sull'andamento dei principali titoli legati alle criptovalute nei mercati finanziari."
+        },
+        {
+          "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+          "source": "The Block",
+          "time": "2026-12-31T14:54:45.000Z",
+          "summary": "La Kaspersky scopre una finta app VPN per Android che permette agli hacker di rubare le chiavi private dei wallet crypto.",
+          "why": "Avviso di sicurezza fondamentale per proteggere i propri asset digitali da tentativi di furto."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Anthropic: Claude ha inviato dati degli utenti a terze parti \"involontariamente\"",
+          "url": "https://it.investing.com/news/stock-market-news/anthropic-claude-ha-inviato-dati-degli-utenti-a-terze-parti-involontariamente-3701552",
+          "source": "Investing.com Italia",
+          "time": "2027-01-01T04:11:34.000Z"
+        },
+        {
+          "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+          "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+          "source": "The Block",
+          "time": "2026-12-31T22:32:13.000Z"
+        },
+        {
+          "title": "Il nuovo robot Optimus Gen 3 di Tesla gioca a calcio. Ma regge un turno intero?",
+          "url": "https://it.investing.com/news/stock-market-news/il-nuovo-robot-optimus-gen-3-di-tesla-gioca-a-calcio-ma-regge-un-turno-intero-3701438",
+          "source": "Investing.com Italia",
+          "time": "2026-12-31T21:16:08.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Giù del 3.10%. Nessuna causa specifica nelle notizie di oggi, mentre il settore crypto fa i conti con il calo dei VC funding nel 2026 e problemi di sicurezza.",
+    "etf": "In rialzo dello 0.46%. Nessuna causa specifica nelle notizie di oggi per l'indice globale, in una seduta caratterizzata da bilanci contrastanti sul settore tecnologico.",
+    "perSymbol": {
+      "BTC": "Giù del 3.10%. Nessuna causa specifica nelle notizie di oggi, mentre il settore crypto fa i conti con il calo dei VC funding nel 2026 e problemi di sicurezza.",
+      "SWDA": "In rialzo dello 0.46%. Nessuna causa specifica nelle notizie di oggi per l'indice globale, in una seduta caratterizzata da bilanci contrastanti sul settore tecnologico.",
+      "CSPX": "In rialzo dell'1.30%. Nessuna notizia macro specifica odierna motiva il movimento dell'indice S&P 500, nonostante le tensioni sulle Big Tech nell'ultimo anno.",
+      "CNDX": "In rialzo del 2.09%. Il listino azionario tecnologico avanza nonostante i titoli di fine anno segnalino difficoltà per le ex Magnifiche 7 e forti cali come quello di Nvidia."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 964,
+    "assigned": 193,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
