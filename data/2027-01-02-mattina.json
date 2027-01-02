@@ -1,0 +1,633 @@
+{
+  "editionId": "2027-01-02-mattina",
+  "slot": "mattina",
+  "slotLabel": "Edizione del Mattino",
+  "date": "2027-01-02",
+  "dateLong": "Sabato 2 gennaio",
+  "dateShort": "sab 2 gen",
+  "generatedAt": "2027-01-02T10:12:44.321Z",
+  "weather": {
+    "place": "Lissone",
+    "temp": 4.6,
+    "feels": 2.2,
+    "min": 1.4,
+    "max": 6,
+    "rain": 58,
+    "icon": "🌧️",
+    "label": "pioggia"
+  },
+  "markets": {
+    "crypto": [
+      {
+        "code": "BTC",
+        "label": "Bitcoin",
+        "symbol": "₿",
+        "price": 44481,
+        "change": -5.223874983817025,
+        "currency": "EUR",
+        "spark": "M2.0,13.9 L6.6,14.1 L11.1,20.3 L15.7,26.0 L20.3,25.6 L24.9,23.6 L29.4,19.2 L34.0,14.2 L38.6,16.7 L43.1,22.4 L47.7,11.1 L52.3,14.4 L56.9,6.8 L61.4,4.7 L66.0,6.3 L70.6,6.5 L75.1,7.0 L79.7,9.8 L84.3,2.0 L88.9,3.5 L93.4,11.1 L98.0,12.7"
+      }
+    ],
+    "etfs": [
+      {
+        "code": "SWDA",
+        "symbol": "SWDA",
+        "label": "Mondo (MSCI World)",
+        "short": "SWDA",
+        "price": 132.99,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2027-01-01"
+      },
+      {
+        "code": "CSPX",
+        "symbol": "CSPX",
+        "label": "S&P 500",
+        "short": "CSPX",
+        "price": 757.69,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2027-01-01"
+      },
+      {
+        "code": "CNDX",
+        "symbol": "CNDX",
+        "label": "Nasdaq 100",
+        "short": "CNDX",
+        "price": 1526,
+        "change": 0,
+        "currency": "EUR",
+        "spark": "",
+        "asOf": "2027-01-01"
+      }
+    ],
+    "drivers": {
+      "crypto": "",
+      "etf": "",
+      "perSymbol": {}
+    }
+  },
+  "tv": {
+    "football": [
+      {
+        "time": "11:00",
+        "event": "Campionato Primavera Juventus-Bologna",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "11:57",
+        "event": "Cagliari - Genoa",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:00",
+        "event": "Campionato Primavera Milan-Como",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "13:25",
+        "event": "Brighton - Manchester United",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:00",
+        "event": "Sabato Casa Dello Sport…",
+        "league": "",
+        "channel": "Sky Sport Calcio",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:00",
+        "event": "Rayo Vallecano - Atletico Madrid",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:00",
+        "event": "Wealdstone - Aldershot",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:12",
+        "event": "Fiorentina - Lazio",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:42",
+        "event": "Torino - Venezia",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "14:43",
+        "event": "Zona Serie A Enilive: FIO-LAZ, TOR-VEN",
+        "league": "",
+        "channel": "DAZN",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:00",
+        "event": "Campionato Primavera Albinoleffe-Inter",
+        "league": "",
+        "channel": "Sportitalia",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      },
+      {
+        "time": "15:55",
+        "event": "Arsenal - Ipswich Town",
+        "league": "Premier League",
+        "channel": "Sky Sport Uno",
+        "certainty": "media",
+        "channelSource": "CronacaPop"
+      }
+    ],
+    "f1": [],
+    "motogp": []
+  },
+  "lead": {
+    "id": "22b065f4",
+    "title": "Monza-Milan, città blindata per la partita: strade chiuse, divieti di sosta e bus deviati",
+    "url": "https://www.mbnews.it/2027/01/monza-milan-citta-blindata-per-la-partita-strade-chiuse-divieti-di-sosta-e-bus-deviati/",
+    "source": "MBNews",
+    "time": "2027-01-02T01:56:00.000Z",
+    "summary": "Sabato 2 gennaio il Brianteo ospita la sfida Monza-Milan. Dalle 16.45 scattano modifiche alla viabilità e divieti.",
+    "why": "Influisce direttamente sugli spostamenti in città e sul traffico attorno allo stadio. Verifica le deviazioni dei bus.",
+    "section": "Monza",
+    "sectionId": "monza"
+  },
+  "tl_dr": [
+    "Città blindata a Monza per la partita di Serie A contro il Milan: modifiche alla viabilità e bus deviati dal pomeriggio.",
+    "Aumento dei pedaggi autostradali del 2,1% a partire dal primo gennaio 2027 su diverse tratte nazionali.",
+    "I deflussi netti dagli ETF Bitcoin spot americani hanno raggiunto 7,29 miliardi di dollari nel corso del 2026.",
+    "Scatta l'allerta meteo gialla per vento e mareggiate sul versante tirrenico della Calabria.",
+    "Il Comune di Monza ha aperto il bando di gestione per il Teatro Manzoni e il Binario 7 con scadenza a gennaio."
+  ],
+  "sections": [
+    {
+      "id": "lissone",
+      "label": "Lissone",
+      "icon": "📍",
+      "items": [],
+      "briefs": []
+    },
+    {
+      "id": "monza",
+      "label": "Monza",
+      "icon": "🏙️",
+      "items": [
+        {
+          "title": "Monza-Milan, città blindata per la partita: strade chiuse, divieti di sosta e bus deviati",
+          "url": "https://www.mbnews.it/2027/01/monza-milan-citta-blindata-per-la-partita-strade-chiuse-divieti-di-sosta-e-bus-deviati/",
+          "source": "MBNews",
+          "time": "2027-01-02T01:56:00.000Z",
+          "summary": "Sabato 2 gennaio il Brianteo ospita la sfida Monza-Milan. Dalle 16.45 scattano modifiche alla viabilità e divieti.",
+          "why": "Influisce direttamente sugli spostamenti in città e sul traffico attorno allo stadio. Verifica le deviazioni dei bus."
+        },
+        {
+          "title": "Teatro Manzoni e Binario 7, il Comune cerca un nuovo gestore: aperto il bando per i due spazi culturali di Monza",
+          "url": "https://www.mbnews.it/2027/01/teatro-manzoni-e-binario-7-il-comune-cerca-un-nuovo-gestore-aperto-il-bando-per-i-due-spazi-culturali-di-monza/",
+          "source": "MBNews",
+          "time": "2027-01-01T12:18:00.000Z",
+          "summary": "Aperto il bando del Comune di Monza per la gestione integrata del Teatro Manzoni e del Binario 7. Scadenza il 18 gennaio.",
+          "why": "Interessa l'offerta culturale locale. Se operi nel settore, puoi visionare i requisiti per partecipare."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Quattro realtà in controtendenza. La denatalità non irrompe in Brianza",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/quattro-realta-in-controtendenza-12c7ecdf",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2027-01-02T05:51:41.000Z"
+        },
+        {
+          "title": "Il Comitato aria pulita a Comuni e Provincia: \"Bloccate il traffico\"",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-comitato-aria-pulita-a-74fbbf2f",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2027-01-02T05:41:21.000Z"
+        },
+        {
+          "title": "Prolungamento della metro M5 a Monza, bruciata la scadenza del 31 dicembre: persi altri mesi",
+          "url": "https://www.ilgiorno.it/monza-brianza/cronaca/bruciata-la-scadenza-del-31-a9bb7177",
+          "source": "Il Giorno — Monza e Brianza",
+          "time": "2027-01-02T05:31:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Bonus, bandi e scadenze",
+      "icon": "📌",
+      "items": [
+        {
+          "title": "Bonus baby-sitter per Partite Iva: dai requisiti agli importi e confronto con il congedo parentale",
+          "url": "https://it.blastingnews.com/lavoro/2027/01/bonus-baby-sitter-per-partite-iva-dai-requisiti-agli-importi-e-confronto-con-il-congedo-parentale-004227345.html",
+          "source": "Blasting News",
+          "time": "2027-01-02T02:10:00.000Z",
+          "summary": "Dall'1 gennaio è attivo il bonus baby-sitter per Partite Iva: contributo fino a 500 euro al mese per un massimo di tre mesi.",
+          "why": "Rappresenta un sussidio economico concreto per le famiglie. Verifica i requisiti per fare richiesta."
+        },
+        {
+          "title": "Pagamenti INPS gennaio 2027: date e scadenze per non perdere i sussidi",
+          "url": "https://www.msn.com/it-it/notizie/other/pagamenti-inps-gennaio-2027-date-e-scadenze-per-non-perdere-i-sussidi/ar-AA2k1I1t",
+          "source": "PMI.it",
+          "time": "2026-12-31T22:12:00.000Z",
+          "summary": "Pubblicato il calendario dei pagamenti INPS di gennaio 2027 per pensioni, Assegno Unico e sussidi.",
+          "why": "Utile per pianificare le scadenze e controllare le comunicazioni fiscali per evitare la sospensione delle rate."
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "id": "lavoro",
+      "label": "Lavoro e CCNL",
+      "icon": "💼",
+      "items": [
+        {
+          "title": "Pedaggi autostrade 2027, aumento del 2,1% da Capodanno: dove si paga di più e le tratte senza rincari",
+          "url": "https://www.newsauto.it/notizie/pedaggi-autostrade-aumenti-662442/",
+          "source": "NEWSAUTO.it",
+          "time": "2027-01-02T01:15:00.000Z",
+          "summary": "Dal 1° gennaio 2027 scattano aumenti dei pedaggi autostradali del 2,1% su alcune tratte nazionali.",
+          "why": "Rincari diretti sui costi di spostamento e sui trasporti. Controlla le concessionarie interessate."
+        },
+        {
+          "title": "Il lavoro è sempre più vecchio: 250 mila occupati in più tra gli over 60 e i giovani scappano all’estero",
+          "url": "https://www.corriere.it/economia/lavoro/27_gennaio_01/il-lavoro-e-sempre-piu-vecchio-250-mila-occupati-in-piu-tra-gli-over-60-e-i-giovani-scappano-all-estero-3eedff3e-2ebe-4e46-9d46-707233265xlk.shtml",
+          "source": "Corriere della Sera",
+          "time": "2027-01-01T04:58:00.000Z",
+          "summary": "Il mercato del lavoro italiano invecchia: l'aumento degli occupati si concentra tra gli over 60, mentre i giovani emigrano.",
+          "why": "Fotografa lo stato dell'occupazione e le dinamiche salariali e generazionali nel Paese."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Autostrade, le società pubbliche congelano i pedaggi per il 2027",
+          "url": "https://www.ilgazzettino.it/nordest/venezia/autostrade_societa_pubbliche_pedaggi_2027-9982435.html",
+          "source": "Il Gazzettino",
+          "time": "2027-01-02T00:29:00.000Z"
+        },
+        {
+          "title": "IL SOLE 24 ORE * ITALIA: «DISOCCUPAZIONE RECORD TRA I BANCARI SVIZZERI: CREDIT SUISSE E INTELLIGENZA ARTIFICIALE RIVOLUZIONANO IL MERCATO DEL LAVORO»",
+          "url": "https://www.agenziagiornalisticaopinione.it/opinionews/il-sole-24-ore-italia-disoccupazione-record-tra-i-bancari-svizzeri-credit-suisse-e-intelligenza-artificiale-rivoluzionano-il-mercato-del-lavoro/",
+          "source": "Agenzia giornalistica Opinione",
+          "time": "2027-01-01T11:00:00.000Z"
+        },
+        {
+          "title": "Lavoro nel Lazio, disoccupazione in aumento e contratti sempre più precari",
+          "url": "https://www.rainews.it/tgr/lazio/articoli/2026/12/lavoro-nel-lazio-disoccupazione-in-aumento-e-contratti-sempre-piu-precari-1dc7b194-6210-4d12-af8c-993d1f994165.html",
+          "source": "Rai News",
+          "time": "2026-12-30T03:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pizzo",
+      "label": "Pizzo e Vibonese",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "Maltempo in Calabria, allerta gialla sul Tirreno. Venti di burrasca e rischio mareggiate",
+          "url": "https://www.quotidianodelsud.it/calabria/cronache/territorio-e-ambiente/2027/01/02/maltempo-in-calabria-allerta-gialla-sul-tirreno-venti-di-burrasca-e-rischio-mareggiate",
+          "source": "Quotidiano del Sud",
+          "time": "2027-01-02T08:24:01.000Z",
+          "summary": "Allerta gialla per maltempo sul litorale tirrenico della Calabria con venti di burrasca e rischio mareggiate.",
+          "why": "Rilevante per chi vive o si sposta nella zona di Pizzo e sulla costa tirrenica vibonese."
+        },
+        {
+          "title": "Malattie professionali, oltre 3mila denunce in Calabria in dieci mesi. Impennata a Catanzaro e Crotone",
+          "url": "https://www.corrieredellacalabria.it/2027/01/02/malattie-professionali-calabria-denunce-inail-2026-province/",
+          "source": "Corriere della Calabria",
+          "time": "2027-01-02T09:09:47.000Z",
+          "summary": "Le denunce per malattie professionali in Calabria crescono del 21,5%, con una forte prevalenza di patologie osteomuscolari.",
+          "why": "Segnala la situazione della sicurezza e della salute nei luoghi di lavoro regionali."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Giuseppe Florio, il farmacista calabrese trasforma la nostalgia in canzoni: «Così racconto ai miei figli la distanza»",
+          "url": "https://www.corrieredellacalabria.it/2027/01/02/giuseppe-florio-il-farmacista-calabrese-trasforma-la-nostalgia-in-canzoni-cosi-racconto-ai-miei-figli-la-distanza/",
+          "source": "Corriere della Calabria",
+          "time": "2027-01-02T09:28:19.000Z"
+        },
+        {
+          "title": "Malattie professionali, crescono le richieste all'Inail in Calabria",
+          "url": "https://www.ansa.it/calabria/notizie/2027/01/02/malattie-professionali-crescono-le-richieste-allinail-in-calabria_5340b8f6-c646-4504-ba3a-740376f82e20.html",
+          "source": "ANSA Calabria",
+          "time": "2027-01-02T09:21:35.000Z"
+        },
+        {
+          "title": "Maltempo in Calabria, primo weekend dell’anno tra venti di burrasca e mareggiate: scatta l’allerta gialla",
+          "url": "https://www.corrieredellacalabria.it/2027/01/02/maltempo-calabria-allerta-gialla-venti-mareggiate-2-gennaio/",
+          "source": "Corriere della Calabria",
+          "time": "2027-01-02T07:04:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "icon": "🎬",
+      "items": [
+        {
+          "title": "Canale 5, l’8 gennaio arriva Alex Bravo: chi è il poliziotto “a modo suo”",
+          "url": "https://www.tvblog.it/post/canale-5-l8-gennaio-arriva-alex-bravo-chi-e-il-poliziotto-a-modo-suo",
+          "source": "TvBlog",
+          "time": "2027-01-02T06:00:16.000Z",
+          "summary": "Arriva su Canale 5 l'8 gennaio la nuova fiction Mediaset 'Alex Bravo - Poliziotto a modo suo' con Marco Bocci.",
+          "why": "Segna l'arrivo di una nuova serie televisiva in prima serata sulle reti principali."
+        },
+        {
+          "title": "Nuove serie streaming gennaio 2027: cosa vedere dal 1° al 15",
+          "url": "https://www.velvetcinema.it/2027/01/02/nuove-serie-streaming-gennaio-2027/",
+          "source": "velvetcinema.it",
+          "time": "2027-01-02T00:59:00.000Z",
+          "summary": "Disponibile la guida alle uscite e alle nuove serie sulle piattaforme di streaming dal 1° al 15 gennaio 2027.",
+          "why": "Panoramica utile per scegliere i contenuti da vedere nei servizi in abbonamento."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Mediaset racconta l’attacco di USA e Israele all’Iran: gli appuntamenti da ricordare",
+          "url": "https://www.tvblog.it/post/mediaset-racconta-lattacco-di-usa-e-israele-alliran-gli-appuntamenti-da-ricordare",
+          "source": "TvBlog",
+          "time": "2027-01-02T10:03:05.000Z"
+        },
+        {
+          "title": "Avengers: Doomsday, Robert Downey Jr. ringrazia la Marvel: “Sono uscito da una sorta di depressione di 7 anni”",
+          "url": "https://www.badtaste.it/articoli/avengers-doomsday-robert-downey-jr-ringrazia-la-marvel-sono-uscito-da-una-sorta-di-depressione-di-7-anni",
+          "source": "BadTaste",
+          "time": "2027-01-02T09:00:33.000Z"
+        },
+        {
+          "title": "La valle dei sorrisi, dov'è stato girato? 500 comparse e un angolo d'Italia da brividi",
+          "url": "https://www.badtaste.it/articoli/la-valle-dei-sorrisi-dove-stato-girato-500-comparse-e-un-angolo-ditalia-da-brividi",
+          "source": "BadTaste",
+          "time": "2027-01-02T09:00:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "calcio",
+      "label": "Calcio",
+      "icon": "⚽",
+      "items": [
+        {
+          "title": "Monza Milan streaming LIVE e diretta tv: dove vederla e tutte le info",
+          "url": "https://www.msn.com/it-it/notizie/other/monza-milan-streaming-live-e-diretta-tv-dove-vederla-e-tutte-le-info/ar-AA2kNDd1",
+          "source": "Milan News 24",
+          "time": "2027-01-02T01:05:00.000Z",
+          "summary": "Il Milan torna in campo per la 17ª giornata di Serie A 2026/27 affrontando il Monza in trasferta, con tutte le informazioni sulla diretta TV e streaming.",
+          "why": "Partita di Serie A in programma oggi."
+        },
+        {
+          "title": "Licata – Reggina si gioca il 6 gennaio: trasferta vietata ai tifosi ospiti",
+          "url": "https://www.quilicata.it/licata-reggina-si-gioca-il-6-gennaio-trasferta-vietata-ai-tifosi-ospiti/",
+          "source": "Qui Licata",
+          "time": "2027-01-01T19:30:00.000Z",
+          "summary": "Inizia un nuovo ciclo per il Licata Calcio con il nuovo allenatore Mimmo Giacomarro in vista della prossima sfida di campionato contro la Reggina.",
+          "why": "Notizia ufficiale su squadra e allenatore."
+        },
+        {
+          "title": "Juric per la storia: a Monza mai 4 vittorie di fila in A",
+          "url": "https://www.tuttosport.com/news/calcio/serie-a/monza/2027/01/02-153618101/juric_per_la_storia_a_monza_mai_4_vittorie_di_fila_in_a",
+          "source": "Tuttosport",
+          "time": "2027-01-01T22:15:00.000Z",
+          "summary": "Il tecnico del Monza si prepara alla sfida contro il Milan puntando a superare il precedente record di vittorie consecutive in Serie A.",
+          "why": "Approfondimento sul match di campionato del giorno."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dalla Serie A alla Premier League: lo sport in tv fino all’Epifania",
+          "url": "https://www.calcioefinanza.it/2027/01/02/serie-a-premier-league-sport-in-tv-nel-weekend/",
+          "source": "Calcio e Finanza",
+          "time": "2027-01-02T09:00:52.000Z"
+        },
+        {
+          "title": "Serie A, oggi e domani: partite, orari e dove vederle tra DAZN e Sky Sport",
+          "url": "https://movieplayer.it/news/serie-a-17-giornata-orari-dove-vedere-partite_172708/",
+          "source": "Movieplayer.it",
+          "time": "2027-01-02T01:36:00.000Z"
+        },
+        {
+          "title": "Monza-Milan come e dove vederla: Sky o DAZN? Canale tv, diretta streaming e orario",
+          "url": "https://www.virgilio.it/sport/dove-vedere-monza-milan-sky-o-dazn-2638287",
+          "source": "Virgilio",
+          "time": "2027-01-02T00:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1 e MotoGP",
+      "icon": "🏎️",
+      "items": [
+        {
+          "title": "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-02T09:35:00.000Z",
+          "summary": "Un'analisi approfondita della stagione 2026 di Formula 1 della Ferrari, caratterizzata da progressi importanti sotto la guida di Fred Vasseur.",
+          "why": "Bilancio tecnico della stagione F1."
+        },
+        {
+          "title": "F1 2027 regulations: The key rule changes explained",
+          "url": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T14:52:08.000Z",
+          "summary": "La FIA ha rivisto e aggiornato le normative sportive e tecniche per il campionato di Formula 1 in vista della stagione 2027.",
+          "why": "Aggiornamento sui regolamenti ufficiali F1."
+        },
+        {
+          "title": "MotoGP 2027: Team launches and pre-season testing schedule",
+          "url": "https://www.motorsport.com/motogp/news/motogp-2027-team-launches-and-pre-season-testing-schedule/10884628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-01T10:02:44.000Z",
+          "summary": "Svelati il calendario dei test pre-campionato e le presentazioni dei team per la nuova era della MotoGP 2027 con l'arrivo delle moto 850cc.",
+          "why": "Calendario ufficiale e novità per la nuova stagione."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+          "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-02T03:00:03.000Z"
+        },
+        {
+          "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+          "url": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-02T01:00:02.000Z"
+        },
+        {
+          "title": "Lewis Hamilton signs one-of-one Ferrari Topps card alongside hero Ayrton Senna",
+          "url": "https://www.motorsport.com/culture/news/lewis-hamilton-signs-one-of-one-ferrari-card-alongside-childhood-hero-ayrton-senna-for-2026-topps-d/10885881/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+          "source": "Motorsport.com",
+          "time": "2027-01-02T00:10:18.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e Bitcoin",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "I deflussi degli ETF Bitcoin toccano 7,29 miliardi e cancellano gli afflussi",
+          "url": "https://it.tradingview.com/news/cryptonomist:abdd173516c55:0/",
+          "source": "it.tradingview",
+          "time": "2026-12-31T23:51:00.000Z",
+          "summary": "I deflussi dagli ETF Bitcoin spot americani hanno raggiunto 7,29 miliardi di dollari nel corso del 2026.",
+          "why": "Mostra il bilancio annuale dei flussi di capitale istituzionale sugli asset digitali."
+        },
+        {
+          "title": "I verbali Fed indicano nuovi rialzi, mentre la domanda di Bitcoin si indebolisce",
+          "url": "https://www.cryptopolitan.com/it/fed-minutes-hikes-bitcoin-demand-weakens/",
+          "source": "Cryptopolitan",
+          "time": "2026-12-31T11:46:00.000Z",
+          "summary": "I verbali della Fed anticipano nuovi rialzi dei tassi per frenare l'inflazione, frenando la domanda di Bitcoin.",
+          "why": "Influisce direttamente sulle mosse delle banche centrali e sulla volatilità dei mercati finanziari e crypto."
+        }
+      ],
+      "briefs": [
+        {
+          "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+          "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+          "source": "The Block",
+          "time": "2027-01-01T23:01:02.000Z"
+        },
+        {
+          "title": "L’esercito USA sospende supporto nello Stretto di Hormuz",
+          "url": "https://it.investing.com/news/general-news/usa-e-israele-lanciano-attacchi-contro-liran-riprendono-le-operazioni-militari-3701630",
+          "source": "Investing.com Italia",
+          "time": "2027-01-01T23:00:50.000Z"
+        },
+        {
+          "title": "Le migliori scelte azionarie di Citi nel settore industriale USA",
+          "url": "https://it.investing.com/news/analyst-ratings/le-migliori-scelte-azionarie-di-citi-nel-settore-multiindustriale-e-ec-negli-usa-3701628",
+          "source": "Investing.com Italia",
+          "time": "2027-01-01T21:54:27.000Z"
+        }
+      ]
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Comune di Lissone — buono asilo nido privato",
+      "note": "Domanda di erogazione del buono frequenza, servizio attivo",
+      "url": "https://www.comune.lissone.mb.it/servizio/domanda-di-erogazione-di-un-buono-frequenza-per-asilo-nido-privati/"
+    },
+    {
+      "label": "Comune di Lissone — avvisi e scadenze",
+      "note": "Avvisi pubblici del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_notizia/avvisi/"
+    },
+    {
+      "label": "Comune di Lissone — Dote Scuola 2026/2027",
+      "note": "Buono Scuola e agevolazioni",
+      "url": "https://www.comune.lissone.mb.it/novita/dote-scuola-buono-scuola-2026-2027/"
+    },
+    {
+      "label": "Comune di Lissone — bandi di gara",
+      "note": "Bandi e avvisi del Comune",
+      "url": "https://www.comune.lissone.mb.it/tipi_doc_albo_pretorio/bando-di-gara/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — avvisi",
+      "note": "Avvisi della Stazione Unica Appaltante",
+      "url": "https://www.provincia.mb.it/servizi/bandi/avvisi/"
+    },
+    {
+      "label": "Provincia di Monza e Brianza — bandi",
+      "note": "Bandi di gara, concorsi e selezioni",
+      "url": "https://www.provincia.mb.it/servizi/bandi/"
+    },
+    {
+      "label": "Regione Lombardia — Nidi Gratis Plus 2026/2027",
+      "note": "Scheda ufficiale: verificare finestra e requisiti",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903"
+    },
+    {
+      "label": "Regione Lombardia — bandi famiglia",
+      "note": "Contributi, nidi e sostegno alle famiglie",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/famiglia"
+    },
+    {
+      "label": "Regione Lombardia — tutti i bandi",
+      "note": "Catalogo Bandi e Servizi",
+      "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi"
+    }
+  ],
+  "drivers": {
+    "crypto": "Bitcoin in calo del 5,22% nelle 24 ore, frenato dai deflussi netti record di 7,29 miliardi dagli ETF spot nel 2026 e dall'attesa di nuovi rialzi dei tassi indicati dai verbali Fed.",
+    "etf": "Seduta piatta per l'indice MSCI World. Nessuna causa specifica nelle notizie di oggi per il listino internazionale, fermo in attesa di nuovi driver macroeconomici.",
+    "perSymbol": {
+      "BTC": "Bitcoin in calo del 5,22% nelle 24 ore, frenato dai deflussi netti record di 7,29 miliardi dagli ETF spot nel 2026 e dall'attesa di nuovi rialzi dei tassi indicati dai verbali Fed.",
+      "SWDA": "Seduta piatta per l'indice MSCI World. Nessuna causa specifica nelle notizie di oggi per il listino internazionale, fermo in attesa di nuovi driver macroeconomici.",
+      "CSPX": "Seduta invariata per l'S&P 500. Nessuna causa indicata negli articoli di oggi per l'andamento dell'indice azionario statunitense.",
+      "CNDX": "Nasdaq 100 stabile nella seduta odierna. Nessuna notizia di rilievo specifica per il listino tecnologico nei dati macro e geopolitici odierni."
+    }
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "calls": 3,
+    "errors": []
+  },
+  "warnings": [
+    "4 fonti non raggiungibili."
+  ],
+  "stats": {
+    "sourcesTotal": 67,
+    "sourcesOk": 63,
+    "sourcesFail": 4,
+    "fetched": 959,
+    "assigned": 197,
+    "errors": [
+      {
+        "source": "Comune di Lissone",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Avvisi",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Assistenza sociale",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Comune Lissone — Bandi di gara",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}
